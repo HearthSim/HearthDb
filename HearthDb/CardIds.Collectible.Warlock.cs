@@ -1991,6 +1991,12 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>
+                public const string Guldan_SeteshHeroHeroSkins = "HERO_07ci";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
                 public const string Guldan_DragonswornTamsinHeroHeroSkins = "HERO_07cl";
 
                 /// <summary>
@@ -1998,6 +2004,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string Guldan_NzothHeroHeroSkins = "HERO_07d";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string Guldan_ArchWardenRafaamHeroHeroSkins = "HERO_07di";
 
                 /// <summary>
                 /// (No Text)<br/>

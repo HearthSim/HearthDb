@@ -2846,7 +2846,7 @@ namespace HearthDb
                 public const string CollapsingStarHeroic = "JAIL_EVENT_101hp";
 
                 /// <summary>
-                /// <b>Cast When Drawn</b>.<br/>
+                /// <b>Casts When Drawn</b>.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string AmitutKeeperofAmitus_AmitutsBlessingToken = "BE_143t2e";

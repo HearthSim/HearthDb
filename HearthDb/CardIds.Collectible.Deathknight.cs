@@ -62,7 +62,7 @@ namespace HearthDb
                 public const string UldirQuarantine = "BE_780";
 
                 /// <summary>
-                /// While in your hand, this transforms after you play a card with a rune.<br/>
+                /// While in your hand, this transforms after you play a card with a Rune.<br/>
                 /// 7-Cost 9/6 Beast/Undead Minion
                 /// </summary>
                 public const string FetidDevourer = "BE_781";
@@ -738,6 +738,18 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string TheLichKing_AncientArthasHeroHeroSkins = "HERO_11bm";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string TheLichKing_SaroniteCorruptedDarionHeroHeroSkinsEnchantment = "HERO_11bo";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string TheLichKing_EbonBladeWhitemaneHeroHeroSkins = "HERO_11br";
 
                 /// <summary>
                 /// (No Text)<br/>

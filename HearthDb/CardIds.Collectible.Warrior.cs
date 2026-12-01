@@ -188,7 +188,7 @@ namespace HearthDb
                 public const string AnvilOfReshaping = "BE_042";
 
                 /// <summary>
-                /// <b>Battlecry:</b> <b>Discover</b> a spell. Transform it into a 3/3 weapon of the same cost that casts it each attack.<br/>
+                /// <b>Battlecry:</b> <b>Discover</b> a spell. Transform it into a 3/3 weapon of the same Cost that casts it each attack.<br/>
                 /// 4-Cost 4/3 Minion
                 /// </summary>
                 public const string Archaedas = "BE_055";
@@ -240,6 +240,12 @@ namespace HearthDb
                 /// 2-Cost Spell
                 /// </summary>
                 public const string Chisel = "BE_740";
+
+                /// <summary>
+                /// <b>Battlecry:</b> Spend 3 Armor to choose a C'Thun ability to trigger.<br/>
+                /// 3-Cost 3/3 Minion
+                /// </summary>
+                public const string RemnantOfTheEmpire = "BE_EVENT_107";
 
                 /// <summary>
                 /// Each player equips a 2/3 weapon and gains 6 Armor.<br/>

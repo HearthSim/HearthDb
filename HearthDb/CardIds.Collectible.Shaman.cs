@@ -1889,7 +1889,19 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>
+                public const string Thrall_GodslayerThorimHeroHeroSkins = "HERO_02cg";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
                 public const string Thrall_BulletstormAlakirHeroHeroSkins = "HERO_02ck";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string Thrall_SkiRagnarosHeroHeroSkins = "HERO_02cz";
 
                 /// <summary>
                 /// (No Text)<br/>

@@ -224,7 +224,7 @@ namespace HearthDb
                 public const string ElderWordFlay = "BE_223";
 
                 /// <summary>
-                /// At the end of your turn, if you have cast a Shadow spell, the enemy takes fatigue. Otherwise you do.<br/>
+                /// At the end of your turn, if you have cast a Shadow spell, the enemy takes Fatigue. Otherwise you do.<br/>
                 /// 3-Cost Weapon
                 /// </summary>
                 public const string BladeOfTheBlackEmpire = "BE_227";
@@ -1998,6 +1998,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string AnduinWrynn_AnduinOfProphecyHeroHeroSkins = "HERO_09d";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string AnduinWrynn_EmpyrealXyrellaHeroHeroSkins = "HERO_09dp";
 
                 /// <summary>
                 /// (No Text)<br/>

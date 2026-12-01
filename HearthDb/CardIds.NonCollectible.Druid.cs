@@ -557,6 +557,18 @@ namespace HearthDb
                 /// <b>Hero Power</b> +$a1 Attack this turn. +$d1 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
+                public const string MalfurionStormrage_ShapeshiftHeroSkins9 = "HERO_06cdbp";
+
+                /// <summary>
+                /// <b>Hero Power</b> +$a2 Attack this turn. +$d2 Armor.<br/>
+                /// 2-Cost HeroPower
+                /// </summary>
+                public const string MalfurionStormrage_DireShapeshiftHeroSkins9 = "HERO_06cdbp2";
+
+                /// <summary>
+                /// <b>Hero Power</b> +$a1 Attack this turn. +$d1 Armor.<br/>
+                /// 2-Cost HeroPower
+                /// </summary>
                 public const string MalfurionStormrage_ShapeshiftHeroSkinsEnchantment = "HERO_06ebp";
 
                 /// <summary>
@@ -569,61 +581,61 @@ namespace HearthDb
                 /// <b>Hero Power</b> +$a1 Attack this turn. +$d1 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_ShapeshiftHeroSkins9 = "HERO_06fbp";
+                public const string MalfurionStormrage_ShapeshiftHeroSkins10 = "HERO_06fbp";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a2 Attack this turn. +$d2 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_DireShapeshiftHeroSkins9 = "HERO_06fbp2";
+                public const string MalfurionStormrage_DireShapeshiftHeroSkins10 = "HERO_06fbp2";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a1 Attack this turn. +$d1 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_ShapeshiftHeroSkins10 = "HERO_06pbp";
+                public const string MalfurionStormrage_ShapeshiftHeroSkins11 = "HERO_06pbp";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a2 Attack this turn. +$d2 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_DireShapeshiftHeroSkins10 = "HERO_06pbp2";
+                public const string MalfurionStormrage_DireShapeshiftHeroSkins11 = "HERO_06pbp2";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a1 Attack this turn. +$d1 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_ShapeshiftHeroSkins11 = "HERO_06rbp";
+                public const string MalfurionStormrage_ShapeshiftHeroSkins12 = "HERO_06rbp";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a2 Attack this turn. +$d2 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_DireShapeshiftHeroSkins11 = "HERO_06rbp2";
+                public const string MalfurionStormrage_DireShapeshiftHeroSkins12 = "HERO_06rbp2";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a1 Attack this turn. +$d1 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_ShapeshiftHeroSkins12 = "HERO_06ubp";
+                public const string MalfurionStormrage_ShapeshiftHeroSkins13 = "HERO_06ubp";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a2 Attack this turn. +$d2 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_DireShapeshiftHeroSkins12 = "HERO_06ubp2";
+                public const string MalfurionStormrage_DireShapeshiftHeroSkins13 = "HERO_06ubp2";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a1 Attack this turn. +$d1 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_ShapeshiftHeroSkins13 = "HERO_06zbp";
+                public const string MalfurionStormrage_ShapeshiftHeroSkins14 = "HERO_06zbp";
 
                 /// <summary>
                 /// <b>Hero Power</b> +$a2 Attack this turn. +$d2 Armor.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
-                public const string MalfurionStormrage_DireShapeshiftHeroSkins13 = "HERO_06zbp2";
+                public const string MalfurionStormrage_DireShapeshiftHeroSkins14 = "HERO_06zbp2";
 
                 /// <summary>
                 /// (No Text)<br/>

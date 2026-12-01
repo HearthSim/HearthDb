@@ -440,18 +440,6 @@ namespace HearthDb
                 public const string Thrall_TotemicSlamHeroSkins17 = "HERO_02mbp2";
 
                 /// <summary>
-                /// <b>Hero Power</b> Restore #2 Health.<br/>
-                /// 2-Cost HeroPower
-                /// </summary>
-                public const string AnduinWrynn_LesserHealHeroSkins17 = "HERO_09ce_metahp";
-
-                /// <summary>
-                /// <b>Hero Power</b> Restore #4 Health.<br/>
-                /// 2-Cost HeroPower
-                /// </summary>
-                public const string AnduinWrynn_HealHeroSkins17 = "HERO_09ce_metahp2";
-
-                /// <summary>
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>

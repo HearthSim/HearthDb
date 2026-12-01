@@ -242,6 +242,12 @@ namespace HearthDb
                 public const string ForagingSlyvern = "BE_859";
 
                 /// <summary>
+                /// Gain an empty Mana Crystal. If C'Thun started in your deck, choose one of its abilities to trigger.<br/>
+                /// 4-Cost Spell
+                /// </summary>
+                public const string ArcaneSeal = "BE_EVENT_106";
+
+                /// <summary>
                 /// Each player gains 2 Mana Crystals.<br/>
                 /// 1-Cost Spell
                 /// </summary>
@@ -1914,6 +1920,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string MalfurionStormrage_OvergrownCthunHeroHeroSkins = "HERO_06cb";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string MalfurionStormrage_CelestialYoggSaronHeroHeroSkins = "HERO_06cd";
 
                 /// <summary>
                 /// (No Text)<br/>

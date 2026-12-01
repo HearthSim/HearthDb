@@ -248,6 +248,12 @@ namespace HearthDb
                 public const string ArrivalOfTheTitans = "BE_EVENT_101";
 
                 /// <summary>
+                /// <b>Battlecry</b>: If you've played an <b>Old God</b> this game, spin the Wheel of Yogg-Saron.<br/>
+                /// 6-Cost 6/6 Minion
+                /// </summary>
+                public const string FallenHorusath = "BE_EVENT_105";
+
+                /// <summary>
                 /// Add 2 random minions to your hand.<br/>
                 /// 2-Cost Spell
                 /// </summary>

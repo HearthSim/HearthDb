@@ -11566,7 +11566,7 @@ namespace HearthDb
                 public const string RafaamTavernBrawl1 = "TB_KTRAF_H_2";
 
                 /// <summary>
-                /// Add a random Naxxramas minion to your hand.<br/>
+                /// Add a random Naxxramas minion to your hand. It costs (3) less.<br/>
                 /// 2-Cost HeroPower
                 /// </summary>
                 public const string NecromancyTavernBrawl = "TB_KTRAF_HP_KT_3";
@@ -15763,7 +15763,7 @@ namespace HearthDb
                 /// <b>Charge</b><br/>
                 /// 3-Cost 4/2 Minion
                 /// </summary>
-                public const string FlyingMonkey = "KARA_04_05";
+                public const string FlyingMonkeyKARA = "KARA_04_05";
 
                 /// <summary>
                 /// <b>Charge</b><br/>
@@ -16901,7 +16901,7 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// Tier-1 1/1 Minion
                 /// </summary>
-                public const string PlantToken = "UNG_999t2t1";
+                public const string PlantTokenUNGORO = "UNG_999t2t1";
 
                 /// <summary>
                 /// +3 Attack<br/>
@@ -17429,7 +17429,7 @@ namespace HearthDb
                 /// At the start of your turn, gain +1/+1.<br/>
                 /// 1-Cost 1/1 Minion
                 /// </summary>
-                public const string GrowingOoze = "ICCA07_004";
+                public const string GrowingOozeICECROWN = "ICCA07_004";
 
                 /// <summary>
                 /// The ooze is growing.<br/>
@@ -28441,11 +28441,11 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// <b>Magnetic</b> <b>Divine Shield</b> <b>Taunt</b><br/>
-                /// Tier-3 2/4 Mechanical Minion<br/>
+                /// Tier-2 2/4 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// <b>Magnetic</b> <b>Divine Shield</b> <b>Taunt</b><br/>
-                /// Tier-3 4/8 Mechanical Minion
+                /// Tier-2 4/8 Mechanical Minion
                 /// </summary>
                 public const string AnnoyOModule = "BG_BOT_911";
 
@@ -29201,7 +29201,7 @@ namespace HearthDb
                 public const string SelflessHero_SavedEnchantment = "BG_OG_221e";
 
                 /// <summary>
-                /// After 4 friendly Aberrations die each combat, awaken a {1}/{2} {5}. <i>({0} left!)</i>4After 4 friendly Aberrations die each combat, awaken a {1}/{2} {5}. <i>(Done!)</i><br/>
+                /// After {3} friendly Aberrations die each combat, awaken a {1}/{2} {5}. <i>({0} left!)</i>After {3} friendly Aberrations die each combat, awaken a {1}/{2} {5}. <i>(Done!)</i><br/>
                 /// 0-Cost Spell
                 /// </summary>
                 public const string SecretDeityDnt = "BG_OldGod";
@@ -29493,6 +29493,28 @@ namespace HearthDb
                 /// Tier-3 2/5 Undead Minion
                 /// </summary>
                 public const string BoneWraith = "BG_ULD_275";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Minion
+                /// </summary>
+                public const string PlantTokenBATTLEGROUNDS1 = "BG_UNG_999t2t1";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Minion
+                /// </summary>
+                public const string PlantTokenBATTLEGROUNDS2 = "BG_UNG_999t2t1_G";
 
                 /// <summary>
                 /// Normal (this):<br/>
@@ -31382,23 +31404,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +2/+2 permanently.<br/>
-                /// Tier-4 2/4 Mechanical Minion<br/>
+                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +{0} Attack permanently.<br/>
+                /// Tier-2 1/3 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +4/+4 permanently.<br/>
-                /// Tier-4 4/8 Mechanical Minion
+                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +{0} Attack permanently.<br/>
+                /// Tier-2 2/6 Mechanical Minion
                 /// </summary>
                 public const string GreaseBot = "BG21_024";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +4/+4 permanently.<br/>
-                /// Tier-4 4/8 Mechanical Minion<br/>
+                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +{0} Attack permanently.<br/>
+                /// Tier-2 2/6 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +2/+2 permanently.<br/>
-                /// Tier-4 2/4 Mechanical Minion
+                /// <b>Divine Shield</b> After a friendly minion loses <b>Divine Shield</b>, give it +{0} Attack permanently.<br/>
+                /// Tier-2 1/3 Mechanical Minion
                 /// </summary>
                 public const string GreaseBot_GreaseBot = "BG21_024_G";
 
@@ -32086,22 +32108,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types gain +5/+5, <b>Windfury</b>, <b>Reborn</b>, or <b>Taunt</b>.<br/>
+                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types, gain +{0}/+{1} and a random <b>Bonus Keyword</b>.<br/>
                 /// Tier-6 5/5 Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types gain +5/+5, <b>Windfury</b>, <b>Reborn</b>, or <b>Taunt</b>, twice.<br/>
+                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types, gain +{0}/+{1} and a random <b>Bonus Keyword</b>, twice.<br/>
                 /// Tier-6 10/10 Minion
                 /// </summary>
                 public const string MantidQueen = "BG22_402";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types gain +5/+5, <b>Windfury</b>, <b>Reborn</b>, or <b>Taunt</b>, twice.<br/>
+                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types, gain +{0}/+{1} and a random <b>Bonus Keyword</b>, twice.<br/>
                 /// Tier-6 10/10 Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types gain +5/+5, <b>Windfury</b>, <b>Reborn</b>, or <b>Taunt</b>.<br/>
+                /// <b>Venomous</b>. <b>Start of Combat:</b> For each of your minion types, gain +{0}/+{1} and a random <b>Bonus Keyword</b>.<br/>
                 /// Tier-6 5/5 Minion
                 /// </summary>
                 public const string MantidQueen_MantidQueen = "BG22_402_G";
@@ -32263,7 +32285,7 @@ namespace HearthDb
                 public const string TavishStormpike_Deadeye = "BG22_HERO_000p";
 
                 /// <summary>
-                /// Remove a minion in the Tavern. When you have space next combat, fire it at a random enemy minion.<br/>
+                /// Remove a minion in the Tavern. Once you have space next combat, fire it at a random enemy minion.<br/>
                 /// 0-Cost HeroPower
                 /// </summary>
                 public const string TavishStormpike_LockAndLoad = "BG22_HERO_000p_Alt";
@@ -32439,7 +32461,7 @@ namespace HearthDb
                 public const string Brukan_FireInvocation2 = "BG22_HERO_001p_t2_s";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string Brukan_ElementFire = "BG22_HERO_001p_t2e";
@@ -32545,7 +32567,7 @@ namespace HearthDb
                 public const string DrekThar_LieutenantsLeadershipEnchantment = "BG22_HERO_002e";
 
                 /// <summary>
-                /// When you have space in combat, summon a copy of your highest-Attack minion. <i>(Unlocks on Turn 7.)</i><br/>
+                /// Once you have space each combat, summon a copy of your highest-Attack minion. <i>(Unlocks on Turn 7.)</i><br/>
                 /// HeroPower
                 /// </summary>
                 public const string DrekThar_FrostwolfFervor = "BG22_HERO_002p";
@@ -32621,7 +32643,7 @@ namespace HearthDb
                 public const string VanndarStormpike_LieutenantsLeadershipEnchantment = "BG22_HERO_003e";
 
                 /// <summary>
-                /// When you have space in combat, summon a copy of your highest-Health minion. <i>(Unlocks on Turn 7.)</i><br/>
+                /// Once you have space each combat, summon a copy of your highest-Health minion. <i>(Unlocks on Turn 7.)</i><br/>
                 /// HeroPower
                 /// </summary>
                 public const string VanndarStormpike_StormpikeStrength = "BG22_HERO_003p";
@@ -33353,7 +33375,7 @@ namespace HearthDb
                 public const string CorruptedMyrmidon_CorruptedMyrmidon = "BG23_012_G";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string CorruptedMyrmidon_CorruptionEnchantment = "BG23_012e";
@@ -33771,7 +33793,7 @@ namespace HearthDb
                 public const string Ozumat_Tamuzo2 = "BG23_HERO_201_Buddy_G";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string Ozumat_ThatWasOzum = "BG23_HERO_201_Buddye";
@@ -33801,7 +33823,7 @@ namespace HearthDb
                 public const string Ozumat_TarPitOzumat = "BG23_HERO_201_SKIN_D";
 
                 /// <summary>
-                /// When you have space in combat, summon a 2/2 Tentacle with <b>Taunt</b>. <i>(Gains +1/+1 after you sell a minion!)</i><br/>
+                /// Once you have space each combat, summon a 2/2 Tentacle with <b>Taunt</b>. <i>(Gains +1/+1 after you sell a minion!)</i><br/>
                 /// HeroPower
                 /// </summary>
                 public const string Ozumat_Tentacular = "BG23_HERO_201p";
@@ -34212,23 +34234,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the end of your turn, give your Dragons +{1} Attack and improve this.<br/>
-                /// Tier-5 4/8 Dragon Minion<br/>
+                /// At the end of your turn, give your Dragons +{1}/+{1} and improve this.<br/>
+                /// Tier-5 4/12 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the end of your turn, give your Dragons +{1} Attack and improve this.<br/>
-                /// Tier-5 8/16 Dragon Minion
+                /// At the end of your turn, give your Dragons +{1}/+{1} and improve this.<br/>
+                /// Tier-5 8/24 Dragon Minion
                 /// </summary>
                 public const string NetherDrake = "BG24_003";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the end of your turn, give your Dragons +{1} Attack and improve this.<br/>
-                /// Tier-5 8/16 Dragon Minion<br/>
+                /// At the end of your turn, give your Dragons +{1}/+{1} and improve this.<br/>
+                /// Tier-5 8/24 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the end of your turn, give your Dragons +{1} Attack and improve this.<br/>
-                /// Tier-5 4/8 Dragon Minion
+                /// At the end of your turn, give your Dragons +{1}/+{1} and improve this.<br/>
+                /// Tier-5 4/12 Dragon Minion
                 /// </summary>
                 public const string NetherDrake_NetherDrake = "BG24_003_G";
 
@@ -34795,6 +34817,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string EnhanceoMechano_ClockworkMechano = "BG24_HERO_204_SKIN_E";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string EnhanceoMechano_EnhanceOHero = "BG24_HERO_204_SKIN_F";
 
                 /// <summary>
                 /// After the Tavern is <b>Refreshed</b>, give a random minion in it a random <b>Bonus Keyword</b>, twice.<br/>
@@ -35690,22 +35718,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Divine Shield</b>, <b>Windfury</b> <b>Rally:</b> Remove <b>Reborn</b> and <b>Taunt</b> from the target.<br/>
+                /// <b><b>Divine Shield</b>, <b>Windfury</b> Rally:</b> Remove all <b><b>Bonus Keyword</b>s</b> from the target.<br/>
                 /// Tier-4 3/4 Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Divine Shield</b>, <b>Windfury</b> <b>Rally:</b> Remove <b>Reborn</b> and <b>Taunt</b> from the target.<br/>
+                /// <b><b>Divine Shield</b>, <b>Windfury</b> Rally:</b> Remove all <b><b>Bonus Keyword</b>s</b> from the target.<br/>
                 /// Tier-4 6/8 Minion
                 /// </summary>
                 public const string SindoreiStraightShot = "BG25_016";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Divine Shield</b>, <b>Windfury</b> <b>Rally:</b> Remove <b>Reborn</b> and <b>Taunt</b> from the target.<br/>
+                /// <b><b>Divine Shield</b>, <b>Windfury</b> Rally:</b> Remove all <b><b>Bonus Keyword</b>s</b> from the target.<br/>
                 /// Tier-4 6/8 Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Divine Shield</b>, <b>Windfury</b> <b>Rally:</b> Remove <b>Reborn</b> and <b>Taunt</b> from the target.<br/>
+                /// <b><b>Divine Shield</b>, <b>Windfury</b> Rally:</b> Remove all <b><b>Bonus Keyword</b>s</b> from the target.<br/>
                 /// Tier-4 3/4 Minion
                 /// </summary>
                 public const string SindoreiStraightShot_SindoreiStraightShot = "BG25_016_G";
@@ -35837,22 +35865,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// Whenever a card is added to your hand, give another friendly Pirate +{0}/+{1}.<br/>
-                /// Tier-3 2/1 Pirate Minion<br/>
+                /// Tier-3 2/2 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// Whenever a card is added to your hand, give another friendly Pirate +{0}/+{1}, twice.<br/>
-                /// Tier-3 4/2 Pirate Minion
+                /// Tier-3 4/4 Pirate Minion
                 /// </summary>
                 public const string PeggySturdybone = "BG25_032";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// Whenever a card is added to your hand, give another friendly Pirate +{0}/+{1}, twice.<br/>
-                /// Tier-3 4/2 Pirate Minion<br/>
+                /// Tier-3 4/4 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// Whenever a card is added to your hand, give another friendly Pirate +{0}/+{1}.<br/>
-                /// Tier-3 2/1 Pirate Minion
+                /// Tier-3 2/2 Pirate Minion
                 /// </summary>
                 public const string PeggySturdybone_PeggySturdybone = "BG25_032_G";
 
@@ -36053,7 +36081,7 @@ namespace HearthDb
                 public const string CyborgDrake_CyborgDrake = "BG25_043_G";
 
                 /// <summary>
-                /// +{0}/+{1}.<br/>
+                /// Increased Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string CyborgDrake_CyborgEnhancementEnchantment = "BG25_043e";
@@ -36665,7 +36693,7 @@ namespace HearthDb
                 public const string TeronGorefiend_SpectreTeron = "BG25_HERO_103_SKIN_D";
 
                 /// <summary>
-                /// Choose a friendly minion. <b>Start of Combat:</b> Destroy it. When you have space, resummon an exact copy.<br/>
+                /// Choose a friendly minion. <b>Start of Combat:</b> Destroy it. Once you have space, resummon an exact copy.<br/>
                 /// 0-Cost HeroPower
                 /// </summary>
                 public const string TeronGorefiend_RapidReanimation = "BG25_HERO_103p";
@@ -36729,6 +36757,12 @@ namespace HearthDb
                 public const string ETCBandManager_L800ETC = "BG25_HERO_105_SKIN_E";
 
                 /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string ETCBandManager_ETCLegendaryThrasher = "BG25_HERO_105_SKIN_F";
+
+                /// <summary>
                 /// <b>Discover</b> a <b>Buddy</b>. <i>(Unlocks at Tier 2.)</i><br/>
                 /// 3-Cost HeroPower
                 /// </summary>
@@ -36777,6 +36811,40 @@ namespace HearthDb
                 /// Tier-3 3/2 Naga Minion
                 /// </summary>
                 public const string ShellWhistler_ShellWhistler = "BG26_045_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Recurring Nightmare."<br/>
+                /// Tier-7 8/5 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Golden Recurring Nightmare."<br/>
+                /// Tier-7 16/10 Undead Minion
+                /// </summary>
+                public const string RecurringNightmare = "BG26_055";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Golden Recurring Nightmare."<br/>
+                /// Tier-7 16/10 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Recurring Nightmare."<br/>
+                /// Tier-7 8/5 Undead Minion
+                /// </summary>
+                public const string RecurringNightmare_RecurringNightmare = "BG26_055_G";
+
+                /// <summary>
+                /// <b>Deathrattle:</b> Summon a Golden Recurring Nightmare.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string RecurringNightmare_NightmareInside = "BG26_055_Ge";
+
+                /// <summary>
+                /// <b>Deathrattle:</b> Summon a Recurring Nightmare.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string RecurringNightmare_NightmareInsideEnchantment = "BG26_055e";
 
                 /// <summary>
                 /// Normal (this):<br/>
@@ -37584,23 +37652,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// After your hero takes damage, give your Demons +{0}/+{1}.<br/>
-                /// Tier-5 4/4 Demon Minion<br/>
+                /// After your hero takes damage, give your Demons +{0}/+{1}. At the end of your turn, improve this.<br/>
+                /// Tier-6 4/8 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// After your hero takes damage, give your Demons +{0}/+{1}.<br/>
-                /// Tier-5 8/8 Demon Minion
+                /// After your hero takes damage, give your Demons +{0}/+{1}. At the end of your turn, improve this.<br/>
+                /// Tier-6 8/16 Demon Minion
                 /// </summary>
                 public const string Tichondrius = "BG26_523";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// After your hero takes damage, give your Demons +{0}/+{1}.<br/>
-                /// Tier-5 8/8 Demon Minion<br/>
+                /// After your hero takes damage, give your Demons +{0}/+{1}. At the end of your turn, improve this.<br/>
+                /// Tier-6 8/16 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// After your hero takes damage, give your Demons +{0}/+{1}.<br/>
-                /// Tier-5 4/4 Demon Minion
+                /// After your hero takes damage, give your Demons +{0}/+{1}. At the end of your turn, improve this.<br/>
+                /// Tier-6 4/8 Demon Minion
                 /// </summary>
                 public const string Tichondrius_Tichondrius = "BG26_523_G";
 
@@ -37810,14 +37878,14 @@ namespace HearthDb
                 /// Tier-1 4/1 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Deathrattle:</b> Summon two 0/2 Cublings with <b>Taunt</b>.<br/>
+                /// <b>Deathrattle:</b> Summon four 0/1 Cublings with <b>Taunt</b>.<br/>
                 /// Tier-1 8/2 Beast Minion
                 /// </summary>
                 public const string Manasaber = "BG26_800";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Deathrattle:</b> Summon two 0/2 Cublings with <b>Taunt</b>.<br/>
+                /// <b>Deathrattle:</b> Summon four 0/1 Cublings with <b>Taunt</b>.<br/>
                 /// Tier-1 8/2 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
@@ -37893,7 +37961,7 @@ namespace HearthDb
                 public const string BananaSlamma_BananaSlamma = "BG26_802_G";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string BananaSlamma_BananaSlammedEnchantment = "BG26_802e";
@@ -39684,22 +39752,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Start of Combat:</b> When you have space, summon the highest-Attack Murloc from your hand for this combat only.<br/>
+                /// Once you have space each combat, summon the highest- Attack Murloc from your hand for this combat only.<br/>
                 /// Tier-3 4/5 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Start of Combat:</b> When you have space, summon the two highest-Attack Murlocs from your hand for this combat only.<br/>
+                /// Once you have space each combat, summon the 2 highest- Attack Murlocs from your hand for this combat only.<br/>
                 /// Tier-3 8/10 Murloc Minion
                 /// </summary>
                 public const string DiremuckForager = "BG27_556";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Start of Combat:</b> When you have space, summon the two highest-Attack Murlocs from your hand for this combat only.<br/>
+                /// Once you have space each combat, summon the 2 highest- Attack Murlocs from your hand for this combat only.<br/>
                 /// Tier-3 8/10 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Start of Combat:</b> When you have space, summon the highest-Attack Murloc from your hand for this combat only.<br/>
+                /// Once you have space each combat, summon the highest- Attack Murloc from your hand for this combat only.<br/>
                 /// Tier-3 4/5 Murloc Minion
                 /// </summary>
                 public const string DiremuckForager_DiremuckForager = "BG27_556_G";
@@ -41034,6 +41102,34 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
+                /// At the end of your turn, gain +{0}/+{1}.<br/>
+                /// Tier-1 0/3 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, gain +{0}/+{1}.<br/>
+                /// Tier-1 0/6 Dragon Minion
+                /// </summary>
+                public const string EmeraldProtoWhelp = "BG28_590";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, gain +{0}/+{1}.<br/>
+                /// Tier-1 0/6 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, gain +{0}/+{1}.<br/>
+                /// Tier-1 0/3 Dragon Minion
+                /// </summary>
+                public const string EmeraldProtoWhelp_EmeraldProtoWhelp = "BG28_590_G";
+
+                /// <summary>
+                /// +{0}/+{1}<br/>
+                /// Enchantment
+                /// </summary>
+                public const string EmeraldProtoWhelp_ProtoPowerEnchantment = "BG28_590e";
+
+                /// <summary>
+                /// Normal (this):<br/>
                 /// At the end of your turn, get a 2/1 Smolderwing with "<b>Battlecry:</b> Give a Dragon +5 Attack."<br/>
                 /// Tier-4 4/3 Dragon Minion<br/>
                 /// --------------------<br/>
@@ -41057,22 +41153,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// At the end of your turn, get 2 random Tavern spells.<br/>
-                /// Tier-6 8/8 Dragon Minion<br/>
+                /// Tier-5 8/8 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// At the end of your turn, get 4 random Tavern spells.<br/>
-                /// Tier-6 16/16 Dragon Minion
+                /// Tier-5 16/16 Dragon Minion
                 /// </summary>
                 public const string IgnitionSpecialist = "BG28_595";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// At the end of your turn, get 4 random Tavern spells.<br/>
-                /// Tier-6 16/16 Dragon Minion<br/>
+                /// Tier-5 16/16 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// At the end of your turn, get 2 random Tavern spells.<br/>
-                /// Tier-6 8/8 Dragon Minion
+                /// Tier-5 8/8 Dragon Minion
                 /// </summary>
                 public const string IgnitionSpecialist_IgnitionSpecialist = "BG28_595_G";
 
@@ -41118,7 +41214,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// At the end of your turn, give your Dragons +{0} Attack. Lasts 3 turns.4At the end of your turn, give your Dragons +{0}/+{1}. Lasts 3 turns.<br/>
-                /// Tier-4 4-Cost BattlegroundSpell
+                /// Tier-4 2-Cost BattlegroundSpell
                 /// </summary>
                 public const string GuzzleTheGoop = "BG28_602";
 
@@ -41129,7 +41225,7 @@ namespace HearthDb
                 public const string GuzzletheGoop_GoopGuzzledEnchantment = "BG28_602e";
 
                 /// <summary>
-                /// When you have space in combat, summon two {0}/{1} Beetles and give them <b>Taunt</b>. <i>({2} left!)</i><br/>
+                /// Once you have space in combat, summon two {0}/{1} Beetles and give them <b>Taunt</b>. <i>({2} left!)</i><br/>
                 /// Tier-4 1-Cost BattlegroundSpell
                 /// </summary>
                 public const string BoonOfBeetles = "BG28_603";
@@ -41463,13 +41559,13 @@ namespace HearthDb
                 public const string RitualOfGrowth = "BG28_812";
 
                 /// <summary>
-                /// Give a friendly minion "At the end of your turn, gain +2/+2."<br/>
-                /// Tier-3 3-Cost BattlegroundSpell
+                /// Give a friendly minion "At the end of your turn, gain +{0}/+{1}."<br/>
+                /// Tier-3 2-Cost BattlegroundSpell
                 /// </summary>
                 public const string EchoingRoar = "BG28_814";
 
                 /// <summary>
-                /// At the end of your turn, gain +2/+2.<br/>
+                /// At the end of your turn, gain +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string EchoingRoar_EchoingRoarEnchantment = "BG28_814e";
@@ -42173,13 +42269,7 @@ namespace HearthDb
                 public const string VeryHungryWinterfinner_VeryHungryWinterfinner = "BG29_300_G";
 
                 /// <summary>
-                /// +4/+2.<br/>
-                /// Enchantment
-                /// </summary>
-                public const string VeryHungryWinterfinner_StillHungry = "BG29_300_Ge";
-
-                /// <summary>
-                /// +2/+1.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string VeryHungryWinterfinner_StillHungryEnchantment = "BG29_300e";
@@ -43410,22 +43500,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the start of your turn, if this minion survived last combat, remove this and get a Triple Reward.<br/>
+                /// <b>Mission:</b> Once this minion survives combat, get a Triple Reward.1<b>Mission:</b> Once this minion survives combat, get a Triple Reward. <i>(Done!)</i><br/>
                 /// Tier-2 2/2 Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the start of your turn, if this minion survived last combat, remove this and get 2 Triple Rewards.<br/>
+                /// <b>Mission:</b> Once this minion survives combat, get 2 Triple Rewards.1<b>Mission:</b> Once this minion survives combat, get 2 Triple Rewards. <i>(Done!)</i><br/>
                 /// Tier-2 4/4 Minion
                 /// </summary>
                 public const string FreeTravelWinner = "BG30_103";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the start of your turn, if this minion survived last combat, remove this and get 2 Triple Rewards.<br/>
+                /// <b>Mission:</b> Once this minion survives combat, get 2 Triple Rewards.1<b>Mission:</b> Once this minion survives combat, get 2 Triple Rewards. <i>(Done!)</i><br/>
                 /// Tier-2 4/4 Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the start of your turn, if this minion survived last combat, remove this and get a Triple Reward.<br/>
+                /// <b>Mission:</b> Once this minion survives combat, get a Triple Reward.1<b>Mission:</b> Once this minion survives combat, get a Triple Reward. <i>(Done!)</i><br/>
                 /// Tier-2 2/2 Minion
                 /// </summary>
                 public const string FreeTravelWinner_FreeTravelWinner = "BG30_103_G";
@@ -43553,13 +43643,13 @@ namespace HearthDb
                 public const string MirageConjurer_MellowMirage = "BG30_110_Gt2";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string MirageConjurer_MalevolentEnchantment = "BG30_110e";
 
                 /// <summary>
-                /// Health set to {1}.<br/>
+                /// +{1} Health.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string MirageConjurer_MellowEnchantment = "BG30_110e2";
@@ -43878,23 +43968,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Whenever you summon a minion in combat, give it +3/+3. If there's no space, gain +3/+3 permanently.<br/>
-                /// Tier-4 2/6 Undead Minion<br/>
+                /// Whenever you summon an Undead, gain +{0}/+{1} permanently. <i>(+{2}/+{3} if it doesn't fit!)</i><br/>
+                /// Tier-5 2/6 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Whenever you summon a minion in combat, give it +6/+6. If there's no space, gain +6/+6 permanently.<br/>
-                /// Tier-4 4/12 Undead Minion
+                /// Whenever you summon an Undead, gain +{0}/+{1} permanently. <i>(+{2}/+{3} if it doesn't fit!)</i><br/>
+                /// Tier-5 4/12 Undead Minion
                 /// </summary>
                 public const string ThunderingAbomination = "BG30_124";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Whenever you summon a minion in combat, give it +6/+6. If there's no space, gain +6/+6 permanently.<br/>
-                /// Tier-4 4/12 Undead Minion<br/>
+                /// Whenever you summon an Undead, gain +{0}/+{1} permanently. <i>(+{2}/+{3} if it doesn't fit!)</i><br/>
+                /// Tier-5 4/12 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Whenever you summon a minion in combat, give it +3/+3. If there's no space, gain +3/+3 permanently.<br/>
-                /// Tier-4 2/6 Undead Minion
+                /// Whenever you summon an Undead, gain +{0}/+{1} permanently. <i>(+{2}/+{3} if it doesn't fit!)</i><br/>
+                /// Tier-5 2/6 Undead Minion
                 /// </summary>
                 public const string ThunderingAbomination_ThunderingAbomination = "BG30_124_G";
 
@@ -43989,13 +44079,13 @@ namespace HearthDb
                 public const string SleepingSeaGlass_PolishGlass = "BG30_128_Gt2";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string SleepingSeaGlass_SharpenedEnchantment = "BG30_128e";
 
                 /// <summary>
-                /// Health set to {1}.<br/>
+                /// +{1} Health.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string SleepingSeaGlass_PolishedEnchantment = "BG30_128e2";
@@ -44014,23 +44104,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Whenever you would summon a minion that doesn't fit in your warband, give your minions +{0}/+{1} permanently.<br/>
-                /// Tier-5 4/10 Undead Minion<br/>
+                /// Whenever you would summon an excess minion, give your minions +{0}/+{1} permanently.<br/>
+                /// Tier-6 4/10 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Whenever you would summon a minion that doesn't fit in your warband, give your minions +{0}/+{1} permanently.<br/>
-                /// Tier-5 8/20 Undead Minion
+                /// Whenever you would summon an excess minion, give your minions +{0}/+{1} permanently.<br/>
+                /// Tier-6 8/20 Undead Minion
                 /// </summary>
                 public const string CatacombCrasher = "BG30_129";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Whenever you would summon a minion that doesn't fit in your warband, give your minions +{0}/+{1} permanently.<br/>
-                /// Tier-5 8/20 Undead Minion<br/>
+                /// Whenever you would summon an excess minion, give your minions +{0}/+{1} permanently.<br/>
+                /// Tier-6 8/20 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Whenever you would summon a minion that doesn't fit in your warband, give your minions +{0}/+{1} permanently.<br/>
-                /// Tier-5 4/10 Undead Minion
+                /// Whenever you would summon an excess minion, give your minions +{0}/+{1} permanently.<br/>
+                /// Tier-6 4/10 Undead Minion
                 /// </summary>
                 public const string CatacombCrasher_CatacombCrasher = "BG30_129_G";
 
@@ -44263,7 +44353,7 @@ namespace HearthDb
                 public const string EternalPortrait_PerennialPortraitEnchantment = "BG30_MagicItem_301e";
 
                 /// <summary>
-                /// <b>Start of Combat:</b> When you have space, summon an Ancestral Automaton.<br/>
+                /// Once you have space each combat, summon an Ancestral Automaton.<br/>
                 /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string AutomatonPortrait = "BG30_MagicItem_303";
@@ -44275,7 +44365,7 @@ namespace HearthDb
                 public const string RivendarePortrait = "BG30_MagicItem_310";
 
                 /// <summary>
-                /// Health set to {1}.<br/>
+                /// +{1} Health.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string RivendarePortrait_TougherTitusEnchantment = "BG30_MagicItem_310e";
@@ -44293,7 +44383,7 @@ namespace HearthDb
                 public const string IronforgeAnvil = "BG30_MagicItem_403";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string IronforgeAnvil_ForgedOnTheAnvilEnchantment = "BG30_MagicItem_403e";
@@ -44324,7 +44414,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Start of Combat:</b> Give your Quilboar "<b>Deathrattle:</b> Get 2 <b>Blood Gems</b>."<br/>
-                /// 1-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string HoggyBank = "BG30_MagicItem_411";
 
@@ -44557,7 +44647,7 @@ namespace HearthDb
                 public const string DesignerEyepatch = "BG30_MagicItem_439";
 
                 /// <summary>
-                /// When you have space, summon an exact copy of your first Mech that died each combat.<br/>
+                /// Once you have space, summon an exact copy of your first Mech that died each combat.<br/>
                 /// 7-Cost BattlegroundTrinket
                 /// </summary>
                 public const string BoomController = "BG30_MagicItem_440";
@@ -44576,7 +44666,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Whenever a friendly Quilboar dies, summon a Golem with stats equal to its <b>Blood Gems</b>.<br/>
-                /// 6-Cost BattlegroundTrinket
+                /// 7-Cost BattlegroundTrinket
                 /// </summary>
                 public const string BloodGolemSticker = "BG30_MagicItem_442";
 
@@ -44609,7 +44699,7 @@ namespace HearthDb
                 public const string SlammaSticker = "BG30_MagicItem_540";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string SlammaSticker_StickerSlammedEnchantment = "BG30_MagicItem_540e";
@@ -44826,7 +44916,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// The first {1} times you <b>Discover</b> a card each turn, get an extra copy of it. <i>({0} left!)</i><br/>
-                /// 3-Cost BattlegroundTrinket
+                /// 1-Cost BattlegroundTrinket
                 /// </summary>
                 public const string SinstoneSticker = "BG30_MagicItem_801";
 
@@ -44844,7 +44934,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Get a Fish of N'Zoth.<br/>
-                /// 1-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string FishPortrait = "BG30_MagicItem_821";
 
@@ -44855,13 +44945,13 @@ namespace HearthDb
                 public const string FishPortrait_FishyStickerToken = "BG30_MagicItem_821t2";
 
                 /// <summary>
-                /// When you have space, summon a copy of the first minion you summon each combat.<br/>
+                /// Once you have space, summon a copy of the first minion you summon each combat.<br/>
                 /// 1-Cost BattlegroundTrinket
                 /// </summary>
                 public const string TwinSkyLanterns = "BG30_MagicItem_822";
 
                 /// <summary>
-                /// When you have space, summon 2 copies of the first minion you summon each combat.<br/>
+                /// Once you have space, summon 2 copies of the first minion you summon each combat.<br/>
                 /// 6-Cost BattlegroundTrinket
                 /// </summary>
                 public const string TwinSkyLanterns_TwinSkyLanternsToken = "BG30_MagicItem_822t2";
@@ -45072,7 +45162,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// After you play a minion, give the left-most minion in your hand +10/+10.<br/>
-                /// 2-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string NerglishPhrasebook_NerglishPhrasebookToken = "BG30_MagicItem_914t";
 
@@ -45216,7 +45306,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Start of Combat:</b> Double the stats of your two lowest-Attack minions.<br/>
-                /// 4-Cost BattlegroundTrinket
+                /// 5-Cost BattlegroundTrinket
                 /// </summary>
                 public const string TrainingCertificate = "BG30_MagicItem_962";
 
@@ -45664,22 +45754,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
                 /// Tier-5 5/3 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
                 /// Tier-5 10/6 Murloc Minion
                 /// </summary>
                 public const string Hackerfin = "BG31_148";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
                 /// Tier-5 10/6 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// <b>Battlecry:</b> Give your other minions +{0}/+{1}. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
                 /// Tier-5 5/3 Murloc Minion
                 /// </summary>
                 public const string Hackerfin_Hackerfin = "BG31_148_G";
@@ -45693,22 +45783,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// <b>Battlecry:</b> Gain a random <b>Bonus Keyword</b>.<br/>
-                /// Tier-1 2/3 Murloc Minion<br/>
+                /// Tier-1 2/2 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// <b>Battlecry:</b> Gain 2 random <b><b>Bonus Keyword</b>s</b>.<br/>
-                /// Tier-1 4/6 Murloc Minion
+                /// Tier-1 4/4 Murloc Minion
                 /// </summary>
                 public const string BubbleGunner = "BG31_149";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// <b>Battlecry:</b> Gain 2 random <b><b>Bonus Keyword</b>s</b>.<br/>
-                /// Tier-1 4/6 Murloc Minion<br/>
+                /// Tier-1 4/4 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// <b>Battlecry:</b> Gain a random <b>Bonus Keyword</b>.<br/>
-                /// Tier-1 2/3 Murloc Minion
+                /// Tier-1 2/2 Murloc Minion
                 /// </summary>
                 public const string BubbleGunner_BubbleGunner = "BG31_149_G";
 
@@ -45968,45 +46058,45 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Battlecry:</b> Cast <b>Echo</b>ing Roar on a friendly Dragon.<br/>
+                /// <b>Battlecry:</b> Cast Echoing Roar on a friendly Dragon.<br/>
                 /// Tier-3 2/2 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Battlecry:</b> Cast <b>Echo</b>ing Roar on a friendly Dragon twice.<br/>
+                /// <b>Battlecry:</b> Cast Echoing Roar on a friendly Dragon twice.<br/>
                 /// Tier-3 4/4 Dragon Minion
                 /// </summary>
                 public const string ReverberDrake = "BG31_300";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Battlecry:</b> Cast <b>Echo</b>ing Roar on a friendly Dragon twice.<br/>
+                /// <b>Battlecry:</b> Cast Echoing Roar on a friendly Dragon twice.<br/>
                 /// Tier-3 4/4 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Battlecry:</b> Cast <b>Echo</b>ing Roar on a friendly Dragon.<br/>
+                /// <b>Battlecry:</b> Cast Echoing Roar on a friendly Dragon.<br/>
                 /// Tier-3 2/2 Dragon Minion
                 /// </summary>
                 public const string ReverberDrake_ReverberDrake = "BG31_300_G";
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Battlecry:</b> Trigger a friendly minion's end of turn effects <i>(except Young Murk-Eye)</i>.<br/>
-                /// Tier-4 5/6 Dragon Minion<br/>
+                /// <b>Activate ({1}):</b> Trigger another friendly minion's end of turn effects.<br/>
+                /// Tier-5 5/6 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Battlecry:</b> Trigger a friendly minion's end of turn effects twice <i>(except Young Murk-Eye)</i>.<br/>
-                /// Tier-4 10/12 Dragon Minion
+                /// <b>Activate ({1}):</b> Trigger another friendly minion's end of turn effects twice.<br/>
+                /// Tier-5 10/12 Dragon Minion
                 /// </summary>
                 public const string EfficientEngineer = "BG31_301";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Battlecry:</b> Trigger a friendly minion's end of turn effects twice <i>(except Young Murk-Eye)</i>.<br/>
-                /// Tier-4 10/12 Dragon Minion<br/>
+                /// <b>Activate ({1}):</b> Trigger another friendly minion's end of turn effects twice.<br/>
+                /// Tier-5 10/12 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Battlecry:</b> Trigger a friendly minion's end of turn effects <i>(except Young Murk-Eye)</i>.<br/>
-                /// Tier-4 5/6 Dragon Minion
+                /// <b>Activate ({1}):</b> Trigger another friendly minion's end of turn effects.<br/>
+                /// Tier-5 5/6 Dragon Minion
                 /// </summary>
                 public const string EfficientEngineer_EfficientEngineer = "BG31_301_G";
 
@@ -47312,14 +47402,14 @@ namespace HearthDb
                 /// Tier-6 6/2 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// After you cast a Tavern spell, another friendly Demon consumes a minion in the Tavern to gain twice its stats.<br/>
+                /// After you cast a Tavern spell, another friendly Demon consumes a minion in the Tavern to gain double its stats.<br/>
                 /// Tier-6 12/4 Demon Minion
                 /// </summary>
                 public const string BattyTerrorguard = "BG31_871";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// After you cast a Tavern spell, another friendly Demon consumes a minion in the Tavern to gain twice its stats.<br/>
+                /// After you cast a Tavern spell, another friendly Demon consumes a minion in the Tavern to gain double its stats.<br/>
                 /// Tier-6 12/4 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
@@ -48007,6 +48097,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string ExarchOthaar_ArathiOthaar = "BG31_HERO_006_SKIN_A";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string ExarchOthaar_TwilightSocrethar = "BG31_HERO_006_SKIN_B";
 
                 /// <summary>
                 /// The next Tavern spell you buy costs (1) less. <i>(Unlocks on Turn 3.)</i><br/>
@@ -48717,7 +48813,7 @@ namespace HearthDb
                 public const string KerriganQueenofBlades_UltraliskToken2 = "BG31_HERO_811t10_G";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string KerriganQueenofBlades_FrenziedToken = "BG31_HERO_811t10e";
@@ -49098,22 +49194,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// When you have space in combat, summon a 3/1 Beast. It attacks immediately.<br/>
+                /// Once you have space each combat, summon a 3/1 Beast. It attacks immediately.<br/>
                 /// Tier-2 3/3 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// When you have space in combat, summon two 3/1 Beasts. They attack immediately.<br/>
+                /// Once you have space each combat, summon two 3/1 Beasts. They attack immediately.<br/>
                 /// Tier-2 6/6 Beast Minion
                 /// </summary>
                 public const string SharptoothSnapper = "BG32_201";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// When you have space in combat, summon two 3/1 Beasts. They attack immediately.<br/>
+                /// Once you have space each combat, summon two 3/1 Beasts. They attack immediately.<br/>
                 /// Tier-2 6/6 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// When you have space in combat, summon a 3/1 Beast. It attacks immediately.<br/>
+                /// Once you have space each combat, summon a 3/1 Beast. It attacks immediately.<br/>
                 /// Tier-2 3/3 Beast Minion
                 /// </summary>
                 public const string SharptoothSnapper_SharptoothSnapper = "BG32_201_G";
@@ -49286,23 +49382,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.1At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
-                /// Tier-2 1/2 Pirate Minion<br/>
+                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.2At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
+                /// Tier-3 2/4 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.2At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
-                /// Tier-2 2/4 Pirate Minion
+                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.4At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
+                /// Tier-3 4/8 Pirate Minion
                 /// </summary>
                 public const string SurfingSylvar = "BG32_235";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.2At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
-                /// Tier-2 2/4 Pirate Minion<br/>
+                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.4At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
+                /// Tier-3 4/8 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.1At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
-                /// Tier-2 1/2 Pirate Minion
+                /// At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.2At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.<br/>
+                /// Tier-3 2/4 Pirate Minion
                 /// </summary>
                 public const string SurfingSylvar_SurfingSylvar = "BG32_235_G";
 
@@ -49336,46 +49432,46 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Choose One -</b> Your Tavern spells give an extra +1 Attack this game; or +1 Health.<br/>
-                /// Tier-2 3/4 Minion<br/>
+                /// <b>Choose One -</b> Your Tavern spells give an extra +{0} Attack this game; or +{0} Health.<br/>
+                /// Tier-3 4/5 Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Choose One -</b> Your Tavern spells give an extra +2 Attack this game; or +2 Health.<br/>
-                /// Tier-2 6/8 Minion
+                /// <b>Choose One -</b> Your Tavern spells give an extra +{0} Attack this game; or +{0} Health.<br/>
+                /// Tier-3 8/10 Minion
                 /// </summary>
                 public const string IntrepidBotanist = "BG32_237";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Choose One -</b> Your Tavern spells give an extra +2 Attack this game; or +2 Health.<br/>
-                /// Tier-2 6/8 Minion<br/>
+                /// <b>Choose One -</b> Your Tavern spells give an extra +{0} Attack this game; or +{0} Health.<br/>
+                /// Tier-3 8/10 Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Choose One -</b> Your Tavern spells give an extra +1 Attack this game; or +1 Health.<br/>
-                /// Tier-2 3/4 Minion
+                /// <b>Choose One -</b> Your Tavern spells give an extra +{0} Attack this game; or +{0} Health.<br/>
+                /// Tier-3 4/5 Minion
                 /// </summary>
                 public const string IntrepidBotanist_IntrepidBotanist = "BG32_237_G";
 
                 /// <summary>
-                /// Your Tavern spells give an extra +2 Attack this game.<br/>
+                /// Your Tavern spells give an extra +{0} Attack this game.<br/>
                 /// 0-Cost Spell
                 /// </summary>
                 public const string IntrepidBotanist_PristineLilies = "BG32_237_Gt";
 
                 /// <summary>
-                /// Your Tavern spells give an extra +2 Health this game.<br/>
+                /// Your Tavern spells give an extra +{0} Health this game.<br/>
                 /// 0-Cost Spell
                 /// </summary>
                 public const string IntrepidBotanist_GiantDewdrop = "BG32_237_Gt2";
 
                 /// <summary>
-                /// Your Tavern spells give an extra +1 Attack this game.<br/>
+                /// Your Tavern spells give an extra +{0} Attack this game.<br/>
                 /// 0-Cost Spell
                 /// </summary>
                 public const string IntrepidBotanist_PristineLiliesToken = "BG32_237t";
 
                 /// <summary>
-                /// Your Tavern spells give an extra +1 Health this game.<br/>
+                /// Your Tavern spells give an extra +{0} Health this game.<br/>
                 /// 0-Cost Spell
                 /// </summary>
                 public const string IntrepidBotanist_GiantDewdropToken = "BG32_237t2";
@@ -49453,7 +49549,7 @@ namespace HearthDb
                 public const string FlightyScout_FlightyScout = "BG32_330_G";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string FlightyScout_Flighty = "BG32_330_Ge";
@@ -49843,22 +49939,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// At the end of your turn, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-5 6/5 Dragon/Demon Minion<br/>
+                /// Tier-6 8/7 Dragon/Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// At the end of your turn, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-5 12/10 Dragon/Demon Minion
+                /// Tier-6 16/14 Dragon/Demon Minion
                 /// </summary>
                 public const string FelfireConjurer = "BG32_821";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// At the end of your turn, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-5 12/10 Dragon/Demon Minion<br/>
+                /// Tier-6 16/14 Dragon/Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// At the end of your turn, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-5 6/5 Dragon/Demon Minion
+                /// Tier-6 8/7 Dragon/Demon Minion
                 /// </summary>
                 public const string FelfireConjurer_FelfireConjurer = "BG32_821_G";
 
@@ -50177,22 +50273,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// When you sell this, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-3 4/4 Murloc Minion<br/>
+                /// Tier-2 3/3 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// When you sell this, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-3 8/8 Murloc Minion
+                /// Tier-2 6/6 Murloc Minion
                 /// </summary>
                 public const string ShoalfinMystic = "BG32_860";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// When you sell this, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-3 8/8 Murloc Minion<br/>
+                /// Tier-2 6/6 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// When you sell this, your Tavern spells give an extra +{0}/+{1} this game.<br/>
-                /// Tier-3 4/4 Murloc Minion
+                /// Tier-2 3/3 Murloc Minion
                 /// </summary>
                 public const string ShoalfinMystic_ShoalfinMystic = "BG32_860_G";
 
@@ -50321,44 +50417,44 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// <b>Taunt</b> <b>Deathrattle:</b> Get a Staff of Enrichment.<br/>
-                /// Tier-5 5/3 Demon Minion<br/>
+                /// Tier-4 4/3 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// <b>Taunt</b> <b>Deathrattle:</b> Get 2 Staffs of Enrichment.<br/>
-                /// Tier-5 10/6 Demon Minion
+                /// Tier-4 8/6 Demon Minion
                 /// </summary>
                 public const string Shadowdancer = "BG32_891";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// <b>Taunt</b> <b>Deathrattle:</b> Get 2 Staffs of Enrichment.<br/>
-                /// Tier-5 10/6 Demon Minion<br/>
+                /// Tier-4 8/6 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// <b>Taunt</b> <b>Deathrattle:</b> Get a Staff of Enrichment.<br/>
-                /// Tier-5 5/3 Demon Minion
+                /// Tier-4 4/3 Demon Minion
                 /// </summary>
                 public const string Shadowdancer_Shadowdancer = "BG32_891_G";
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +1/+1.<br/>
-                /// Tier-6 6/6 Demon Minion<br/>
+                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +{0}/+{1}.<br/>
+                /// Tier-5 5/5 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +1/+1, twice.<br/>
-                /// Tier-6 12/12 Demon Minion
+                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +{0}/+{1}, twice.<br/>
+                /// Tier-5 10/10 Demon Minion
                 /// </summary>
                 public const string DreamInquisitor = "BG32_892";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +1/+1, twice.<br/>
-                /// Tier-6 12/12 Demon Minion<br/>
+                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +{0}/+{1}, twice.<br/>
+                /// Tier-5 10/10 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +1/+1.<br/>
-                /// Tier-6 6/6 Demon Minion
+                /// Whenever you cast a Tavern spell, deal 1 damage to your hero and give your Demons +{0}/+{1}.<br/>
+                /// Tier-5 5/5 Demon Minion
                 /// </summary>
                 public const string DreamInquisitor_DreamInquisitor = "BG32_892_G";
 
@@ -50447,6 +50543,12 @@ namespace HearthDb
                 /// Enchantment
                 /// </summary>
                 public const string ForestLordCenarius_PowerOfAncients = "BG32_HERO_001_Buddye";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string ForestLordCenarius_YoungCenarius = "BG32_HERO_001_SKIN_A";
 
                 /// <summary>
                 /// Increase your maximum Gold by 1.<br/>
@@ -50567,7 +50669,7 @@ namespace HearthDb
                 public const string ExtravagantScale = "BG32_MagicItem_230";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string ExtravagantScale_ExtravagantEnchantment = "BG32_MagicItem_230e";
@@ -50634,7 +50736,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// After you buy a minion, get a <b>Magnetic</b> Satellite with its stats. <i>(Twice per turn.)</i>2After you buy a minion, get a <b>Magnetic</b> Satellite with its stats. <i>({0} left)</i><br/>
-                /// 1-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string ReusableBatteries = "BG32_MagicItem_278";
 
@@ -50694,7 +50796,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// At the end of your turn, this plays {0} <b>Blood Gems</b> on a friendly minion of each type.<br/>
-                /// 2-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string AggemSticker = "BG32_MagicItem_284";
 
@@ -50760,7 +50862,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Discover</b> a Tier 6 minion with a type. At the start of each turn, get another copy of it.<br/>
-                /// 2-Cost BattlegroundTrinket
+                /// 1-Cost BattlegroundTrinket
                 /// </summary>
                 public const string PortableFactory_PortableFactoryToken = "BG32_MagicItem_361t";
 
@@ -50928,7 +51030,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// After you cast {1} spells, this plays a <b>Blood Gem</b> on all your minions. <i>({0} left!)</i><br/>
-                /// 2-Cost BattlegroundTrinket
+                /// 3-Cost BattlegroundTrinket
                 /// </summary>
                 public const string BloodboundEarrings = "BG32_MagicItem_808";
 
@@ -51120,7 +51222,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Spellcraft:</b> Give a Murloc a random <b>Bonus Keyword</b>.<br/>
-                /// 3-Cost BattlegroundTrinket
+                /// 4-Cost BattlegroundTrinket
                 /// </summary>
                 public const string VibrantBubble = "BG32_MagicItem_892";
 
@@ -51299,7 +51401,7 @@ namespace HearthDb
                 public const string GrifterPortrait = "BG32_MagicItem_957";
 
                 /// <summary>
-                /// <b>Start of Combat:</b> Give the highest-Health minion from your hand +4/+4. When you have space, summon it for this combat only.<br/>
+                /// <b>Start of Combat:</b> Give the highest-Health minion from your hand +4/+4. Once you have space, summon it for this combat only.<br/>
                 /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string CrochetedSungill = "BG32_MagicItem_960";
@@ -52403,22 +52505,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// <b>Taunt</b>, <b>Divine Shield</b> <b>Deathrattle:</b> Get a Sanctify.<br/>
-                /// Tier-5 4/2 Mechanical Minion<br/>
+                /// Tier-4 4/1 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// <b>Taunt</b>, <b>Divine Shield</b> <b>Deathrattle:</b> Get 2 Sanctifies.<br/>
-                /// Tier-5 8/4 Mechanical Minion
+                /// Tier-4 8/2 Mechanical Minion
                 /// </summary>
                 public const string DivineSparkbot = "BG33_809";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// <b>Taunt</b>, <b>Divine Shield</b> <b>Deathrattle:</b> Get 2 Sanctifies.<br/>
-                /// Tier-5 8/4 Mechanical Minion<br/>
+                /// Tier-4 8/2 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// <b>Taunt</b>, <b>Divine Shield</b> <b>Deathrattle:</b> Get a Sanctify.<br/>
-                /// Tier-5 4/2 Mechanical Minion
+                /// Tier-4 4/1 Mechanical Minion
                 /// </summary>
                 public const string DivineSparkbot_DivineSparkbot = "BG33_809_G";
 
@@ -52471,8 +52573,8 @@ namespace HearthDb
                 public const string WealthyBounty = "BG33_815";
 
                 /// <summary>
-                /// Give your minions with <b>Divine Shield</b> +{0} Attack.6Give your minions with <b>Divine Shield</b> +{0}/+{1}.<br/>
-                /// Tier-5 1-Cost BattlegroundSpell
+                /// Give your minions with <b>Divine Shield</b> +{0} Attack.4Give your minions with <b>Divine Shield</b> +{0}/+{1}.<br/>
+                /// Tier-4 1-Cost BattlegroundSpell
                 /// </summary>
                 public const string Sanctify = "BG33_817";
 
@@ -52600,23 +52702,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Whenever you cast a Tavern spell, gain +{0}/+{1}.<br/>
-                /// Tier-2 2/3 Pirate Minion<br/>
+                /// Whenever you cast a Tavern spell, give your Pirates +{0}/+{1}.<br/>
+                /// Tier-6 6/6 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Whenever you cast a Tavern spell, gain +{0}/+{1}.<br/>
-                /// Tier-2 4/6 Pirate Minion
+                /// Whenever you cast a Tavern spell, give your Pirates +{0}/+{1} twice.<br/>
+                /// Tier-6 12/12 Pirate Minion
                 /// </summary>
                 public const string WizenedCaptain = "BG33_826";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Whenever you cast a Tavern spell, gain +{0}/+{1}.<br/>
-                /// Tier-2 4/6 Pirate Minion<br/>
+                /// Whenever you cast a Tavern spell, give your Pirates +{0}/+{1} twice.<br/>
+                /// Tier-6 12/12 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Whenever you cast a Tavern spell, gain +{0}/+{1}.<br/>
-                /// Tier-2 2/3 Pirate Minion
+                /// Whenever you cast a Tavern spell, give your Pirates +{0}/+{1}.<br/>
+                /// Tier-6 6/6 Pirate Minion
                 /// </summary>
                 public const string WizenedCaptain_WizenedCaptain = "BG33_826_G";
 
@@ -52914,22 +53016,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Whenever a friendly Quilboar attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Whenever a friendly <b>Rally</b> minion attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-6 5/5 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Whenever a friendly Quilboar attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Whenever a friendly <b>Rally</b> minion attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-6 10/10 Quilboar Minion
                 /// </summary>
                 public const string BloodsnoutWarlord = "BG33_884";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Whenever a friendly Quilboar attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Whenever a friendly <b>Rally</b> minion attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-6 10/10 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Whenever a friendly Quilboar attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Whenever a friendly <b>Rally</b> minion attacks, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-6 5/5 Quilboar Minion
                 /// </summary>
                 public const string BloodsnoutWarlord_BloodsnoutWarlord = "BG33_884_G";
@@ -53052,23 +53154,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// After you play a card from Tier 3 or below, give your Murlocs +{0}/+{1}.<br/>
-                /// Tier-6 3/8 Murloc Minion<br/>
+                /// After you play a card from Tier {2} or below, give your Murlocs +{0}/+{1}.<br/>
+                /// Tier-6 3/7 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// After you play a card from Tier 3 or below, give your Murlocs +{0}/+{1}.<br/>
-                /// Tier-6 6/16 Murloc Minion
+                /// After you play a card from Tier {2} or below, give your Murlocs +{0}/+{1}.<br/>
+                /// Tier-6 6/14 Murloc Minion
                 /// </summary>
                 public const string PrimitivePainter = "BG33_893";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// After you play a card from Tier 3 or below, give your Murlocs +{0}/+{1}.<br/>
-                /// Tier-6 6/16 Murloc Minion<br/>
+                /// After you play a card from Tier {2} or below, give your Murlocs +{0}/+{1}.<br/>
+                /// Tier-6 6/14 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// After you play a card from Tier 3 or below, give your Murlocs +{0}/+{1}.<br/>
-                /// Tier-6 3/8 Murloc Minion
+                /// After you play a card from Tier {2} or below, give your Murlocs +{0}/+{1}.<br/>
+                /// Tier-6 3/7 Murloc Minion
                 /// </summary>
                 public const string PrimitivePainter_PrimitivePainter = "BG33_893_G";
 
@@ -53843,22 +53945,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// After you <b>Magnetize</b> a minion, give your minions +{0}/+{1}.<br/>
-                /// Tier-6 8/7 Mechanical Minion<br/>
+                /// Tier-5 5/5 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// After you <b>Magnetize</b> a minion, give your minions +{0}/+{1}.<br/>
-                /// Tier-6 16/14 Mechanical Minion
+                /// Tier-5 10/10 Mechanical Minion
                 /// </summary>
                 public const string JunkJouster = "BG34_175";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// After you <b>Magnetize</b> a minion, give your minions +{0}/+{1}.<br/>
-                /// Tier-6 16/14 Mechanical Minion<br/>
+                /// Tier-5 10/10 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// After you <b>Magnetize</b> a minion, give your minions +{0}/+{1}.<br/>
-                /// Tier-6 8/7 Mechanical Minion
+                /// Tier-5 5/5 Mechanical Minion
                 /// </summary>
                 public const string JunkJouster_JunkJouster = "BG34_175_G";
 
@@ -55323,7 +55425,7 @@ namespace HearthDb
                 public const string BroodOfNozdormu = "BG34_889";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string BroodofNozdormu_BronzeFlightEnchantment = "BG34_889e";
@@ -55512,28 +55614,28 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// After you buy a minion, give it +{0}/+{1} and double its stats. <i>(Once per turn.)</i><br/>
+                /// <b>Activate ({2}):</b> Give the next minion you buy this turn +{0}/+{1} and double its stats.<br/>
                 /// Tier-7 10/10 Elemental Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// After you buy a minion, give it +{0}/+{1} and triple its stats. <i>(Once per turn.)</i><br/>
+                /// <b>Activate (0):</b> Give the next minion you buy this turn +{0}/+{1} and triple its stats.<br/>
                 /// Tier-7 20/20 Elemental Minion
                 /// </summary>
                 public const string StoneAgeSlab = "BG34_950";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// After you buy a minion, give it +{0}/+{1} and triple its stats. <i>(Once per turn.)</i><br/>
+                /// <b>Activate (0):</b> Give the next minion you buy this turn +{0}/+{1} and triple its stats.<br/>
                 /// Tier-7 20/20 Elemental Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// After you buy a minion, give it +{0}/+{1} and double its stats. <i>(Once per turn.)</i><br/>
+                /// <b>Activate ({2}):</b> Give the next minion you buy this turn +{0}/+{1} and double its stats.<br/>
                 /// Tier-7 10/10 Elemental Minion
                 /// </summary>
                 public const string StoneAgeSlab_StoneAgeSlab = "BG34_950_G";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// Stats set to {2}/{3}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string StoneAgeSlab_SlabGrownEnchantment = "BG34_950e";
@@ -55543,6 +55645,12 @@ namespace HearthDb
                 /// Enchantment
                 /// </summary>
                 public const string StoneAgeSlab_StonyEnchantment = "BG34_950e2";
+
+                /// <summary>
+                /// Give the next minion you buy +<br/>
+                /// Enchantment
+                /// </summary>
+                public const string StoneAgeSlab_StoneAgeSlabPlayerEnchDnt = "BG34_950pe";
 
                 /// <summary>
                 /// Give your minions +{0}/+{1}. Give Golden ones another +{0}/+{1}.<br/>
@@ -55631,22 +55739,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// <b>Battlecry and Deathrattle:</b> Gain {0} Gold next turn.<br/>
-                /// Tier-3 4/2 Pirate Minion<br/>
+                /// Tier-3 6/4 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// <b>Battlecry and Deathrattle:</b> Gain {0} Gold next turn.<br/>
-                /// Tier-3 8/4 Pirate Minion
+                /// Tier-3 12/8 Pirate Minion
                 /// </summary>
                 public const string TimewarpedBusker = "BG34_Giant_001";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// <b>Battlecry and Deathrattle:</b> Gain {0} Gold next turn.<br/>
-                /// Tier-3 8/4 Pirate Minion<br/>
+                /// Tier-3 12/8 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// <b>Battlecry and Deathrattle:</b> Gain {0} Gold next turn.<br/>
-                /// Tier-3 4/2 Pirate Minion
+                /// Tier-3 6/4 Pirate Minion
                 /// </summary>
                 public const string TimewarpedBusker_TimewarpedBusker = "BG34_Giant_001_G";
 
@@ -55967,22 +56075,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// After you play an Elemental, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 10/10 Minion<br/>
+                /// Tier-5 10/10 Elemental Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// After you play an Elemental, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 20/20 Minion
+                /// Tier-5 20/20 Elemental Minion
                 /// </summary>
                 public const string TimewarpedNomi = "BG34_Giant_032";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// After you play an Elemental, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 20/20 Minion<br/>
+                /// Tier-5 20/20 Elemental Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// After you play an Elemental, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 10/10 Minion
+                /// Tier-5 10/10 Elemental Minion
                 /// </summary>
                 public const string TimewarpedNomi_TimewarpedNomi = "BG34_Giant_032_G";
 
@@ -56161,22 +56269,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// Whenever a friendly minion gains Attack, give it +{1} Health.<br/>
-                /// Tier-3 3/8 Minion<br/>
+                /// Tier-3 3/8 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// Whenever a friendly minion gains Attack, give it +{1} Health.<br/>
-                /// Tier-3 6/16 Minion
+                /// Tier-3 6/16 Dragon Minion
                 /// </summary>
                 public const string TimewarpedWhelpSmuggler = "BG34_Giant_064";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// Whenever a friendly minion gains Attack, give it +{1} Health.<br/>
-                /// Tier-3 6/16 Minion<br/>
+                /// Tier-3 6/16 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// Whenever a friendly minion gains Attack, give it +{1} Health.<br/>
-                /// Tier-3 3/8 Minion
+                /// Tier-3 3/8 Dragon Minion
                 /// </summary>
                 public const string TimewarpedWhelpSmuggler_TimewarpedWhelpSmuggler = "BG34_Giant_064_G";
 
@@ -56204,22 +56312,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// The Tavern always offers {0} extra Tavern spell. Your Tavern spells give an extra +1/+1.<br/>
+                /// The Tavern always offers {0} extra Tavern spell. Your Tavern spells give an extra +2/+2.<br/>
                 /// Tier-3 5/7 Elemental/Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// The Tavern always offers {0} extra Tavern spells. Your Tavern spells give an extra +2/+2.<br/>
+                /// The Tavern always offers {0} extra Tavern spells. Your Tavern spells give an extra +4/+4.<br/>
                 /// Tier-3 10/14 Elemental/Pirate Minion
                 /// </summary>
                 public const string TimewarpedLubber = "BG34_Giant_066";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// The Tavern always offers {0} extra Tavern spells. Your Tavern spells give an extra +2/+2.<br/>
+                /// The Tavern always offers {0} extra Tavern spells. Your Tavern spells give an extra +4/+4.<br/>
                 /// Tier-3 10/14 Elemental/Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// The Tavern always offers {0} extra Tavern spell. Your Tavern spells give an extra +1/+1.<br/>
+                /// The Tavern always offers {0} extra Tavern spell. Your Tavern spells give an extra +2/+2.<br/>
                 /// Tier-3 5/7 Elemental/Pirate Minion
                 /// </summary>
                 public const string TimewarpedLubber_TimewarpedLubber = "BG34_Giant_066_G";
@@ -56408,22 +56516,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Avenge ({0}):</b> Increase your maximum Gold by ({1}).<br/>
+                /// <b>Avenge ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 2/7 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Avenge ({0}):</b> Increase your maximum Gold by ({1}).<br/>
+                /// <b>Avenge ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 4/14 Undead Minion
                 /// </summary>
                 public const string TimewarpedRecycler = "BG34_Giant_082";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Avenge ({0}):</b> Increase your maximum Gold by ({1}).<br/>
+                /// <b>Avenge ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 4/14 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Avenge ({0}):</b> Increase your maximum Gold by ({1}).<br/>
+                /// <b>Avenge ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 2/7 Undead Minion
                 /// </summary>
                 public const string TimewarpedRecycler_TimewarpedRecycler = "BG34_Giant_082_G";
@@ -56561,7 +56669,7 @@ namespace HearthDb
                 public const string TimewarpedSeaGlass_TimewarpedSeaGlass = "BG34_Giant_110_G";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string TimewarpedSeaGlass_PolishedAndSharpenedEnchantment = "BG34_Giant_110e";
@@ -56653,22 +56761,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// After you trigger a <b>Deathrattle</b>, gain +{0}/+{1} permanently.<br/>
-                /// Tier-3 4/4 Beast Minion<br/>
+                /// Tier-3 4/3 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// After you trigger a <b>Deathrattle</b>, gain +{0}/+{1} permanently.<br/>
-                /// Tier-3 8/8 Beast Minion
+                /// Tier-3 8/6 Beast Minion
                 /// </summary>
                 public const string TimewarpedSaurolisk = "BG34_Giant_202";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// After you trigger a <b>Deathrattle</b>, gain +{0}/+{1} permanently.<br/>
-                /// Tier-3 8/8 Beast Minion<br/>
+                /// Tier-3 8/6 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// After you trigger a <b>Deathrattle</b>, gain +{0}/+{1} permanently.<br/>
-                /// Tier-3 4/4 Beast Minion
+                /// Tier-3 4/3 Beast Minion
                 /// </summary>
                 public const string TimewarpedSaurolisk_TimewarpedSaurolisk = "BG34_Giant_202_G";
 
@@ -56696,23 +56804,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Whenever you cast a spell, give a friendly minion of each type +{0}/+{1}.<br/>
-                /// Tier-5 12/12 Minion<br/>
+                /// At end of turn, give a friendly minion of each type +{0}/+{1}. <i>(Improved by each Tavern spell you've cast this turn!)</i><br/>
+                /// Tier-5 13/13 All Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Whenever you cast a spell, give a friendly minion of each type +{0}/+{1}.<br/>
-                /// Tier-5 24/24 Minion
+                /// At end of turn, give a friendly minion of each type +{0}/+{1}. <i>(Improved by each Tavern spell you've cast this turn!)</i><br/>
+                /// Tier-5 26/26 All Minion
                 /// </summary>
                 public const string TimewarpedNalaa = "BG34_Giant_205";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Whenever you cast a spell, give a friendly minion of each type +{0}/+{1}.<br/>
-                /// Tier-5 24/24 Minion<br/>
+                /// At end of turn, give a friendly minion of each type +{0}/+{1}. <i>(Improved by each Tavern spell you've cast this turn!)</i><br/>
+                /// Tier-5 26/26 All Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Whenever you cast a spell, give a friendly minion of each type +{0}/+{1}.<br/>
-                /// Tier-5 12/12 Minion
+                /// At end of turn, give a friendly minion of each type +{0}/+{1}. <i>(Improved by each Tavern spell you've cast this turn!)</i><br/>
+                /// Tier-5 13/13 All Minion
                 /// </summary>
                 public const string TimewarpedNalaa_TimewarpedNalaa = "BG34_Giant_205_G";
 
@@ -56784,22 +56892,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the end of your turn, give adjacent Mechs +{0}/+{1}.<br/>
+                /// At the end of your turn, cast Repair Job on adjacent Mechs.<br/>
                 /// Tier-3 6/6 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the end of your turn, give adjacent Mechs +{0}/+{1}.<br/>
+                /// At the end of your turn, cast Repair Job on adjacent Mechs twice.<br/>
                 /// Tier-3 12/12 Mechanical Minion
                 /// </summary>
                 public const string TimewarpedSensei = "BG34_Giant_209";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the end of your turn, give adjacent Mechs +{0}/+{1}.<br/>
+                /// At the end of your turn, cast Repair Job on adjacent Mechs twice.<br/>
                 /// Tier-3 12/12 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the end of your turn, give adjacent Mechs +{0}/+{1}.<br/>
+                /// At the end of your turn, cast Repair Job on adjacent Mechs.<br/>
                 /// Tier-3 6/6 Mechanical Minion
                 /// </summary>
                 public const string TimewarpedSensei_TimewarpedSensei = "BG34_Giant_209_G";
@@ -56915,22 +57023,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// After your hero takes damage, rewind it and give your Demons +{2} Health.<br/>
-                /// Tier-3 5/4 Demon Minion<br/>
+                /// Tier-3 5/6 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// After your hero takes damage, rewind it and give your Demons +{2} Health.<br/>
-                /// Tier-3 10/8 Demon Minion
+                /// Tier-3 10/12 Demon Minion
                 /// </summary>
                 public const string TimewarpedRewinder = "BG34_Giant_300";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// After your hero takes damage, rewind it and give your Demons +{2} Health.<br/>
-                /// Tier-3 10/8 Demon Minion<br/>
+                /// Tier-3 10/12 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// After your hero takes damage, rewind it and give your Demons +{2} Health.<br/>
-                /// Tier-3 5/4 Demon Minion
+                /// Tier-3 5/6 Demon Minion
                 /// </summary>
                 public const string TimewarpedRewinder_TimewarpedRewinder = "BG34_Giant_300_G";
 
@@ -56984,14 +57092,14 @@ namespace HearthDb
                 /// Tier-3 2/9 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Avenge ({0}):</b> Get a <b>Blood Gem</b>. Your <b>Blood Gems</b> give an extra +2/+2 this game.<br/>
+                /// <b>Avenge ({0}):</b> Get 2 <b>Blood Gems</b>. Your <b>Blood Gems</b> give an extra +2/+2 this game.<br/>
                 /// Tier-3 4/18 Quilboar Minion
                 /// </summary>
                 public const string TimewarpedGeomancer = "BG34_Giant_305";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Avenge ({0}):</b> Get a <b>Blood Gem</b>. Your <b>Blood Gems</b> give an extra +2/+2 this game.<br/>
+                /// <b>Avenge ({0}):</b> Get 2 <b>Blood Gems</b>. Your <b>Blood Gems</b> give an extra +2/+2 this game.<br/>
                 /// Tier-3 4/18 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
@@ -57190,22 +57298,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the end of your turn, give adjacent minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
+                /// At the end of your turn, give your minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
                 /// Tier-5 4/9 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the end of your turn, give adjacent minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
+                /// At the end of your turn, give your minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
                 /// Tier-5 8/18 Murloc Minion
                 /// </summary>
                 public const string TimewarpedPainter = "BG34_Giant_319";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the end of your turn, give adjacent minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
+                /// At the end of your turn, give your minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
                 /// Tier-5 8/18 Murloc Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the end of your turn, give adjacent minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
+                /// At the end of your turn, give your minions +{0}/+{1}. After you play a card from Tier 3 or below, improve this.<br/>
                 /// Tier-5 4/9 Murloc Minion
                 /// </summary>
                 public const string TimewarpedPainter_TimewarpedPainter = "BG34_Giant_319_G";
@@ -57423,22 +57531,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// <b>Deathrattle:</b> Get a copy of the enemy minion that killed this with full Health and enchantments.<br/>
-                /// Tier-5 1/1 Undead Minion<br/>
+                /// Tier-3 1/1 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// <b>Deathrattle:</b> Get 2 copies of the enemy minion that killed this with full Health and enchantments.<br/>
-                /// Tier-5 2/2 Undead Minion
+                /// Tier-3 2/2 Undead Minion
                 /// </summary>
                 public const string TimewarpedRadioStar = "BG34_Giant_330";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// <b>Deathrattle:</b> Get 2 copies of the enemy minion that killed this with full Health and enchantments.<br/>
-                /// Tier-5 2/2 Undead Minion<br/>
+                /// Tier-3 2/2 Undead Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// <b>Deathrattle:</b> Get a copy of the enemy minion that killed this with full Health and enchantments.<br/>
-                /// Tier-5 1/1 Undead Minion
+                /// Tier-3 1/1 Undead Minion
                 /// </summary>
                 public const string TimewarpedRadioStar_TimewarpedRadioStar = "BG34_Giant_330_G";
 
@@ -57619,36 +57727,36 @@ namespace HearthDb
                 public const string TimewarpedUpstart_TimewarpedUpstart = "BG34_Giant_361_G";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string TimewarpedUpstart_Upstarted = "BG34_Giant_361_Ge";
 
                 /// <summary>
-                /// Health set to {1}.<br/>
+                /// +{1} Health.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string TimewarpedUpstart_UpstartedEnchantment = "BG34_Giant_361e";
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
-                /// Tier-5 6/6 Beast Minion<br/>
+                /// <b>Deathrattle:</b> Cast Goldrinn's Blessing twice.<br/>
+                /// Tier-5 12/12 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
-                /// Tier-5 12/12 Beast Minion
+                /// <b>Deathrattle:</b> Cast Goldrinn's Blessing four times.<br/>
+                /// Tier-5 24/24 Beast Minion
                 /// </summary>
                 public const string TimewarpedGoldrinn = "BG34_Giant_362";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
-                /// Tier-5 12/12 Beast Minion<br/>
+                /// <b>Deathrattle:</b> Cast Goldrinn's Blessing four times.<br/>
+                /// Tier-5 24/24 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
-                /// Tier-5 6/6 Beast Minion
+                /// <b>Deathrattle:</b> Cast Goldrinn's Blessing twice.<br/>
+                /// Tier-5 12/12 Beast Minion
                 /// </summary>
                 public const string TimewarpedGoldrinn_TimewarpedGoldrinn = "BG34_Giant_362_G";
 
@@ -57662,7 +57770,7 @@ namespace HearthDb
                 /// Your Beasts have increased stats for the rest of the game.<br/>
                 /// Enchantment
                 /// </summary>
-                public const string TimewarpedGoldrinn_TimewarpedGoldrinnPlayerEnchantDnt = "BG34_Giant_362pe";
+                public const string TimewarpedGoldrinn_GoldrinnsBlessingPlayerEnchantDnt = "BG34_Giant_362pe";
 
                 /// <summary>
                 /// Normal (this):<br/>
@@ -57776,22 +57884,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the start of your turn, consume the Demon to the right to gain its stats and {0} Gold.<br/>
+                /// <b>Activate ({1}):</b> Consume another friendly minion to gain its stats and {0} Gold.<br/>
                 /// Tier-3 5/5 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the start of your turn, consume the Demon to the right to gain twice its stats and {0} Gold.<br/>
+                /// <b>Activate ({1}):</b> Consume another friendly minion to gain double its stats and {0} Gold.<br/>
                 /// Tier-3 10/10 Demon Minion
                 /// </summary>
                 public const string TimewarpedDevourer = "BG34_Giant_583";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the start of your turn, consume the Demon to the right to gain twice its stats and {0} Gold.<br/>
+                /// <b>Activate ({1}):</b> Consume another friendly minion to gain double its stats and {0} Gold.<br/>
                 /// Tier-3 10/10 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the start of your turn, consume the Demon to the right to gain its stats and {0} Gold.<br/>
+                /// <b>Activate ({1}):</b> Consume another friendly minion to gain its stats and {0} Gold.<br/>
                 /// Tier-3 5/5 Demon Minion
                 /// </summary>
                 public const string TimewarpedDevourer_TimewarpedDevourer = "BG34_Giant_583_G";
@@ -58194,22 +58302,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// If you have any unspent Gold at the end of your turn, increase your maximum Gold by 1.<br/>
+                /// <b>Activate ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 6/8 Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// If you have any unspent Gold at the end of your turn, increase your maximum Gold by 2.<br/>
+                /// <b>Activate ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 12/16 Minion
                 /// </summary>
                 public const string TimewarpedTipper = "BG34_Giant_604";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// If you have any unspent Gold at the end of your turn, increase your maximum Gold by 2.<br/>
+                /// <b>Activate ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 12/16 Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// If you have any unspent Gold at the end of your turn, increase your maximum Gold by 1.<br/>
+                /// <b>Activate ({0}):</b> Increase your maximum Gold by {1}.<br/>
                 /// Tier-3 6/8 Minion
                 /// </summary>
                 public const string TimewarpedTipper_TimewarpedTipper = "BG34_Giant_604_G";
@@ -58609,7 +58717,7 @@ namespace HearthDb
                 public const string TimewarpedWargear_TimewarpedWargearEnchantment = "BG34_Giant_677e";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string TimewarpedWargear_GearedUpEnchantment = "BG34_Giant_677e2";
@@ -58660,22 +58768,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Also damages adjacent minions. <b>Rally:</b> If you control 4 Golden minions, gain <b>Divine Shield</b>.<br/>
+                /// Also damages adjacent minions. <b>Rally:</b> If you control another Golden minion, gain <b>Divine Shield</b>.<br/>
                 /// Tier-5 12/12 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Also damages adjacent minions. <b>Rally:</b> If you control 4 Golden minions, gain <b>Divine Shield</b>.<br/>
+                /// Also damages adjacent minions. <b>Rally:</b> If you control another Golden minion, gain <b>Divine Shield</b>.<br/>
                 /// Tier-5 24/24 Pirate Minion
                 /// </summary>
                 public const string TimewarpedCollector = "BG34_Giant_680";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Also damages adjacent minions. <b>Rally:</b> If you control 4 Golden minions, gain <b>Divine Shield</b>.<br/>
+                /// Also damages adjacent minions. <b>Rally:</b> If you control another Golden minion, gain <b>Divine Shield</b>.<br/>
                 /// Tier-5 24/24 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Also damages adjacent minions. <b>Rally:</b> If you control 4 Golden minions, gain <b>Divine Shield</b>.<br/>
+                /// Also damages adjacent minions. <b>Rally:</b> If you control another Golden minion, gain <b>Divine Shield</b>.<br/>
                 /// Tier-5 12/12 Pirate Minion
                 /// </summary>
                 public const string TimewarpedCollector_TimewarpedCollector = "BG34_Giant_680_G";
@@ -58742,14 +58850,14 @@ namespace HearthDb
                 /// Tier-5 8/9 All Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Start of Combat:</b> Gain twice the stats of 3 friendly minions of different types. <i>(except Timewarped Mythrax)</i>.<br/>
+                /// <b>Start of Combat:</b> Gain twice the stats of 3 friendly minions of different types <i>(except <b>Timewarp</b>ed Mythrax)</i>.<br/>
                 /// Tier-5 16/18 All Minion
                 /// </summary>
                 public const string TimewarpedMythrax = "BG34_Giant_684";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Start of Combat:</b> Gain twice the stats of 3 friendly minions of different types. <i>(except Timewarped Mythrax)</i>.<br/>
+                /// <b>Start of Combat:</b> Gain twice the stats of 3 friendly minions of different types <i>(except <b>Timewarp</b>ed Mythrax)</i>.<br/>
                 /// Tier-5 16/18 All Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
@@ -58871,6 +58979,12 @@ namespace HearthDb
                 public const string TimeTwisterChromie = "BG34_HERO_001";
 
                 /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string TimeTwisterChromie_TimeHeroChromie = "BG34_HERO_001_SKIN_A";
+
+                /// <summary>
                 /// <b>Refresh</b> the Tavern with Tavern spells.<br/>
                 /// 0-Cost HeroPower
                 /// </summary>
@@ -58895,6 +59009,12 @@ namespace HearthDb
                 public const string Morchie = "BG34_HERO_004";
 
                 /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string Morchie_MorchE = "BG34_HERO_004_SKIN_B";
+
+                /// <summary>
                 /// On Turn 5, visit the Minor <b>Timewarp</b>. <i>({0} turns left!)</i>4On Turn 5, visit the Minor <b>Timewarp</b>. <i>(Done!)</i><br/>
                 /// HeroPower
                 /// </summary>
@@ -58914,7 +59034,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Casts When Bought</b> Make 'Boon of Light' your second Hero Power.<br/>
-                /// Tier-3 2-Cost BattlegroundSpell
+                /// Tier-3 1-Cost BattlegroundSpell
                 /// </summary>
                 public const string PowerOfGeorge = "BG34_HeroPowerSpell_006";
 
@@ -58944,7 +59064,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Casts When Bought</b> Make 'Natural Balance' your second Hero Power.<br/>
-                /// Tier-3 2-Cost BattlegroundSpell
+                /// Tier-3 1-Cost BattlegroundSpell
                 /// </summary>
                 public const string PowerOfGuff = "BG34_HeroPowerSpell_015";
 
@@ -59120,22 +59240,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Avenge ({0}):</b> Get an Azerite Empowerment.<br/>
+                /// At the end of your turn, cast Azerite Empowerment twice.<br/>
                 /// Tier-5 8/12 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Avenge ({0}):</b> Get 2 Azerite Empowerments.<br/>
+                /// At the end of your turn, cast Azerite Empowerment four times.<br/>
                 /// Tier-5 16/24 Dragon Minion
                 /// </summary>
                 public const string TimewarpedPrismscale = "BG34_PreMadeChamp_022";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Avenge ({0}):</b> Get 2 Azerite Empowerments.<br/>
+                /// At the end of your turn, cast Azerite Empowerment four times.<br/>
                 /// Tier-5 16/24 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Avenge ({0}):</b> Get an Azerite Empowerment.<br/>
+                /// At the end of your turn, cast Azerite Empowerment twice.<br/>
                 /// Tier-5 8/12 Dragon Minion
                 /// </summary>
                 public const string TimewarpedPrismscale_TimewarpedPrismscale = "BG34_PreMadeChamp_022_G";
@@ -59358,44 +59478,44 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the start of your turn, get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
+                /// <b>Activate ({1}):</b> Get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
                 /// Tier-5 12/8 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the start of your turn, get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
+                /// <b>Activate ({1}):</b> Get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
                 /// Tier-5 24/16 Quilboar Minion
                 /// </summary>
                 public const string TimewarpedBloodbinder = "BG34_PreMadeChamp_076";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the start of your turn, get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
+                /// <b>Activate ({1}):</b> Get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
                 /// Tier-5 24/16 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the start of your turn, get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
+                /// <b>Activate ({1}):</b> Get {0} <b>Blood Gems</b>. They also count as Tavern spells.<br/>
                 /// Tier-5 12/8 Quilboar Minion
                 /// </summary>
                 public const string TimewarpedBloodbinder_TimewarpedBloodbinder = "BG34_PreMadeChamp_076_G";
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the start of your turn, discard a spell for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// <b>Activate ({1}):</b> Discard a card for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-5 7/13 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the start of your turn, discard a spell for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// <b>Activate ({1}):</b> Discard a card for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-5 14/26 Quilboar Minion
                 /// </summary>
                 public const string TimewarpedBandit = "BG34_PreMadeChamp_078";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the start of your turn, discard a spell for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// <b>Activate ({1}):</b> Discard a card for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-5 14/26 Quilboar Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the start of your turn, discard a spell for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// <b>Activate ({1}):</b> Discard a card for this to play {0} <b>Blood Gems</b> on all your minions.<br/>
                 /// Tier-5 7/13 Quilboar Minion
                 /// </summary>
                 public const string TimewarpedBandit_TimewarpedBandit = "BG34_PreMadeChamp_078_G";
@@ -59627,7 +59747,7 @@ namespace HearthDb
                 public const string TimewarpedRatInACage = "BG34_Treasure_905";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string TimewarpedRatinaCage_RatInACageEnchantment = "BG34_Treasure_905e";
@@ -60355,22 +60475,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// Whenever you summon a Beast, give it +{1} Attack and improve this permanently.<br/>
-                /// Tier-5 3/9 Beast Minion<br/>
+                /// Tier-5 3/8 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// Whenever you summon a Beast, give it +{1} Attack and improve this permanently.<br/>
-                /// Tier-5 6/18 Beast Minion
+                /// Tier-5 6/16 Beast Minion
                 /// </summary>
                 public const string LurkingLeviathan = "BG35_602";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// Whenever you summon a Beast, give it +{1} Attack and improve this permanently.<br/>
-                /// Tier-5 6/18 Beast Minion<br/>
+                /// Tier-5 6/16 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// Whenever you summon a Beast, give it +{1} Attack and improve this permanently.<br/>
-                /// Tier-5 3/9 Beast Minion
+                /// Tier-5 3/8 Beast Minion
                 /// </summary>
                 public const string LurkingLeviathan_LurkingLeviathan = "BG35_602_G";
 
@@ -60528,22 +60648,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Once this reaches {0} Attack, gain <b>Divine Shield</b>.6Once this reaches {0} Attack, gain <b>Divine Shield</b>. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently.6<b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently. <i>(Done!)</i><br/>
                 /// Tier-1 3/3 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Once this reaches {0} Attack, gain <b>Divine Shield</b>.6Once this reaches {0} Attack, gain <b>Divine Shield</b>. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently.6<b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently. <i>(Done!)</i><br/>
                 /// Tier-1 6/6 Dragon Minion
                 /// </summary>
                 public const string ScarletSurvivor = "BG35_814";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Once this reaches {0} Attack, gain <b>Divine Shield</b>.6Once this reaches {0} Attack, gain <b>Divine Shield</b>. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently.6<b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently. <i>(Done!)</i><br/>
                 /// Tier-1 6/6 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Once this reaches {0} Attack, gain <b>Divine Shield</b>.6Once this reaches {0} Attack, gain <b>Divine Shield</b>. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently.6<b>Mission:</b> Once this reaches {0} Attack, gain <b>Divine Shield</b> permanently. <i>(Done!)</i><br/>
                 /// Tier-1 3/3 Dragon Minion
                 /// </summary>
                 public const string ScarletSurvivor_ScarletSurvivor = "BG35_814_G";
@@ -60850,7 +60970,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// After the Tavern is <b>Refreshed</b>, give its minions +{0}/+{1} this turn.<br/>
-                /// 2-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string CursedCrystal = "BG35_MagicItem_150";
 
@@ -60952,7 +61072,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Spellcraft:</b> Destroy a friendly Undead to get a random Undead.<br/>
-                /// 2-Cost BattlegroundTrinket
+                /// 3-Cost BattlegroundTrinket
                 /// </summary>
                 public const string JailerSticker1 = "BG35_MagicItem_306";
 
@@ -61102,7 +61222,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// <b>Start of Combat:</b> Destroy your 3 left-most minions. After your last minion dies, resummon them.<br/>
-                /// 6-Cost BattlegroundTrinket
+                /// 7-Cost BattlegroundTrinket
                 /// </summary>
                 public const string SoulFermenter = "BG35_MagicItem_732";
 
@@ -61120,7 +61240,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Get a Falling Sky Golem. <b>Start of Combat:</b> Give your minions "<b>Deathrattle:</b> Give your minions +{0}/+{1} permanently."<br/>
-                /// 3-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string SkyGolemPortrait = "BG35_MagicItem_740";
 
@@ -61329,7 +61449,7 @@ namespace HearthDb
                 public const string DoubleStitchNeedle_DoubleStitchToken = "BG35_MagicItem_838t";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string DoubleStitchNeedle_DoubleStitchedEnchantmentToken = "BG35_MagicItem_838te";
@@ -61419,7 +61539,7 @@ namespace HearthDb
                 public const string UpstartEmbers = "BG35_MagicItem_862";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string UpstartEmbers_HowEmberRessingEnchantment = "BG35_MagicItem_862e";
@@ -61562,22 +61682,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// When you sell this, get a 0/2 Tentacle with <b>Taunt</b>.<br/>
+                /// When you sell this, get a 1/1 Tentacle.<br/>
                 /// Tier-1 3/2 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// When you sell this, get two 0/2 Tentacles with <b>Taunt</b>.<br/>
+                /// When you sell this, get two 1/1 Tentacles.<br/>
                 /// Tier-1 6/4 Aberration Minion
                 /// </summary>
                 public const string Zoatroid = "BG36_098";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// When you sell this, get two 0/2 Tentacles with <b>Taunt</b>.<br/>
+                /// When you sell this, get two 1/1 Tentacles.<br/>
                 /// Tier-1 6/4 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// When you sell this, get a 0/2 Tentacle with <b>Taunt</b>.<br/>
+                /// When you sell this, get a 1/1 Tentacle.<br/>
                 /// Tier-1 3/2 Aberration Minion
                 /// </summary>
                 public const string Zoatroid_Zoatroid = "BG36_098_G";
@@ -61606,22 +61726,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// When you sell this, get 2 random Tavern spells. When you play one, discard the other.When you sell this, get 2 random Tavern spells. When you play or <b>Pass</b> one, discard the other.<br/>
+                /// When you sell this, get 2 random Tavern spells. When you cast one, discard the other.When you sell this, get 2 random Tavern spells. When you cast or <b>Pass</b> one, discard the other.<br/>
                 /// Tier-2 1/3 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// When you sell this, get 4 random Tavern spells. When you play two, discard the others.When you sell this, get 4 random Tavern spells. When you play or <b>Pass</b> two, discard the others.<br/>
+                /// When you sell this, get 4 random Tavern spells. When you cast two, discard the others.When you sell this, get 4 random Tavern spells. When you cast or <b>Pass</b> two, discard the others.<br/>
                 /// Tier-2 2/6 Aberration Minion
                 /// </summary>
                 public const string WanderingWillbreaker = "BG36_100";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// When you sell this, get 4 random Tavern spells. When you play two, discard the others.When you sell this, get 4 random Tavern spells. When you play or <b>Pass</b> two, discard the others.<br/>
+                /// When you sell this, get 4 random Tavern spells. When you cast two, discard the others.When you sell this, get 4 random Tavern spells. When you cast or <b>Pass</b> two, discard the others.<br/>
                 /// Tier-2 2/6 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// When you sell this, get 2 random Tavern spells. When you play one, discard the other.When you sell this, get 2 random Tavern spells. When you play or <b>Pass</b> one, discard the other.<br/>
+                /// When you sell this, get 2 random Tavern spells. When you cast one, discard the other.When you sell this, get 2 random Tavern spells. When you cast or <b>Pass</b> one, discard the other.<br/>
                 /// Tier-2 1/3 Aberration Minion
                 /// </summary>
                 public const string WanderingWillbreaker_WanderingWillbreaker = "BG36_100_G";
@@ -61866,22 +61986,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
+                /// <b>Taunt</b>, <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
                 /// Tier-3 2/1 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
+                /// <b>Taunt</b>, <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
                 /// Tier-3 4/2 Aberration Minion
                 /// </summary>
                 public const string DriftingSacrifice = "BG36_113";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
+                /// <b>Taunt</b>, <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
                 /// Tier-3 4/2 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
+                /// <b>Taunt</b>, <b>Reborn</b> <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}.<br/>
                 /// Tier-3 2/1 Aberration Minion
                 /// </summary>
                 public const string DriftingSacrifice_DriftingSacrifice = "BG36_113_G";
@@ -61938,22 +62058,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Deathrattle:</b> Summon an 0/2 Tentacle with <b>Taunt</b>. Give your minions +{0} Attack.<br/>
+                /// <b>Deathrattle:</b> Summon a 1/1 Tentacle. Give your minions +{0} Attack.<br/>
                 /// Tier-2 2/2 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Deathrattle:</b> Summon two 0/2 Tentacles with <b>Taunt</b>. Give your minions +{0} Attack.<br/>
+                /// <b>Deathrattle:</b> Summon two 1/1 Tentacles. Give your minions +{0} Attack.<br/>
                 /// Tier-2 4/4 Aberration Minion
                 /// </summary>
                 public const string UnderrotSpawn = "BG36_116";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Deathrattle:</b> Summon two 0/2 Tentacles with <b>Taunt</b>. Give your minions +{0} Attack.<br/>
+                /// <b>Deathrattle:</b> Summon two 1/1 Tentacles. Give your minions +{0} Attack.<br/>
                 /// Tier-2 4/4 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Deathrattle:</b> Summon an 0/2 Tentacle with <b>Taunt</b>. Give your minions +{0} Attack.<br/>
+                /// <b>Deathrattle:</b> Summon a 1/1 Tentacle. Give your minions +{0} Attack.<br/>
                 /// Tier-2 2/2 Aberration Minion
                 /// </summary>
                 public const string UnderrotSpawn_UnderrotSpawn = "BG36_116_G";
@@ -62167,22 +62287,22 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// When you sell this, <b>Refresh</b> the Tavern with a Fishbait. Your left-most Beast attacks it.<br/>
-                /// Tier-4 4/5 Beast Minion<br/>
+                /// Tier-5 4/5 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// When you sell this, <b>Refresh</b> the Tavern with a Golden Fishbait. Your left-most Beast attacks it.<br/>
-                /// Tier-4 8/10 Beast Minion
+                /// Tier-5 8/10 Beast Minion
                 /// </summary>
                 public const string SnarkyShark = "BG36_206";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// When you sell this, <b>Refresh</b> the Tavern with a Golden Fishbait. Your left-most Beast attacks it.<br/>
-                /// Tier-4 8/10 Beast Minion<br/>
+                /// Tier-5 8/10 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// When you sell this, <b>Refresh</b> the Tavern with a Fishbait. Your left-most Beast attacks it.<br/>
-                /// Tier-4 4/5 Beast Minion
+                /// Tier-5 4/5 Beast Minion
                 /// </summary>
                 public const string SnarkyShark_SnarkyShark = "BG36_206_G";
 
@@ -62469,6 +62589,24 @@ namespace HearthDb
                 /// Tier-5 2-Cost BattlegroundSpell
                 /// </summary>
                 public const string CorruptedCoin = "BG36_303";
+
+                /// <summary>
+                /// If you discard this, give your minions and <b>Deity</b> +{0}/+{1}. Improve future Growing Oozes. <i>(Can't be tripled.)</i><br/>
+                /// Tier-1 2/1 Aberration Minion
+                /// </summary>
+                public const string GrowingOozeBATTLEGROUNDS = "BG36_305";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string GrowingOoze_OozeGrowthEnchantment = "BG36_305e";
+
+                /// <summary>
+                /// Tracks how many Growing Oozes the player has discarded. [DNT]<br/>
+                /// Enchantment
+                /// </summary>
+                public const string GrowingOoze_GrowingOozePlayerEnchantDnt = "BG36_305pe";
 
                 /// <summary>
                 /// Discard after you play the other spell(s).<br/>
@@ -62832,23 +62970,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// After you <b>Discover</b> a card, give your Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
-                /// Tier-6 5/5 Pirate Minion<br/>
+                /// After you <b>Discover</b> a card, give your other Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
+                /// Tier-6 8/8 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// After you <b>Discover</b> a card, give your Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
-                /// Tier-6 10/10 Pirate Minion
+                /// After you <b>Discover</b> a card, give your other Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
+                /// Tier-6 16/16 Pirate Minion
                 /// </summary>
                 public const string HooktuskMasterMarauder = "BG36_344";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// After you <b>Discover</b> a card, give your Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
-                /// Tier-6 10/10 Pirate Minion<br/>
+                /// After you <b>Discover</b> a card, give your other Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
+                /// Tier-6 16/16 Pirate Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// After you <b>Discover</b> a card, give your Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
-                /// Tier-6 5/5 Pirate Minion
+                /// After you <b>Discover</b> a card, give your other Pirates +{0}/+{1}. <i>(Improved by Golden minions you played this game!)</i><br/>
+                /// Tier-6 8/8 Pirate Minion
                 /// </summary>
                 public const string HooktuskMasterMarauder_HooktuskMasterMarauder = "BG36_344_G";
 
@@ -63961,43 +64099,43 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// Whenever you cast a spell on this, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 4/7 Demon Minion<br/>
+                /// Tier-5 5/8 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// Whenever you cast a spell on this, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 8/14 Demon Minion
+                /// Tier-5 10/16 Demon Minion
                 /// </summary>
                 public const string DevilishDistractor = "BG36_762";
 
                 /// <summary>
                 /// Triple (this):<br/>
                 /// Whenever you cast a spell on this, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 8/14 Demon Minion<br/>
+                /// Tier-5 10/16 Demon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// Whenever you cast a spell on this, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// Tier-5 4/7 Demon Minion
+                /// Tier-5 5/8 Demon Minion
                 /// </summary>
                 public const string DevilishDistractor_DevilishDistractor = "BG36_762_G";
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// Once this deals {1} damage, get a Golden Touch. <i>({0} left!)</i>35Once this deals {1} damage, get a Golden Touch. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get a Golden Touch. <i>({0} left!)</i>35<b>Mission:</b> Once this deals {1} damage, get a Golden Touch. <i>(Done!)</i><br/>
                 /// Tier-3 5/5 Pirate/Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// Once this deals {1} damage, get two Golden Touches. <i>({0} left!)</i>35Once this deals {1} damage, get two Golden Touches. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get two Golden Touches. <i>({0} left!)</i>35<b>Mission:</b> Once this deals {1} damage, get two Golden Touches. <i>(Done!)</i><br/>
                 /// Tier-3 10/10 Pirate/Beast Minion
                 /// </summary>
                 public const string TreasureParrot = "BG36_763";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// Once this deals {1} damage, get two Golden Touches. <i>({0} left!)</i>35Once this deals {1} damage, get two Golden Touches. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get two Golden Touches. <i>({0} left!)</i>35<b>Mission:</b> Once this deals {1} damage, get two Golden Touches. <i>(Done!)</i><br/>
                 /// Tier-3 10/10 Pirate/Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// Once this deals {1} damage, get a Golden Touch. <i>({0} left!)</i>35Once this deals {1} damage, get a Golden Touch. <i>(Done!)</i><br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get a Golden Touch. <i>({0} left!)</i>35<b>Mission:</b> Once this deals {1} damage, get a Golden Touch. <i>(Done!)</i><br/>
                 /// Tier-3 5/5 Pirate/Beast Minion
                 /// </summary>
                 public const string TreasureParrot_TreasureParrot = "BG36_763_G";
@@ -64126,23 +64264,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Taunt</b> <b>Deathrattle:</b> Get a Repair Job.<br/>
-                /// Tier-3 2/1 Mechanical Minion<br/>
+                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get a Repair Job.<br/>
+                /// Tier-4 4/1 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Taunt</b> <b>Deathrattle:</b> Get 2 Repair Jobs.<br/>
-                /// Tier-3 4/2 Mechanical Minion
+                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get 2 Repair Jobs.<br/>
+                /// Tier-4 8/2 Mechanical Minion
                 /// </summary>
                 public const string RescueBot = "BG36_854";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Taunt</b> <b>Deathrattle:</b> Get 2 Repair Jobs.<br/>
-                /// Tier-3 4/2 Mechanical Minion<br/>
+                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get 2 Repair Jobs.<br/>
+                /// Tier-4 8/2 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Taunt</b> <b>Deathrattle:</b> Get a Repair Job.<br/>
-                /// Tier-3 2/1 Mechanical Minion
+                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get a Repair Job.<br/>
+                /// Tier-4 4/1 Mechanical Minion
                 /// </summary>
                 public const string RescueBot_RescueBot = "BG36_854_G";
 
@@ -64458,13 +64596,13 @@ namespace HearthDb
 
                 /// <summary>
                 /// After you cast {1} spells on minions, gain 1 Gold. <i>({0} left!)</i><br/>
-                /// 2-Cost BattlegroundTrinket
+                /// 1-Cost BattlegroundTrinket
                 /// </summary>
                 public const string WandOfDivination = "BG36_MagicItem_307";
 
                 /// <summary>
                 /// Your <b>Choose One</b> cards have both effects combined.<br/>
-                /// 5-Cost BattlegroundTrinket
+                /// 6-Cost BattlegroundTrinket
                 /// </summary>
                 public const string TrailblazerSticker = "BG36_MagicItem_308";
 
@@ -64481,7 +64619,7 @@ namespace HearthDb
                 public const string MyrmidonSticker = "BG36_MagicItem_361";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string MyrmidonSticker_CorruptionEnchantment = "BG36_MagicItem_361e";
@@ -64530,7 +64668,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Get a Fire Baller or a Snow Baller. At the start of each turn, repeat this.<br/>
-                /// 1-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string BallerPortrait2 = "BG36_MagicItem_390";
 
@@ -64542,7 +64680,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Get a Vicious Mindslasher. Your Vicious Mindslashers also give stats to adjacent minions.<br/>
-                /// 4-Cost BattlegroundTrinket
+                /// 2-Cost BattlegroundTrinket
                 /// </summary>
                 public const string MindslasherPortrait = "BG36_MagicItem_402";
 
@@ -64596,7 +64734,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// After you play {1} <b>Blood Gems</b> from hand, replace this with a random Greater Quilboar <b>Trinket</b>. <i>({0} left!)</i><br/>
-                /// 0-Cost BattlegroundTrinket
+                /// 1-Cost BattlegroundTrinket
                 /// </summary>
                 public const string RubyTusk = "BG36_MagicItem_409";
 
@@ -64638,7 +64776,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// At the end of your turn, give your minions +{0}/+{1}. <i>(Doubles at the start of each turn!)</i><br/>
-                /// 3-Cost BattlegroundTrinket
+                /// 5-Cost BattlegroundTrinket
                 /// </summary>
                 public const string WeightedGauntlet = "BG36_MagicItem_414";
 
@@ -64686,7 +64824,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Get 2 random <b>Magnetic</b> Volumizers. At the start of each turn, repeat this.<br/>
-                /// 1-Cost BattlegroundTrinket
+                /// 0-Cost BattlegroundTrinket
                 /// </summary>
                 public const string VolumizerPortrait_VolumizerPortraitToken = "BG36_MagicItem_423t";
 
@@ -64704,7 +64842,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Get 2 Snarky Sharks. Whenever a Fishbait dies, give your Beasts +{0}/+{1} and improve this.<br/>
-                /// 4-Cost BattlegroundTrinket
+                /// 5-Cost BattlegroundTrinket
                 /// </summary>
                 public const string SnarkyPortrait = "BG36_MagicItem_450";
 
@@ -64721,6 +64859,12 @@ namespace HearthDb
                 public const string ConverterPortrait = "BG36_MagicItem_600";
 
                 /// <summary>
+                /// <b>Reborn</b><br/>
+                /// Enchantment
+                /// </summary>
+                public const string ConverterPortrait_UnholyConversionEnchantment = "BG36_MagicItem_600e";
+
+                /// <summary>
                 /// Make your <b>Deity</b> Golden this game.<br/>
                 /// 4-Cost BattlegroundTrinket
                 /// </summary>
@@ -64733,7 +64877,7 @@ namespace HearthDb
                 public const string WrithingTentacles = "BG36_MagicItem_606";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string WrithingTentacles_WrithingEnchantment = "BG36_MagicItem_606e";
@@ -64758,7 +64902,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// Whenever you cast a Tavern spell, give minions in the Tavern +{0}/+{1} this game.<br/>
-                /// 3-Cost BattlegroundTrinket
+                /// 1-Cost BattlegroundTrinket
                 /// </summary>
                 public const string DemonicBloodletter = "BG36_MagicItem_800";
 
@@ -65309,7 +65453,7 @@ namespace HearthDb
                 public const string HostilityToken2 = "BG36_MidGameEffect_000t71e";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string HostilityToken3 = "BG36_MidGameEffect_000t71e2";
@@ -65399,7 +65543,7 @@ namespace HearthDb
                 public const string FurtivenessToken2 = "BG36_MidGameEffect_000t79e";
 
                 /// <summary>
-                /// Health set to {1}.<br/>
+                /// +{1} Health.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string ResistanceToken2 = "BG36_MidGameEffect_000t7e";
@@ -65435,7 +65579,7 @@ namespace HearthDb
                 public const string TranscendenceToken2 = "BG36_MidGameEffect_000t81e";
 
                 /// <summary>
-                /// Stats set to {0}/{1}.<br/>
+                /// +{0}/+{1}.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string TranscendenceToken3 = "BG36_MidGameEffect_000t81e2";
@@ -65535,6 +65679,3482 @@ namespace HearthDb
                 /// 0-Cost Spell
                 /// </summary>
                 public const string BattlegroundsDarkGiftDnt = "BG36_MidGameEffect_010";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Buy {1} cards to <b>Discover</b> a Tier 4 minion. <i>({0} left!)</i>5<b>Mission:</b> Buy {1} cards to <b>Discover</b> a Tier 4 minion. <i>(Done!)</i><br/>
+                /// Tier-2 4/4 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Buy {1} cards to <b>Discover</b> two Tier 4 minions. <i>({0} left!)</i>5<b>Mission:</b> Buy {1} cards to <b>Discover</b> two Tier 4 minions. <i>(Done!)</i><br/>
+                /// Tier-2 8/8 Minion
+                /// </summary>
+                public const string ObsessiveArtisan = "BG37_001";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Buy {1} cards to <b>Discover</b> two Tier 4 minions. <i>({0} left!)</i>5<b>Mission:</b> Buy {1} cards to <b>Discover</b> two Tier 4 minions. <i>(Done!)</i><br/>
+                /// Tier-2 8/8 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Buy {1} cards to <b>Discover</b> a Tier 4 minion. <i>({0} left!)</i>5<b>Mission:</b> Buy {1} cards to <b>Discover</b> a Tier 4 minion. <i>(Done!)</i><br/>
+                /// Tier-2 4/4 Minion
+                /// </summary>
+                public const string ObsessiveArtisan_ObsessiveArtisan = "BG37_001_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Resilient</b><br/>
+                /// Tier-2 1/4 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Resilient</b><br/>
+                /// Tier-2 2/8 Demon Minion
+                /// </summary>
+                public const string HardyFelhound = "BG37_005";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Resilient</b><br/>
+                /// Tier-2 2/8 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Resilient</b><br/>
+                /// Tier-2 1/4 Demon Minion
+                /// </summary>
+                public const string HardyFelhound_HardyFelhound = "BG37_005_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Resilient</b> Whenever this is attacked, get a random Tavern spell.<br/>
+                /// Tier-5 6/5 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Resilient</b> Whenever this is attacked, get 2 random Tavern spells.<br/>
+                /// Tier-5 12/10 Demon Minion
+                /// </summary>
+                public const string NonchalantNapper = "BG37_006";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Resilient</b> Whenever this is attacked, get 2 random Tavern spells.<br/>
+                /// Tier-5 12/10 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Resilient</b> Whenever this is attacked, get a random Tavern spell.<br/>
+                /// Tier-5 6/5 Demon Minion
+                /// </summary>
+                public const string NonchalantNapper_NonchalantNapper = "BG37_006_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Has +{0}/+{1} for each damage your hero has taken this game <i>(wherever this is)</i>.<br/>
+                /// Tier-4 6/3 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Has +{0}/+{1} for each damage your hero has taken this game <i>(wherever this is)</i>.<br/>
+                /// Tier-4 12/6 Demon Minion
+                /// </summary>
+                public const string PainPromoter = "BG37_007";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Has +{0}/+{1} for each damage your hero has taken this game <i>(wherever this is)</i>.<br/>
+                /// Tier-4 12/6 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Has +{0}/+{1} for each damage your hero has taken this game <i>(wherever this is)</i>.<br/>
+                /// Tier-4 6/3 Demon Minion
+                /// </summary>
+                public const string PainPromoter_PainPromoter = "BG37_007_G";
+
+                /// <summary>
+                /// Increased stats.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string PainPromoter_PainfulPromotionEnchantment = "BG37_007e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get a random Golden Demon. <i>({0} left!)</i>5<b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get a random Golden Demon. <i>(Done!)</i><br/>
+                /// Tier-3 4/6 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get two random Golden Demons. <i>({0} left!)</i>5<b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get two random Golden Demons. <i>(Done!)</i><br/>
+                /// Tier-3 8/12 Demon Minion
+                /// </summary>
+                public const string ImpErial = "BG37_008";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get two random Golden Demons. <i>({0} left!)</i>5<b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get two random Golden Demons. <i>(Done!)</i><br/>
+                /// Tier-3 8/12 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get a random Golden Demon. <i>({0} left!)</i>5<b><b>Taunt</b>,</b> <b>Resilient</b> <b>Mission:</b> Once this is attacked {1} times, get a random Golden Demon. <i>(Done!)</i><br/>
+                /// Tier-3 4/6 Demon Minion
+                /// </summary>
+                public const string Imperial_ImpErial = "BG37_008_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, reduce the cost of the next <b>Battlecry</b> minion you buy by ({0}).<br/>
+                /// Tier-2 2/2 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, reduce the cost of the next two <b>Battlecry</b> minions you buy by ({0}).<br/>
+                /// Tier-2 4/4 Dragon Minion
+                /// </summary>
+                public const string FutureFighter = "BG37_009";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, reduce the cost of the next two <b>Battlecry</b> minions you buy by ({0}).<br/>
+                /// Tier-2 4/4 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, reduce the cost of the next <b>Battlecry</b> minion you buy by ({0}).<br/>
+                /// Tier-2 2/2 Dragon Minion
+                /// </summary>
+                public const string FutureFighter_FutureFighter = "BG37_009_G";
+
+                /// <summary>
+                /// Your next Battlecry minion(s) costs less.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string FutureFighter_BattlecryDiscountEnchantment = "BG37_009e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Cast Dragonstorm. After you play a Dragon, refresh this.<br/>
+                /// Tier-6 5/7 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Cast Dragonstorm twice. After you play a Dragon, refresh this.<br/>
+                /// Tier-6 10/14 Dragon Minion
+                /// </summary>
+                public const string ScaledSovereign = "BG37_011";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Cast Dragonstorm twice. After you play a Dragon, refresh this.<br/>
+                /// Tier-6 10/14 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Cast Dragonstorm. After you play a Dragon, refresh this.<br/>
+                /// Tier-6 5/7 Dragon Minion
+                /// </summary>
+                public const string ScaledSovereign_ScaledSovereign = "BG37_011_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, get a random <b>Chromadrake.</b><br/>
+                /// Tier-4 3/5 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, get 2 random <b>Chromadrakes</b>.<br/>
+                /// Tier-4 6/10 Dragon Minion
+                /// </summary>
+                public const string TwilightTraverser = "BG37_012";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, get 2 random <b>Chromadrakes</b>.<br/>
+                /// Tier-4 6/10 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, get a random <b>Chromadrake.</b><br/>
+                /// Tier-4 3/5 Dragon Minion
+                /// </summary>
+                public const string TwilightTraverser_TwilightTraverser = "BG37_012_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// When you sell this, get a Command the Elements.<br/>
+                /// Tier-5 5/5 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// When you sell this, get 2 copies of Command the Elements.<br/>
+                /// Tier-5 10/10 Elemental Minion
+                /// </summary>
+                public const string ThunderKnight = "BG37_013";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// When you sell this, get 2 copies of Command the Elements.<br/>
+                /// Tier-5 10/10 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// When you sell this, get a Command the Elements.<br/>
+                /// Tier-5 5/5 Elemental Minion
+                /// </summary>
+                public const string ThunderKnight_ThunderKnight = "BG37_013_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Give your Elementals +{0}/+{1}. <i>(Improved by each Elemental you played this game!)</i><br/>
+                /// Tier-6 8/3 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Give your Elementals +{0}/+{1} twice. <i>(Improved by each Elemental you played this game!)</i><br/>
+                /// Tier-6 16/6 Elemental Minion
+                /// </summary>
+                public const string LandUpheaver = "BG37_014";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Give your Elementals +{0}/+{1} twice. <i>(Improved by each Elemental you played this game!)</i><br/>
+                /// Tier-6 16/6 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Give your Elementals +{0}/+{1}. <i>(Improved by each Elemental you played this game!)</i><br/>
+                /// Tier-6 8/3 Elemental Minion
+                /// </summary>
+                public const string LandUpheaver_LandUpheaver = "BG37_014_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string LandUpheaver_UpheavalEnchantment = "BG37_014e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, get a random <b>Elemental Invocation</b>.<br/>
+                /// Tier-3 3/3 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, get 2 random <b>Elemental Invocations</b>.<br/>
+                /// Tier-3 6/6 Elemental Minion
+                /// </summary>
+                public const string TsunamiSurfer = "BG37_015";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, get 2 random <b>Elemental Invocations</b>.<br/>
+                /// Tier-3 6/6 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, get a random <b>Elemental Invocation</b>.<br/>
+                /// Tier-3 3/3 Elemental Minion
+                /// </summary>
+                public const string TsunamiSurfer_TsunamiSurfer = "BG37_015_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a random <b>Elemental Invocation</b>.<br/>
+                /// Tier-4 4/4 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 random <b>Elemental Invocations</b>.<br/>
+                /// Tier-4 8/8 Elemental Minion
+                /// </summary>
+                public const string EffusiveDancer = "BG37_016";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 random <b>Elemental Invocations</b>.<br/>
+                /// Tier-4 8/8 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a random <b>Elemental Invocation</b>.<br/>
+                /// Tier-4 4/4 Elemental Minion
+                /// </summary>
+                public const string EffusiveDancer_EffusiveDancer = "BG37_016_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Once you have space each combat, summon an Ancestral Automaton. Give it this minion's <b><b>Bonus Keyword</b>s</b>.<br/>
+                /// Tier-3 1/1 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Once you have space each combat, summon a Golden Ancestral Automaton. Give it this minion's <b><b>Bonus Keyword</b>s</b>.<br/>
+                /// Tier-3 2/2 Mechanical Minion
+                /// </summary>
+                public const string PrototypeBuilder = "BG37_018";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Once you have space each combat, summon a Golden Ancestral Automaton. Give it this minion's <b><b>Bonus Keyword</b>s</b>.<br/>
+                /// Tier-3 2/2 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Once you have space each combat, summon an Ancestral Automaton. Give it this minion's <b><b>Bonus Keyword</b>s</b>.<br/>
+                /// Tier-3 1/1 Mechanical Minion
+                /// </summary>
+                public const string PrototypeBuilder_PrototypeBuilder = "BG37_018_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, give your minions +{0}/+{1}. After you <b>Magnetize</b>, improve this.<br/>
+                /// Tier-4 4/4 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, give your minions +{0}/+{1}. After you <b>Magnetize</b>, improve this.<br/>
+                /// Tier-4 8/8 Mechanical Minion
+                /// </summary>
+                public const string HammerHero = "BG37_019";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, give your minions +{0}/+{1}. After you <b>Magnetize</b>, improve this.<br/>
+                /// Tier-4 8/8 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, give your minions +{0}/+{1}. After you <b>Magnetize</b>, improve this.<br/>
+                /// Tier-4 4/4 Mechanical Minion
+                /// </summary>
+                public const string HammerHero_HammerHero = "BG37_019_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string HammerHero_HammerItHomeEnchantment = "BG37_019e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you play {1} minions, get a random Tier {2} Tavern spell. <i>({0} left!)</i><br/>
+                /// Tier-5 4/6 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you play {1} minions, get two random Tier {2} Tavern spells. <i>({0} left!)</i><br/>
+                /// Tier-5 8/12 Murloc Minion
+                /// </summary>
+                public const string GorlocGardener = "BG37_022";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you play {1} minions, get two random Tier {2} Tavern spells. <i>({0} left!)</i><br/>
+                /// Tier-5 8/12 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you play {1} minions, get a random Tier {2} Tavern spell. <i>({0} left!)</i><br/>
+                /// Tier-5 4/6 Murloc Minion
+                /// </summary>
+                public const string GorlocGardener_GorlocGardener = "BG37_022_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, cast a copy of the left-most Tavern spell in your hand <i>(targets this if possible)</i>.<br/>
+                /// Tier-5 6/8 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, cast a copy of the left-most Tavern spell in your hand twice <i>(targets this if possible)</i>.<br/>
+                /// Tier-5 12/16 Murloc Minion
+                /// </summary>
+                public const string BloodfinScholar = "BG37_023";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, cast a copy of the left-most Tavern spell in your hand twice <i>(targets this if possible)</i>.<br/>
+                /// Tier-5 12/16 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, cast a copy of the left-most Tavern spell in your hand <i>(targets this if possible)</i>.<br/>
+                /// Tier-5 6/8 Murloc Minion
+                /// </summary>
+                public const string BloodfinScholar_BloodfinScholar = "BG37_023_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the start of your turn, reduce the cost of two random cards in the Tavern by ({0}).<br/>
+                /// Tier-2 3/4 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the start of your turn, reduce the cost of two random cards in the Tavern by ({0}).<br/>
+                /// Tier-2 6/8 Pirate Minion
+                /// </summary>
+                public const string HostileHaggler = "BG37_031";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the start of your turn, reduce the cost of two random cards in the Tavern by ({0}).<br/>
+                /// Tier-2 6/8 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the start of your turn, reduce the cost of two random cards in the Tavern by ({0}).<br/>
+                /// Tier-2 3/4 Pirate Minion
+                /// </summary>
+                public const string HostileHaggler_HostileHaggler = "BG37_031_G";
+
+                /// <summary>
+                /// At the start of your turn, reduce the cost of two random cards in the Tavern by ({0}).<br/>
+                /// Enchantment
+                /// </summary>
+                public const string HostileHaggler_HostileHagglerEnchantEnchantment = "BG37_031e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you buy a card that costs (2) or less, give your Pirates +{0}/+{1}.<br/>
+                /// Tier-5 6/6 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you buy a card that costs (2) or less, give your Pirates +{0}/+{1} twice.<br/>
+                /// Tier-5 12/12 Pirate Minion
+                /// </summary>
+                public const string FreedomFighter = "BG37_033";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you buy a card that costs (2) or less, give your Pirates +{0}/+{1} twice.<br/>
+                /// Tier-5 12/12 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you buy a card that costs (2) or less, give your Pirates +{0}/+{1}.<br/>
+                /// Tier-5 6/6 Pirate Minion
+                /// </summary>
+                public const string FreedomFighter_FreedomFighter = "BG37_033_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string FreedomFighter_BornToBeFreeEnchantment = "BG37_033e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Tier-5 5/7 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Tier-5 10/14 Quilboar Minion
+                /// </summary>
+                public const string VoidtouchedGeopriestess = "BG37_034";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Tier-5 10/14 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, this plays {0} <b>Blood Gems</b> on all your minions.<br/>
+                /// Tier-5 5/7 Quilboar Minion
+                /// </summary>
+                public const string VoidtouchedGeopriestess_VoidtouchedGeopriestess = "BG37_034_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry:</b> This plays {0} <b>Blood Gems</b> on a friendly Quilboar. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// Tier-5 4/4 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry:</b> This plays {0} <b>Blood Gems</b> on a friendly Quilboar. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// Tier-5 8/8 Quilboar Minion
+                /// </summary>
+                public const string DauntlessAdventurer = "BG37_035";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry:</b> This plays {0} <b>Blood Gems</b> on a friendly Quilboar. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// Tier-5 8/8 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry:</b> This plays {0} <b>Blood Gems</b> on a friendly Quilboar. <i>(Improved by each different <b>Bonus Keyword</b> in your warband!)</i><br/>
+                /// Tier-5 4/4 Quilboar Minion
+                /// </summary>
+                public const string DauntlessAdventurer_DauntlessAdventurer = "BG37_035_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>({0} left!)</i>8<b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 3/3 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>({0} left!)</i>8<b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 6/6 Quilboar Minion
+                /// </summary>
+                public const string TenaciousThornWitch = "BG37_037";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>({0} left!)</i>8<b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 6/6 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>({0} left!)</i>8<b>Mission:</b> Once {1} spells are cast on this, your <b>Blood Gems</b> give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 3/3 Quilboar Minion
+                /// </summary>
+                public const string TenaciousThornwitch_TenaciousThornWitch = "BG37_037_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you spend {2} Gold, gain a random <b>Bonus Keyword</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-4 4/7 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you spend {2} Gold, gain two random <b>Bonus Keywords</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-4 8/14 Quilboar Minion
+                /// </summary>
+                public const string BrutalBristlethorn = "BG37_038";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you spend {2} Gold, gain two random <b>Bonus Keywords</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-4 8/14 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you spend {2} Gold, gain a random <b>Bonus Keyword</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-4 4/7 Quilboar Minion
+                /// </summary>
+                public const string BrutalBristlethorn_BrutalBristlethorn = "BG37_038_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you would summon an excess minion, give your highest-Health minion +{0}/+{1}.<br/>
+                /// Tier-4 4/6 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you would summon an excess minion, give your highest-Health minion +{0}/+{1}.<br/>
+                /// Tier-4 8/12 Undead Minion
+                /// </summary>
+                public const string SaroniteColossus = "BG37_039";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you would summon an excess minion, give your highest-Health minion +{0}/+{1}.<br/>
+                /// Tier-4 8/12 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you would summon an excess minion, give your highest-Health minion +{0}/+{1}.<br/>
+                /// Tier-4 4/6 Undead Minion
+                /// </summary>
+                public const string SaroniteColossus_SaroniteColossus = "BG37_039_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string SaroniteColossus_SaronitePowerEnchantment = "BG37_039e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry:</b> Get an Unholy Ritual.<br/>
+                /// Tier-2 3/3 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry:</b> Get 2 Unholy Rituals.<br/>
+                /// Tier-2 6/6 Undead Minion
+                /// </summary>
+                public const string PatrollingGargoyle = "BG37_041";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry:</b> Get 2 Unholy Rituals.<br/>
+                /// Tier-2 6/6 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry:</b> Get an Unholy Ritual.<br/>
+                /// Tier-2 3/3 Undead Minion
+                /// </summary>
+                public const string PatrollingGargoyle_PatrollingGargoyle = "BG37_041_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>({0} left!)</i>18<b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>(Done!)</i><br/>
+                /// Tier-3 5/6 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>({0} left!)</i>18<b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>(Done!)</i><br/>
+                /// Tier-3 10/12 Undead Minion
+                /// </summary>
+                public const string CryptCrawler = "BG37_042";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>({0} left!)</i>18<b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>(Done!)</i><br/>
+                /// Tier-3 10/12 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>({0} left!)</i>18<b>Mission:</b> Once {2} friendly minions die, your Undead have +{1} Attack this game, wherever they are. <i>(Done!)</i><br/>
+                /// Tier-3 5/6 Undead Minion
+                /// </summary>
+                public const string CryptCrawler_CryptCrawler = "BG37_042_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you summon an Aberration, give it +{0} Attack. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 4/9 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you summon an Aberration, give it +{0} Attack. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 8/18 Aberration Minion
+                /// </summary>
+                public const string TaintedTormentor = "BG37_049";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you summon an Aberration, give it +{0} Attack. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 8/18 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you summon an Aberration, give it +{0} Attack. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 4/9 Aberration Minion
+                /// </summary>
+                public const string TaintedTormentor_TaintedTormentor = "BG37_049_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TaintedTormentor_TaintedEnchantment = "BG37_049e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you summon an Aberration, give this and your <b>Deity</b> +{0}/+{1}.<br/>
+                /// Tier-3 1/6 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you summon an Aberration, give this and your <b>Deity</b> +{0}/+{1}.<br/>
+                /// Tier-3 2/12 Aberration Minion
+                /// </summary>
+                public const string EruptingEyestalk = "BG37_050";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you summon an Aberration, give this and your <b>Deity</b> +{0}/+{1}.<br/>
+                /// Tier-3 2/12 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you summon an Aberration, give this and your <b>Deity</b> +{0}/+{1}.<br/>
+                /// Tier-3 1/6 Aberration Minion
+                /// </summary>
+                public const string EruptingEyestalk_EruptingEyestalk = "BG37_050_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string EruptingEyestalk_EruptedEnchantment = "BG37_050e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Summon two 1/1 Tentacles. Give them this minion's Attack.<br/>
+                /// Tier-4 6/4 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Summon four 1/1 Tentacles. Give them this minion's Attack.<br/>
+                /// Tier-4 12/8 Aberration Minion
+                /// </summary>
+                public const string UnderrotInfestor = "BG37_051";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Summon four 1/1 Tentacles. Give them this minion's Attack.<br/>
+                /// Tier-4 12/8 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Summon two 1/1 Tentacles. Give them this minion's Attack.<br/>
+                /// Tier-4 6/4 Aberration Minion
+                /// </summary>
+                public const string UnderrotInfestor_UnderrotInfestor = "BG37_051_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string UnderrotInfestor_UnderrotInfestationEnchantment = "BG37_051e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate (0):</b> Discard a card and its neighbors. Gain 1 Gold for each discarded.<br/>
+                /// Tier-5 4/8 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate (0):</b> Discard a card and its neighbors. Gain 2 Gold for each discarded.<br/>
+                /// Tier-5 8/16 Aberration Minion
+                /// </summary>
+                public const string ShamblingShadowfiend = "BG37_052";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate (0):</b> Discard a card and its neighbors. Gain 2 Gold for each discarded.<br/>
+                /// Tier-5 8/16 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate (0):</b> Discard a card and its neighbors. Gain 1 Gold for each discarded.<br/>
+                /// Tier-5 4/8 Aberration Minion
+                /// </summary>
+                public const string ShamblingShadowfiend_ShamblingShadowfiend = "BG37_052_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Avenge ({0}):</b> Give your <b>Deity</b> +{1}/+{2}.<br/>
+                /// Tier-4 2/7 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Avenge ({0}):</b> Give your <b>Deity</b> +{1}/+{2}.<br/>
+                /// Tier-4 4/14 Aberration Minion
+                /// </summary>
+                public const string VindictivePreacher = "BG37_054";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Avenge ({0}):</b> Give your <b>Deity</b> +{1}/+{2}.<br/>
+                /// Tier-4 4/14 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Avenge ({0}):</b> Give your <b>Deity</b> +{1}/+{2}.<br/>
+                /// Tier-4 2/7 Aberration Minion
+                /// </summary>
+                public const string VindictivePreacher_VindictivePreacher = "BG37_054_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you cast a spell on this, summon a 1/1 Skeleton. <i>({1} times per turn.)</i>3Whenever you cast a spell on this, summon a 1/1 Skeleton. <i>({0} left!)</i><br/>
+                /// Tier-4 4/4 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you cast a spell on this, summon two 1/1 Skeletons. <i>({1} times per turn.)</i>3Whenever you cast a spell on this, summon two 1/1 Skeletons. <i>({0} left!)</i><br/>
+                /// Tier-4 8/8 Undead Minion
+                /// </summary>
+                public const string Ossifier = "BG37_110";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you cast a spell on this, summon two 1/1 Skeletons. <i>({1} times per turn.)</i>3Whenever you cast a spell on this, summon two 1/1 Skeletons. <i>({0} left!)</i><br/>
+                /// Tier-4 8/8 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you cast a spell on this, summon a 1/1 Skeleton. <i>({1} times per turn.)</i>3Whenever you cast a spell on this, summon a 1/1 Skeleton. <i>({0} left!)</i><br/>
+                /// Tier-4 4/4 Undead Minion
+                /// </summary>
+                public const string Ossifier_Ossifier = "BG37_110_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to double this minion's stats. <i>({0} left!)</i>3<b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to double this minion's stats. <i>(Done!)</i><br/>
+                /// Tier-3 4/4 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to triple this minion's stats. <i>({0} left!)</i>3<b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to triple this minion's stats. <i>(Done!)</i><br/>
+                /// Tier-3 8/8 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedMuscleOTron = "BG37_170";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to triple this minion's stats. <i>({0} left!)</i>3<b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to triple this minion's stats. <i>(Done!)</i><br/>
+                /// Tier-3 8/8 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to double this minion's stats. <i>({0} left!)</i>3<b>Mission:</b> <b>Magnetize</b> {1} Mechs to this to double this minion's stats. <i>(Done!)</i><br/>
+                /// Tier-3 4/4 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedMuscleoTron_TimewarpedMuscleOTron = "BG37_170_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedMuscleoTron_GrindNeverStopsEnchantment = "BG37_170e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you cast a spell on this, cast Sanctify.<br/>
+                /// Tier-6 4/8 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you cast a spell on this, cast Sanctify twice.<br/>
+                /// Tier-6 8/16 Mechanical Minion
+                /// </summary>
+                public const string SurgingSanctifier = "BG37_173";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you cast a spell on this, cast Sanctify twice.<br/>
+                /// Tier-6 8/16 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you cast a spell on this, cast Sanctify.<br/>
+                /// Tier-6 4/8 Mechanical Minion
+                /// </summary>
+                public const string SurgingSanctifier_SurgingSanctifier = "BG37_173_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b><b>Divine Shield</b>.</b> After a friendly <b>Divine Shield</b> prevents damage, gain that much Attack.<br/>
+                /// Tier-5 7/7 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b><b>Divine Shield</b>.</b> After a friendly <b>Divine Shield</b> prevents damage, gain twice that much Attack.<br/>
+                /// Tier-5 14/14 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedHardlight = "BG37_176";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b><b>Divine Shield</b>.</b> After a friendly <b>Divine Shield</b> prevents damage, gain twice that much Attack.<br/>
+                /// Tier-5 14/14 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b><b>Divine Shield</b>.</b> After a friendly <b>Divine Shield</b> prevents damage, gain that much Attack.<br/>
+                /// Tier-5 7/7 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedHardlight_TimewarpedHardlight = "BG37_176_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedHardlight_HardlightEnchantment = "BG37_176e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, your Tavern spells give an extra +1 Attack this game.<br/>
+                /// Tier-6 6/6 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, your Tavern spells give an extra +2 Attack this game.<br/>
+                /// Tier-6 12/12 Mechanical Minion
+                /// </summary>
+                public const string LightGenerator = "BG37_178";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, your Tavern spells give an extra +2 Attack this game.<br/>
+                /// Tier-6 12/12 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After a friendly minion loses <b>Divine Shield</b>, your Tavern spells give an extra +1 Attack this game.<br/>
+                /// Tier-6 6/6 Mechanical Minion
+                /// </summary>
+                public const string LightGenerator_LightGenerator = "BG37_178_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get two random <b>Magnetic</b> Mechs. <i>({0} left!)</i> 5<b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get two random <b>Magnetic</b> Mechs. <i>(Done!)</i><br/>
+                /// Tier-3 3/1 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get four random <b>Magnetic</b> Mechs. <i>({0} left!)</i> 5<b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get four random <b>Magnetic</b> Mechs. <i>(Done!)</i><br/>
+                /// Tier-3 6/2 Mechanical Minion
+                /// </summary>
+                public const string BotLauncher = "BG37_180";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get four random <b>Magnetic</b> Mechs. <i>({0} left!)</i> 5<b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get four random <b>Magnetic</b> Mechs. <i>(Done!)</i><br/>
+                /// Tier-3 6/2 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get two random <b>Magnetic</b> Mechs. <i>({0} left!)</i> 5<b><b>Divine Shield</b>. Mission:</b> Once {1} friendly minions lose <b>Divine Shield</b>, get two random <b>Magnetic</b> Mechs. <i>(Done!)</i><br/>
+                /// Tier-3 3/1 Mechanical Minion
+                /// </summary>
+                public const string BotLauncher_BotLauncher = "BG37_180_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Divine Shield</b>. After another friendly minion loses <b>Divine Shield</b>, gain <b>Divine Shield</b>.<br/>
+                /// Tier-5 12/5 Mechanical/Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Divine Shield</b>. After another friendly minion loses <b>Divine Shield</b>, gain <b>Divine Shield</b>.<br/>
+                /// Tier-5 24/10 Mechanical/Murloc Minion
+                /// </summary>
+                public const string TimewarpedMecherel = "BG37_181";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Divine Shield</b>. After another friendly minion loses <b>Divine Shield</b>, gain <b>Divine Shield</b>.<br/>
+                /// Tier-5 24/10 Mechanical/Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Divine Shield</b>. After another friendly minion loses <b>Divine Shield</b>, gain <b>Divine Shield</b>.<br/>
+                /// Tier-5 12/5 Mechanical/Murloc Minion
+                /// </summary>
+                public const string TimewarpedMecherel_TimewarpedMecherel = "BG37_181_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Taunt</b> Whenever this is attacked, give a different friendly minion <b>Divine Shield</b>.<br/>
+                /// Tier-5 3/10 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Taunt</b> Whenever this is attacked, give 2 different friendly minions <b>Divine Shield</b>.<br/>
+                /// Tier-5 6/20 Mechanical Minion
+                /// </summary>
+                public const string DefenseMechanism = "BG37_182";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Taunt</b> Whenever this is attacked, give 2 different friendly minions <b>Divine Shield</b>.<br/>
+                /// Tier-5 6/20 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Taunt</b> Whenever this is attacked, give a different friendly minion <b>Divine Shield</b>.<br/>
+                /// Tier-5 3/10 Mechanical Minion
+                /// </summary>
+                public const string DefenseMechanism_DefenseMechanism = "BG37_182_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Reduce the cost of cards in the Tavern by ({1}).<br/>
+                /// Tier-4 5/6 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Reduce the cost of cards in the Tavern by ({1}).<br/>
+                /// Tier-4 10/12 Pirate Minion
+                /// </summary>
+                public const string CrookedBanker = "BG37_231";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Reduce the cost of cards in the Tavern by ({1}).<br/>
+                /// Tier-4 10/12 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Reduce the cost of cards in the Tavern by ({1}).<br/>
+                /// Tier-4 5/6 Pirate Minion
+                /// </summary>
+                public const string CrookedBanker_CrookedBanker = "BG37_231_G";
+
+                /// <summary>
+                /// reduced cost<br/>
+                /// Enchantment
+                /// </summary>
+                public const string CrookedBanker_CrookedBankerEnchEnchantment = "BG37_231e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// When you sell this, <b>Refresh</b> the Tavern with two extra <b>Bounties</b> that cost (1).<br/>
+                /// Tier-3 4/3 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// When you sell this, <b>Refresh</b> the Tavern with four extra <b>Bounties</b> that cost (1).<br/>
+                /// Tier-3 8/6 Pirate Minion
+                /// </summary>
+                public const string RuthlessPursuer = "BG37_232";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// When you sell this, <b>Refresh</b> the Tavern with four extra <b>Bounties</b> that cost (1).<br/>
+                /// Tier-3 8/6 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// When you sell this, <b>Refresh</b> the Tavern with two extra <b>Bounties</b> that cost (1).<br/>
+                /// Tier-3 4/3 Pirate Minion
+                /// </summary>
+                public const string RuthlessPursuer_RuthlessPursuer = "BG37_232_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Taunt</b> This costs (2).<br/>
+                /// Tier-1 2/2 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Taunt</b> This costs (2).<br/>
+                /// Tier-1 4/4 Pirate Minion
+                /// </summary>
+                public const string CutRateCrewman = "BG37_238";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Taunt</b> This costs (2).<br/>
+                /// Tier-1 4/4 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Taunt</b> This costs (2).<br/>
+                /// Tier-1 2/2 Pirate Minion
+                /// </summary>
+                public const string CutrateCrewman_CutRateCrewman = "BG37_238_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle and Rally:</b> Get an Echoing Roar.<br/>
+                /// Tier-4 4/6 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle and Rally:</b> Get 2 Echoing Roars.<br/>
+                /// Tier-4 8/12 Dragon Minion
+                /// </summary>
+                public const string TimelessMount = "BG37_304";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle and Rally:</b> Get 2 Echoing Roars.<br/>
+                /// Tier-4 8/12 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle and Rally:</b> Get an Echoing Roar.<br/>
+                /// Tier-4 4/6 Dragon Minion
+                /// </summary>
+                public const string TimelessMount_TimelessMount = "BG37_304_G";
+
+                /// <summary>
+                /// Give your Dragons "At the end of your turn, gain +{0}/+{1}."<br/>
+                /// Tier-6 3-Cost BattlegroundSpell
+                /// </summary>
+                public const string Dragonstorm = "BG37_311";
+
+                /// <summary>
+                /// At the end of your turn, gain +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string Dragonstorm_DragonstormEnchantment = "BG37_311e";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string Dragonstorm_DragonstormedEnchantment = "BG37_311e2";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Give another minion {1} random <b><b>Bonus Keyword</b>s</b> until next turn.<br/>
+                /// Tier-4 3/5 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Give another minion {1} random <b><b>Bonus Keyword</b>s</b> until next turn.<br/>
+                /// Tier-4 6/10 Minion
+                /// </summary>
+                public const string TempleKeeper = "BG37_312";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Give another minion {1} random <b><b>Bonus Keyword</b>s</b> until next turn.<br/>
+                /// Tier-4 6/10 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Give another minion {1} random <b><b>Bonus Keyword</b>s</b> until next turn.<br/>
+                /// Tier-4 3/5 Minion
+                /// </summary>
+                public const string TempleKeeper_TempleKeeper = "BG37_312_G";
+
+                /// <summary>
+                /// <b>Windfury</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TempleKeeper_WindfuryUntilNextTurnEnchantment = "BG37_312e";
+
+                /// <summary>
+                /// <b>Reborn</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TempleKeeper_RebornUntilNextTurnEnchantment = "BG37_312e2";
+
+                /// <summary>
+                /// <b>Taunt</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TempleKeeper_TauntUntilNextTurnEnchantment = "BG37_312e3";
+
+                /// <summary>
+                /// <b>Resilient</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TempleKeeper_ResilientUntilNextTurnEnchantment = "BG37_312e4";
+
+                /// <summary>
+                /// <b>Venomous</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TempleKeeper_VenomousUntilNextTurnEnchantment = "BG37_312e5";
+
+                /// <summary>
+                /// <b>Divine Shiield</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TempleKeeper_DivineShieldUntilNextTurnEnchantment = "BG37_312e6";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}.7<b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}. <i>(Done!)</i><br/>
+                /// Tier-2 1/7 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}.7<b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}. <i>(Done!)</i><br/>
+                /// Tier-2 2/14 Pirate Minion
+                /// </summary>
+                public const string AmbitiousCannoneer = "BG37_314";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}.7<b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}. <i>(Done!)</i><br/>
+                /// Tier-2 2/14 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}.7<b>Mission:</b> End your turn with this at {0} Attack or higher to increase your maximum Gold by {1}. <i>(Done!)</i><br/>
+                /// Tier-2 1/7 Pirate Minion
+                /// </summary>
+                public const string AmbitiousCannoneer_AmbitiousCannoneer = "BG37_314_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, give a friendly minion of each type +{0}/+{1} and improve this.<br/>
+                /// Tier-5 6/6 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, give a friendly minion of each type +{0}/+{1} and improve this.<br/>
+                /// Tier-5 12/12 Minion
+                /// </summary>
+                public const string EclecticMusician = "BG37_318";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, give a friendly minion of each type +{0}/+{1} and improve this.<br/>
+                /// Tier-5 12/12 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, give a friendly minion of each type +{0}/+{1} and improve this.<br/>
+                /// Tier-5 6/6 Minion
+                /// </summary>
+                public const string EclecticMusician_EclecticMusician = "BG37_318_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string EclecticMusician_WideVarietyEnchantment = "BG37_318e";
+
+                /// <summary>
+                /// Your Beasts have +{0}/+{1} this game <i>(wherever they are).</i><br/>
+                /// Tier-4 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string GoldrinnsBlessing = "BG37_320";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a <b>Deathrattle</b> minion. Copy its <b>Deathrattle</b> until next turn.<br/>
+                /// Tier-4 9/3 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> 2 <b>Deathrattle</b> minions. Copy their <b>Deathrattles</b> until next turn.<br/>
+                /// Tier-4 18/6 Beast Minion
+                /// </summary>
+                public const string CunningChameleon = "BG37_321";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> 2 <b>Deathrattle</b> minions. Copy their <b>Deathrattles</b> until next turn.<br/>
+                /// Tier-4 18/6 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a <b>Deathrattle</b> minion. Copy its <b>Deathrattle</b> until next turn.<br/>
+                /// Tier-4 9/3 Beast Minion
+                /// </summary>
+                public const string CunningChameleon_CunningChameleon = "BG37_321_G";
+
+                /// <summary>
+                /// Copied <b>Deathrattle</b> from {0}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string CunningChameleon_CunningEnchantment = "BG37_321e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry:</b> Get a Goldrinn's Blessing.<br/>
+                /// Tier-3 4/5 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry:</b> Get 2 Goldrinn's Blessings.<br/>
+                /// Tier-3 8/10 Beast Minion
+                /// </summary>
+                public const string GreatWolfCub = "BG37_322";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry:</b> Get 2 Goldrinn's Blessings.<br/>
+                /// Tier-3 8/10 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry:</b> Get a Goldrinn's Blessing.<br/>
+                /// Tier-3 4/5 Beast Minion
+                /// </summary>
+                public const string GreatWolfCub_GreatWolfCub = "BG37_322_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Avenge ({0}):</b> Your Tavern spells give an extra +{1}/+{2} this game.<br/>
+                /// Tier-5 4/8 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Avenge ({0}):</b> Your Tavern spells give an extra +{1}/+{2} this game.<br/>
+                /// Tier-5 8/16 Beast Minion
+                /// </summary>
+                public const string RibbitingMagician = "BG37_323";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Avenge ({0}):</b> Your Tavern spells give an extra +{1}/+{2} this game.<br/>
+                /// Tier-5 8/16 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Avenge ({0}):</b> Your Tavern spells give an extra +{1}/+{2} this game.<br/>
+                /// Tier-5 4/8 Beast Minion
+                /// </summary>
+                public const string RibbitingMagician_RibbitingMagician = "BG37_323_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get a random Tier 7 minion. <i>({0} left!)</i>60<b>Mission:</b> Once this deals {1} damage, get a random Tier 7 minion. <i>(Done!)</i><br/>
+                /// Tier-5 10/10 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get two random Tier 7 minions. <i>({0} left!)</i>60<b>Mission:</b> Once this deals {1} damage, get two random Tier 7 minions. <i>(Done!)</i><br/>
+                /// Tier-5 20/20 Beast Minion
+                /// </summary>
+                public const string LotiDevilsaurForm = "BG37_324";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get two random Tier 7 minions. <i>({0} left!)</i>60<b>Mission:</b> Once this deals {1} damage, get two random Tier 7 minions. <i>(Done!)</i><br/>
+                /// Tier-5 20/20 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Once this deals {1} damage, get a random Tier 7 minion. <i>({0} left!)</i>60<b>Mission:</b> Once this deals {1} damage, get a random Tier 7 minion. <i>(Done!)</i><br/>
+                /// Tier-5 10/10 Beast Minion
+                /// </summary>
+                public const string LotiDevilsaurForm_LotiDevilsaurForm = "BG37_324_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-2 1/1 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-2 2/2 Beast Minion
+                /// </summary>
+                public const string YoungMukla = "BG37_325";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-2 2/2 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-2 1/1 Beast Minion
+                /// </summary>
+                public const string YoungMukla_YoungMukla = "BG37_325_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-3 4/4 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-3 8/8 Beast Minion
+                /// </summary>
+                public const string FlyingMonkeyBATTLEGROUNDS = "BG37_326";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-3 8/8 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Get {0} Tavern Dish Bananas.<br/>
+                /// Tier-3 4/4 Beast Minion
+                /// </summary>
+                public const string FlyingMonkey_FlyingMonkey = "BG37_326_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Rally:</b> Get a Goldrinn's Blessing.<br/>
+                /// Tier-4 6/6 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Rally:</b> Get 2 Goldrinn's Blessings.<br/>
+                /// Tier-4 12/12 Beast Minion
+                /// </summary>
+                public const string GreatDirewolf = "BG37_327";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Rally:</b> Get 2 Goldrinn's Blessings.<br/>
+                /// Tier-4 12/12 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Rally:</b> Get a Goldrinn's Blessing.<br/>
+                /// Tier-4 6/6 Beast Minion
+                /// </summary>
+                public const string GreatDirewolf_GreatDirewolf = "BG37_327_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you cast a spell on this, give your Beasts +{0}/+{1} this game <i>(wherever they are).</i><br/>
+                /// Tier-6 9/9 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you cast a spell on this, give your Beasts +{0}/+{1} this game <i>(wherever they are).</i><br/>
+                /// Tier-6 18/18 Beast Minion
+                /// </summary>
+                public const string ElderMoonbeast = "BG37_328";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you cast a spell on this, give your Beasts +{0}/+{1} this game <i>(wherever they are).</i><br/>
+                /// Tier-6 18/18 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you cast a spell on this, give your Beasts +{0}/+{1} this game <i>(wherever they are).</i><br/>
+                /// Tier-6 9/9 Beast Minion
+                /// </summary>
+                public const string ElderMoonbeast_ElderMoonbeast = "BG37_328_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Summon a {0}/{1} Monkey. <i>(Improved by each Tavern spell you've cast this game!)</i><br/>
+                /// Tier-4 4/4 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Summon a {0}/{1} Monkey. <i>(Improved by each Tavern spell you've cast this game!)</i><br/>
+                /// Tier-4 8/8 Beast Minion
+                /// </summary>
+                public const string UchaTheMighty = "BG37_330";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Summon a {0}/{1} Monkey. <i>(Improved by each Tavern spell you've cast this game!)</i><br/>
+                /// Tier-4 8/8 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Summon a {0}/{1} Monkey. <i>(Improved by each Tavern spell you've cast this game!)</i><br/>
+                /// Tier-4 4/4 Beast Minion
+                /// </summary>
+                public const string UchatheMighty_UchaTheMighty = "BG37_330_G";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// (No Text)<br/>
+                /// Tier-1 2/2 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Beast Minion
+                /// </summary>
+                public const string UchatheMighty_Monkey = "BG37_330_Gt";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// (No Text)<br/>
+                /// Tier-1 2/2 Beast Minion
+                /// </summary>
+                public const string UchatheMighty_MonkeyToken = "BG37_330t";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently.1<b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently. <i>(Done!)</i><br/>
+                /// Tier-1 2/3 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently.1<b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently. <i>(Done!)</i><br/>
+                /// Tier-1 4/6 Minion
+                /// </summary>
+                public const string PatronGatherer = "BG37_400";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently.1<b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently. <i>(Done!)</i><br/>
+                /// Tier-1 4/6 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently.1<b>Mission:</b> Fill your warband to give your minions +{1}/+{2} permanently. <i>(Done!)</i><br/>
+                /// Tier-1 2/3 Minion
+                /// </summary>
+                public const string PatronGatherer_PatronGatherer = "BG37_400_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string PatronGatherer_GotInHereEnchantment = "BG37_400e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Avenge ({0}):</b> Deal damage equal to this minion's Attack to the highest-Health enemy minion.<br/>
+                /// Tier-6 5/11 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Avenge ({0}):</b> Deal damage equal to this minion's Attack to the highest-Health enemy minion, twice.<br/>
+                /// Tier-6 10/22 Aberration Minion
+                /// </summary>
+                public const string MercilessWarden = "BG37_510";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Avenge ({0}):</b> Deal damage equal to this minion's Attack to the highest-Health enemy minion, twice.<br/>
+                /// Tier-6 10/22 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Avenge ({0}):</b> Deal damage equal to this minion's Attack to the highest-Health enemy minion.<br/>
+                /// Tier-6 5/11 Aberration Minion
+                /// </summary>
+                public const string MercilessWarden_MercilessWarden = "BG37_510_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Reborn</b> <b>Activate ({0}):</b> Discard a card to give your left-most Aberration <b>Reborn</b> until next turn.<br/>
+                /// Tier-3 5/1 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Reborn</b>. <b>Activate ({0}):</b> Discard a card to give your 2 left-most Aberrations <b>Reborn</b> until next turn.<br/>
+                /// Tier-3 10/2 Aberration Minion
+                /// </summary>
+                public const string FacelessNecromancer = "BG37_512";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Reborn</b>. <b>Activate ({0}):</b> Discard a card to give your 2 left-most Aberrations <b>Reborn</b> until next turn.<br/>
+                /// Tier-3 10/2 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Reborn</b> <b>Activate ({0}):</b> Discard a card to give your left-most Aberration <b>Reborn</b> until next turn.<br/>
+                /// Tier-3 5/1 Aberration Minion
+                /// </summary>
+                public const string FacelessNecromancer_FacelessNecromancer = "BG37_512_G";
+
+                /// <summary>
+                /// <b>Reborn</b><br/>
+                /// Enchantment
+                /// </summary>
+                public const string FacelessNecromancer_NraqiRitualEnchantment1 = "BG37_512e";
+
+                /// <summary>
+                /// <b>Reborn</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string FacelessNecromancer_NraqiRitualEnchantment2 = "BG37_512e2";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a Growing Ooze.<br/>
+                /// Tier-5 5/3 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 Growing Oozes.<br/>
+                /// Tier-5 10/6 Aberration Minion
+                /// </summary>
+                public const string OminousOoze = "BG37_514";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 Growing Oozes.<br/>
+                /// Tier-5 10/6 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a Growing Ooze.<br/>
+                /// Tier-5 5/3 Aberration Minion
+                /// </summary>
+                public const string OminousOoze_OminousOoze = "BG37_514_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Discard your {0} right-most cards to summon a Timewarped Replicator.<br/>
+                /// Tier-5 12/4 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Discard your {0} right-most cards to summon a Golden Timewarped Replicator.<br/>
+                /// Tier-5 24/8 Aberration Minion
+                /// </summary>
+                public const string TimewarpedReplicator = "BG37_515";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Discard your {0} right-most cards to summon a Golden Timewarped Replicator.<br/>
+                /// Tier-5 24/8 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Discard your {0} right-most cards to summon a Timewarped Replicator.<br/>
+                /// Tier-5 12/4 Aberration Minion
+                /// </summary>
+                public const string TimewarpedReplicator_TimewarpedReplicator = "BG37_515_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>({0} left!)</i>15<b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 6/5 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>({0} left!)</i>15<b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 12/10 Pirate Minion
+                /// </summary>
+                public const string TimewarpedCutlassier = "BG37_516";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>({0} left!)</i>15<b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 12/10 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>({0} left!)</i>15<b>Mission:</b> Add {1} cards to your hand for your Tavern spells to give an extra +{2}/+{3} this game. <i>(Done!)</i><br/>
+                /// Tier-3 6/5 Pirate Minion
+                /// </summary>
+                public const string TimewarpedCutlassier_TimewarpedCutlassier = "BG37_516_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Rally:</b> Get a Growing Ooze.<br/>
+                /// Tier-3 2/4 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Rally:</b> Get 2 Growing Oozes.<br/>
+                /// Tier-3 4/8 Aberration Minion
+                /// </summary>
+                public const string SicklyOoze = "BG37_521";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Rally:</b> Get 2 Growing Oozes.<br/>
+                /// Tier-3 4/8 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Rally:</b> Get a Growing Ooze.<br/>
+                /// Tier-3 2/4 Aberration Minion
+                /// </summary>
+                public const string SicklyOoze_SicklyOoze = "BG37_521_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({2}):</b> Choose a Tavern spell in your hand that gives stats. It gives an extra +{0}/+{1}.<br/>
+                /// Tier-3 4/3 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({2}):</b> Choose a Tavern spell in your hand that gives stats. It gives an extra +{0}/+{1}.<br/>
+                /// Tier-3 8/6 Murloc Minion
+                /// </summary>
+                public const string Squirky = "BG37_862";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({2}):</b> Choose a Tavern spell in your hand that gives stats. It gives an extra +{0}/+{1}.<br/>
+                /// Tier-3 8/6 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({2}):</b> Choose a Tavern spell in your hand that gives stats. It gives an extra +{0}/+{1}.<br/>
+                /// Tier-3 4/3 Murloc Minion
+                /// </summary>
+                public const string Squirky_Squirky = "BG37_862_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Once this takes {1} damage, get a Big Brann Play. <i>({0} left!)</i>20<b>Mission:</b> Once this takes {1} damage, get a Big Brann Play. <i>(Done!)</i><br/>
+                /// Tier-3 4/6 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Once this takes {1} damage, get two Big Brann Plays. <i>({0} left!)</i>20<b>Mission:</b> Once this takes {1} damage, get two Big Brann Plays. <i>(Done!)</i><br/>
+                /// Tier-3 8/12 Murloc Minion
+                /// </summary>
+                public const string GreymistInfiltrator = "BG37_863";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Once this takes {1} damage, get two Big Brann Plays. <i>({0} left!)</i>20<b>Mission:</b> Once this takes {1} damage, get two Big Brann Plays. <i>(Done!)</i><br/>
+                /// Tier-3 8/12 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Once this takes {1} damage, get a Big Brann Play. <i>({0} left!)</i>20<b>Mission:</b> Once this takes {1} damage, get a Big Brann Play. <i>(Done!)</i><br/>
+                /// Tier-3 4/6 Murloc Minion
+                /// </summary>
+                public const string GreymistInfiltrator_GreymistInfiltrator = "BG37_863_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry:</b> Give a minion in your hand +{0}/+{1}. <i>(Improved by Tavern spells you've cast this turn!)</i><br/>
+                /// Tier-4 6/6 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry:</b> Give a minion in your hand +{0}/+{1}. <i>(Improved by Tavern spells you've cast this turn!)</i><br/>
+                /// Tier-4 12/12 Murloc Minion
+                /// </summary>
+                public const string AmbitiousRecruit = "BG37_864";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry:</b> Give a minion in your hand +{0}/+{1}. <i>(Improved by Tavern spells you've cast this turn!)</i><br/>
+                /// Tier-4 12/12 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry:</b> Give a minion in your hand +{0}/+{1}. <i>(Improved by Tavern spells you've cast this turn!)</i><br/>
+                /// Tier-4 6/6 Murloc Minion
+                /// </summary>
+                public const string AmbitiousRecruit_AmbitiousRecruit = "BG37_864_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string AmbitiousRecruit_AmbitiousEnchantment = "BG37_864e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly Undead to gain {1} Gold.<br/>
+                /// Tier-3 5/5 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly Undead to gain {1} Gold.<br/>
+                /// Tier-3 10/10 Undead Minion
+                /// </summary>
+                public const string GraveyardSkulker = "BG37_870";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly Undead to gain {1} Gold.<br/>
+                /// Tier-3 10/10 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly Undead to gain {1} Gold.<br/>
+                /// Tier-3 5/5 Undead Minion
+                /// </summary>
+                public const string GraveyardSkulker_GraveyardSkulker = "BG37_870_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Cast Unholy Ritual on another Undead.<br/>
+                /// Tier-4 5/4 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Cast Unholy Ritual on another Undead twice.<br/>
+                /// Tier-4 10/8 Undead Minion
+                /// </summary>
+                public const string Scaretaker = "BG37_871";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Cast Unholy Ritual on another Undead twice.<br/>
+                /// Tier-4 10/8 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Cast Unholy Ritual on another Undead.<br/>
+                /// Tier-4 5/4 Undead Minion
+                /// </summary>
+                public const string Scaretaker_Scaretaker = "BG37_871_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Undead have +{0} Attack this game <i>(wherever they are)</i>.<br/>
+                /// Tier-5 4/8 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Undead have +{0} Attack this game <i>(wherever they are)</i>.<br/>
+                /// Tier-5 8/16 Undead Minion
+                /// </summary>
+                public const string ShackledShade = "BG37_876";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Undead have +{0} Attack this game <i>(wherever they are)</i>.<br/>
+                /// Tier-5 8/16 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Undead have +{0} Attack this game <i>(wherever they are)</i>.<br/>
+                /// Tier-5 4/8 Undead Minion
+                /// </summary>
+                public const string ShackledShade_ShackledShade = "BG37_876_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, give your Elementals +{0}/+{1}. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
+                /// Tier-5 4/8 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, give your Elementals +{0}/+{1} twice. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
+                /// Tier-5 8/16 Elemental Minion
+                /// </summary>
+                public const string WaveWatcher = "BG37_883";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, give your Elementals +{0}/+{1} twice. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
+                /// Tier-5 8/16 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, give your Elementals +{0}/+{1}. Repeat for each different <b>Bonus Keyword</b> in your warband.<br/>
+                /// Tier-5 4/8 Elemental Minion
+                /// </summary>
+                public const string WaveWatcher_WaveWatcher = "BG37_883_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string WaveWatcher_WaveWatchEnchantment = "BG37_883e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get an Elemental of Surprise. <i>({0} left!)</i>8<b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get an Elemental of Surprise. <i>(Done!)</i><br/>
+                /// Tier-4 7/7 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get two Elementals of Surprise. <i>({0} left!)</i>8<b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get two Elementals of Surprise. <i>(Done!)</i><br/>
+                /// Tier-4 14/14 Elemental Minion
+                /// </summary>
+                public const string CraftyCookfire = "BG37_886";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get two Elementals of Surprise. <i>({0} left!)</i>8<b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get two Elementals of Surprise. <i>(Done!)</i><br/>
+                /// Tier-4 14/14 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get an Elemental of Surprise. <i>({0} left!)</i>8<b>Mission:</b> Once friendly minions gain <b><b>Bonus Keyword</b>s</b> {1} times, get an Elemental of Surprise. <i>(Done!)</i><br/>
+                /// Tier-4 7/7 Elemental Minion
+                /// </summary>
+                public const string CraftyCookfire_CraftyCookfire = "BG37_886_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, gain +{0}/+{1}.<br/>
+                /// Tier-3 6/5 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, gain +{0}/+{1} twice.<br/>
+                /// Tier-3 12/10 Elemental Minion
+                /// </summary>
+                public const string DriftawayDjinni = "BG37_887";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, gain +{0}/+{1} twice.<br/>
+                /// Tier-3 12/10 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, gain +{0}/+{1}.<br/>
+                /// Tier-3 6/5 Elemental Minion
+                /// </summary>
+                public const string DriftawayDjinni_DriftawayDjinni = "BG37_887_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string DriftawayDjinni_DriftawayEnchantment = "BG37_887e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, give your minions +{0}/+{1}.<br/>
+                /// Tier-6 6/6 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, give your minions +{0}/+{1} twice.<br/>
+                /// Tier-6 12/12 Elemental Minion
+                /// </summary>
+                public const string DesertDuelist = "BG37_888";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, give your minions +{0}/+{1} twice.<br/>
+                /// Tier-6 12/12 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever a friendly minion gains a <b>Bonus Keyword</b>, give your minions +{0}/+{1}.<br/>
+                /// Tier-6 6/6 Elemental Minion
+                /// </summary>
+                public const string DesertDuelist_DesertDuelist = "BG37_888_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string DesertDuelist_DuelingEnchantment = "BG37_888e";
+
+                /// <summary>
+                /// Give a minion +{0}/+{1}. If it's an Elemental, also give it <b>Divine Shield</b> until next turn.<br/>
+                /// Tier-5 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string InvocationOfWater = "BG37_890";
+
+                /// <summary>
+                /// <b>Divine Shield</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string InvocationofWater_InvokedWaterEnchantment = "BG37_890e";
+
+                /// <summary>
+                /// Give a minion +{0}/+{1}. If it's an Elemental, also give it <b>Taunt</b> until next turn.<br/>
+                /// Tier-2 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string InvocationOfEarth = "BG37_891";
+
+                /// <summary>
+                /// <b>Taunt</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string InvocationofEarth_InvokedEarthEnchantment = "BG37_891e";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string InvocationofEarth_InvokedElementsEnchantment = "BG37_891e2";
+
+                /// <summary>
+                /// Give a minion +{0}/+{1}. If it's an Elemental, also give it <b>Reborn</b> until next turn.<br/>
+                /// Tier-3 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string InvocationOfFire = "BG37_892";
+
+                /// <summary>
+                /// <b>Reborn</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string InvocationofFire_InvokedFireEnchantment = "BG37_892e";
+
+                /// <summary>
+                /// Give a minion +{0}/+{1}. If it's an Elemental, also give it <b>Windfury</b> until next turn.<br/>
+                /// Tier-4 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string InvocationOfAir = "BG37_893";
+
+                /// <summary>
+                /// <b>Windfury</b> until next turn.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string InvocationofAir_InvokedAirEnchantment = "BG37_893e";
+
+                /// <summary>
+                /// Get all 4 <b>Elemental Invocations</b>.<br/>
+                /// Tier-5 3-Cost BattlegroundSpell
+                /// </summary>
+                public const string CommandTheElements = "BG37_894";
+
+                /// <summary>
+                /// Give an Undead "<b>Deathrattle:</b> Summon two 1/1 Skeletons."<br/>
+                /// Tier-3 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string UnholyRitual = "BG37_900";
+
+                /// <summary>
+                /// <b>Deathrattle:</b> Summon two 1/1 Skeletons.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string UnholyRitual_UnholyRitualEnchantment = "BG37_900e";
+
+                /// <summary>
+                /// Choose a minion. Cast {0} random Tavern spells <i>(targeting it if possible).</i><br/>
+                /// Tier-4 2-Cost BattlegroundSpell
+                /// </summary>
+                public const string TumultuousGrowth = "BG37_901";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// When you sell this, get a <b>Magnetic</b> Satellite with this minion's <b><b>Bonus Keyword</b>s</b> and stats.<br/>
+                /// Tier-3 8/10 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// When you sell this, get 2 <b>Magnetic</b> Satellites with this minion's <b>Bonus Keywords</b> and stats.<br/>
+                /// Tier-3 16/20 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedRecyclebot = "BG37_Giant_170";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// When you sell this, get 2 <b>Magnetic</b> Satellites with this minion's <b>Bonus Keywords</b> and stats.<br/>
+                /// Tier-3 16/20 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// When you sell this, get a <b>Magnetic</b> Satellite with this minion's <b><b>Bonus Keyword</b>s</b> and stats.<br/>
+                /// Tier-3 8/10 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedRecyclebot_TimewarpedRecyclebot = "BG37_Giant_170_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, cast Sanctify. Repeat for each friendly minion with <b>Divine Shield</b>.<br/>
+                /// Tier-5 7/4 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, cast Sanctify twice. Repeat for each friendly minion with <b>Divine Shield</b>.<br/>
+                /// Tier-5 14/8 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedSanctifier = "BG37_Giant_171";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, cast Sanctify twice. Repeat for each friendly minion with <b>Divine Shield</b>.<br/>
+                /// Tier-5 14/8 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, cast Sanctify. Repeat for each friendly minion with <b>Divine Shield</b>.<br/>
+                /// Tier-5 7/4 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedSanctifier_TimewarpedSanctifier = "BG37_Giant_171_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Start of Combat:</b> Give adjacent minions <b>Divine Shield</b>. If any already have it, it takes {0} more hits to break.<br/>
+                /// Tier-5 3/8 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Start of Combat:</b> Give adjacent minions <b>Divine Shield</b>. If any already have it, it takes {0} more hits to break.<br/>
+                /// Tier-5 6/16 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedBubblebot = "BG37_Giant_172";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Start of Combat:</b> Give adjacent minions <b>Divine Shield</b>. If any already have it, it takes {0} more hits to break.<br/>
+                /// Tier-5 6/16 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Start of Combat:</b> Give adjacent minions <b>Divine Shield</b>. If any already have it, it takes {0} more hits to break.<br/>
+                /// Tier-5 3/8 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedBubblebot_TimewarpedBubblebot = "BG37_Giant_172_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry, Deathrattle, and <b>Rally:</b></b> Get a Lockbox. If you already have one, it opens {0} turn sooner instead.<br/>
+                /// Tier-3 5/4 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry, Deathrattle, and <b>Rally:</b></b> Get a Lockbox. If you already have one, it opens {0} turns sooner instead.<br/>
+                /// Tier-3 10/8 Pirate Minion
+                /// </summary>
+                public const string TimewarpedBreakout = "BG37_Giant_230";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry, Deathrattle, and <b>Rally:</b></b> Get a Lockbox. If you already have one, it opens {0} turns sooner instead.<br/>
+                /// Tier-3 10/8 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry, Deathrattle, and <b>Rally:</b></b> Get a Lockbox. If you already have one, it opens {0} turn sooner instead.<br/>
+                /// Tier-3 5/4 Pirate Minion
+                /// </summary>
+                public const string TimewarpedBreakout_TimewarpedBreakout = "BG37_Giant_230_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Tavern spells that give stats cost ({0}) less.<br/>
+                /// Tier-5 5/7 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Tavern spells that give stats cost ({0}) less.<br/>
+                /// Tier-5 10/14 Pirate Minion
+                /// </summary>
+                public const string TimewarpedConcierge = "BG37_Giant_231";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Tavern spells that give stats cost ({0}) less.<br/>
+                /// Tier-5 10/14 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Tavern spells that give stats cost ({0}) less.<br/>
+                /// Tier-5 5/7 Pirate Minion
+                /// </summary>
+                public const string TimewarpedConcierge_TimewarpedConcierge = "BG37_Giant_231_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Golden Tier {1} minion.<br/>
+                /// Tier-5 4/9 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> two Golden Tier {1} minions.<br/>
+                /// Tier-5 8/18 Pirate Minion
+                /// </summary>
+                public const string TimewarpedDeliverer = "BG37_Giant_232";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> two Golden Tier {1} minions.<br/>
+                /// Tier-5 8/18 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Golden Tier {1} minion.<br/>
+                /// Tier-5 4/9 Pirate Minion
+                /// </summary>
+                public const string TimewarpedDeliverer_TimewarpedDeliverer = "BG37_Giant_232_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever the Tavern would offer a minion from Tier 2 or below, it offers a <b>Bounty</b> instead.<br/>
+                /// Tier-5 6/10 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever the Tavern would offer a minion from Tier 3 or below, it offers a <b>Bounty</b> instead.<br/>
+                /// Tier-5 12/20 Pirate Minion
+                /// </summary>
+                public const string TimewarpedLooter = "BG37_Giant_233";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever the Tavern would offer a minion from Tier 3 or below, it offers a <b>Bounty</b> instead.<br/>
+                /// Tier-5 12/20 Pirate Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever the Tavern would offer a minion from Tier 2 or below, it offers a <b>Bounty</b> instead.<br/>
+                /// Tier-5 6/10 Pirate Minion
+                /// </summary>
+                public const string TimewarpedLooter_TimewarpedLooter = "BG37_Giant_233_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Taunt</b> <b>Deathrattle:</b> Trigger the <b>Battlecries</b> of adjacent minions.<br/>
+                /// Tier-3 6/4 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Taunt</b> <b>Deathrattle:</b> Trigger the <b>Battlecries</b> of adjacent minions twice.<br/>
+                /// Tier-3 12/8 Beast Minion
+                /// </summary>
+                public const string TimewarpedRylak = "BG37_Giant_300";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Taunt</b> <b>Deathrattle:</b> Trigger the <b>Battlecries</b> of adjacent minions twice.<br/>
+                /// Tier-3 12/8 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Taunt</b> <b>Deathrattle:</b> Trigger the <b>Battlecries</b> of adjacent minions.<br/>
+                /// Tier-3 6/4 Beast Minion
+                /// </summary>
+                public const string TimewarpedRylak_TimewarpedRylak = "BG37_Giant_300_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Get {1} Tavern Dish Bananas.<br/>
+                /// Tier-3 6/6 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Get {1} Tavern Dish Bananas.<br/>
+                /// Tier-3 12/12 Beast Minion
+                /// </summary>
+                public const string TimewarpedFruitVendor = "BG37_Giant_301";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Get {1} Tavern Dish Bananas.<br/>
+                /// Tier-3 12/12 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Get {1} Tavern Dish Bananas.<br/>
+                /// Tier-3 6/6 Beast Minion
+                /// </summary>
+                public const string TimewarpedFruitVendor_TimewarpedFruitVendor = "BG37_Giant_301_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Get a Goldrinn's Blessing.<br/>
+                /// Tier-3 8/5 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Get 2 Goldrinn's Blessings.<br/>
+                /// Tier-3 16/10 Beast Minion
+                /// </summary>
+                public const string TimewarpedCub = "BG37_Giant_302";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Get 2 Goldrinn's Blessings.<br/>
+                /// Tier-3 16/10 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Get a Goldrinn's Blessing.<br/>
+                /// Tier-3 8/5 Beast Minion
+                /// </summary>
+                public const string TimewarpedCub_TimewarpedCub = "BG37_Giant_302_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever another friendly Beast attacks, cast Goldrinn's Blessing.<br/>
+                /// Tier-5 4/12 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever another friendly Beast attacks, cast Goldrinn's Blessing twice.<br/>
+                /// Tier-5 8/24 Beast Minion
+                /// </summary>
+                public const string TimewarpedCageGnawer = "BG37_Giant_303";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever another friendly Beast attacks, cast Goldrinn's Blessing twice.<br/>
+                /// Tier-5 8/24 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever another friendly Beast attacks, cast Goldrinn's Blessing.<br/>
+                /// Tier-5 4/12 Beast Minion
+                /// </summary>
+                public const string TimewarpedCageGnawer_TimewarpedCageGnawer = "BG37_Giant_303_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry and Rally:</b> Add a <b>Fodder</b> to your next {0} <b>Refreshes</b>.<br/>
+                /// Tier-3 5/6 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry and Rally:</b> Add 2 <b>Fodders</b> to your next {0} <b>Refreshes</b>.<br/>
+                /// Tier-3 10/12 Demon Minion
+                /// </summary>
+                public const string TimewarpedAssistant = "BG37_Giant_304";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry and Rally:</b> Add 2 <b>Fodders</b> to your next {0} <b>Refreshes</b>.<br/>
+                /// Tier-3 10/12 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry and Rally:</b> Add a <b>Fodder</b> to your next {0} <b>Refreshes</b>.<br/>
+                /// Tier-3 5/6 Demon Minion
+                /// </summary>
+                public const string TimewarpedAssistant_TimewarpedAssistant = "BG37_Giant_304_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Choose a minion in the Tavern. Consume it to gain its <b><b>Bonus Keyword</b>s</b> and stats.<br/>
+                /// Tier-3 3/3 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Choose a minion in the Tavern. Consume it to gain its <b><b>Bonus Keyword</b>s</b> and double its stats.<br/>
+                /// Tier-3 6/6 Demon Minion
+                /// </summary>
+                public const string TimewarpedPickyEater = "BG37_Giant_305";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Choose a minion in the Tavern. Consume it to gain its <b><b>Bonus Keyword</b>s</b> and double its stats.<br/>
+                /// Tier-3 6/6 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Choose a minion in the Tavern. Consume it to gain its <b><b>Bonus Keyword</b>s</b> and stats.<br/>
+                /// Tier-3 3/3 Demon Minion
+                /// </summary>
+                public const string TimewarpedPickyEater_TimewarpedPickyEater = "BG37_Giant_305_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Cast Echoing Roar on this and another friendly minion.<br/>
+                /// Tier-3 4/4 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Cast Echoing Roar on this and another friendly minion twice.<br/>
+                /// Tier-3 8/8 Dragon Minion
+                /// </summary>
+                public const string TimewarpedReverberDrake = "BG37_Giant_306";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Cast Echoing Roar on this and another friendly minion twice.<br/>
+                /// Tier-3 8/8 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Cast Echoing Roar on this and another friendly minion.<br/>
+                /// Tier-3 4/4 Dragon Minion
+                /// </summary>
+                public const string TimewarpedReverberDrake_TimewarpedReverberDrake = "BG37_Giant_306_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// At the end of your turn, get a random <b>Chromadrake</b> and trigger its <b>Battlecry</b>.<br/>
+                /// Tier-3 6/8 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// At the end of your turn, get 2 random <b>Chromadrakes</b> and trigger their <b>Battlecries</b>.<br/>
+                /// Tier-3 12/16 Dragon Minion
+                /// </summary>
+                public const string TimewarpedTraverser = "BG37_Giant_307";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// At the end of your turn, get 2 random <b>Chromadrakes</b> and trigger their <b>Battlecries</b>.<br/>
+                /// Tier-3 12/16 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// At the end of your turn, get a random <b>Chromadrake</b> and trigger its <b>Battlecry</b>.<br/>
+                /// Tier-3 6/8 Dragon Minion
+                /// </summary>
+                public const string TimewarpedTraverser_TimewarpedTraverser = "BG37_Giant_307_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry, Deathrattle, and Rally:</b> Get a Dragonstorm.<br/>
+                /// Tier-5 5/7 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry, Deathrattle, and Rally:</b> Get 2 Dragonstorms.<br/>
+                /// Tier-5 10/14 Dragon Minion
+                /// </summary>
+                public const string TimewarpedMount = "BG37_Giant_400";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry, Deathrattle, and Rally:</b> Get 2 Dragonstorms.<br/>
+                /// Tier-5 10/14 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry, Deathrattle, and Rally:</b> Get a Dragonstorm.<br/>
+                /// Tier-5 5/7 Dragon Minion
+                /// </summary>
+                public const string TimewarpedMount_TimewarpedMount = "BG37_Giant_400_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({1}):</b> Trigger all friendly end of turn effects.<br/>
+                /// Tier-5 8/10 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({1}):</b> Trigger all friendly end of turn effects twice.<br/>
+                /// Tier-5 16/20 Dragon Minion
+                /// </summary>
+                public const string TimewarpedEngineer = "BG37_Giant_401";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({1}):</b> Trigger all friendly end of turn effects twice.<br/>
+                /// Tier-5 16/20 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({1}):</b> Trigger all friendly end of turn effects.<br/>
+                /// Tier-5 8/10 Dragon Minion
+                /// </summary>
+                public const string TimewarpedEngineer_TimewarpedEngineer = "BG37_Giant_401_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry</b> minions in the Tavern cost (1) less.<br/>
+                /// Tier-5 6/6 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry</b> minions in the Tavern cost (2) less.<br/>
+                /// Tier-5 12/12 Dragon Minion
+                /// </summary>
+                public const string TimewarpedFutureFighter = "BG37_Giant_402";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry</b> minions in the Tavern cost (2) less.<br/>
+                /// Tier-5 12/12 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry</b> minions in the Tavern cost (1) less.<br/>
+                /// Tier-5 6/6 Dragon Minion
+                /// </summary>
+                public const string TimewarpedFutureFighter_TimewarpedFutureFighter = "BG37_Giant_402_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you play a <b>Deathrattle</b> or <b>Rally</b> minion, trigger its <b>Deathrattles</b> and <b>Rallies</b>.<br/>
+                /// Tier-5 8/9 Beast/Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you play a <b>Deathrattle</b> or <b>Rally</b> minion, trigger its <b>Deathrattles</b> and <b>Rallies</b> twice.<br/>
+                /// Tier-5 16/18 Beast/Undead Minion
+                /// </summary>
+                public const string TimewarpedHuhuran = "BG37_Giant_500";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you play a <b>Deathrattle</b> or <b>Rally</b> minion, trigger its <b>Deathrattles</b> and <b>Rallies</b> twice.<br/>
+                /// Tier-5 16/18 Beast/Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you play a <b>Deathrattle</b> or <b>Rally</b> minion, trigger its <b>Deathrattles</b> and <b>Rallies</b>.<br/>
+                /// Tier-5 8/9 Beast/Undead Minion
+                /// </summary>
+                public const string TimewarpedHuhuran_TimewarpedHuhuran = "BG37_Giant_500_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Resilient</b> <b>Activate ({0}):</b> Give another Demon +{1} Health and <b>Resilient</b>.<br/>
+                /// Tier-5 10/11 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Resilient</b> <b>Activate ({0}):</b> Give another Demon +{1} Health and <b>Resilient</b>.<br/>
+                /// Tier-5 20/22 Demon Minion
+                /// </summary>
+                public const string TimewarpedMosher = "BG37_Giant_502";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Resilient</b> <b>Activate ({0}):</b> Give another Demon +{1} Health and <b>Resilient</b>.<br/>
+                /// Tier-5 20/22 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Resilient</b> <b>Activate ({0}):</b> Give another Demon +{1} Health and <b>Resilient</b>.<br/>
+                /// Tier-5 10/11 Demon Minion
+                /// </summary>
+                public const string TimewarpedMosher_TimewarpedMosher = "BG37_Giant_502_G";
+
+                /// <summary>
+                /// +{0}/+{1} and <b>Resilient</b>.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedMosher_MoshedEnchantment = "BG37_Giant_502e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you cast a Tavern spell, add {0} <b>Fodders</b> to your next <b>Refresh</b>.<br/>
+                /// Tier-5 7/8 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you cast a Tavern spell, add {0} <b>Fodders</b> to your next <b>Refresh</b>.<br/>
+                /// Tier-5 14/16 Demon Minion
+                /// </summary>
+                public const string TimewarpedTerrorguard = "BG37_Giant_503";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you cast a Tavern spell, add {0} <b>Fodders</b> to your next <b>Refresh</b>.<br/>
+                /// Tier-5 14/16 Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you cast a Tavern spell, add {0} <b>Fodders</b> to your next <b>Refresh</b>.<br/>
+                /// Tier-5 7/8 Demon Minion
+                /// </summary>
+                public const string TimewarpedTerrorguard_TimewarpedTerrorguard = "BG37_Giant_503_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Reborn</b> <b>Activate ({0}):</b> Discard a card to give your left-most Aberration <b>Reborn</b>.<br/>
+                /// Tier-3 4/2 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Reborn</b> <b>Activate ({0}):</b> Discard a card to give your 2 left-most Aberrations <b>Reborn</b>.<br/>
+                /// Tier-3 8/4 Aberration Minion
+                /// </summary>
+                public const string TimewarpedNecromancer = "BG37_Giant_520";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Reborn</b> <b>Activate ({0}):</b> Discard a card to give your 2 left-most Aberrations <b>Reborn</b>.<br/>
+                /// Tier-3 8/4 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Reborn</b> <b>Activate ({0}):</b> Discard a card to give your left-most Aberration <b>Reborn</b>.<br/>
+                /// Tier-3 4/2 Aberration Minion
+                /// </summary>
+                public const string TimewarpedNecromancer_TimewarpedNecromancer = "BG37_Giant_520_G";
+
+                /// <summary>
+                /// <b>Reborn</b><br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedNecromancer_NecromancyEnchantment = "BG37_Giant_520e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever this gains stats, also give the stats to your <b>Deity</b>.<br/>
+                /// Tier-3 4/6 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever this gains stats, also give double the stats to your <b>Deity</b>.<br/>
+                /// Tier-3 8/12 Aberration Minion
+                /// </summary>
+                public const string TimewarpedSoldier = "BG37_Giant_521";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever this gains stats, also give double the stats to your <b>Deity</b>.<br/>
+                /// Tier-3 8/12 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever this gains stats, also give the stats to your <b>Deity</b>.<br/>
+                /// Tier-3 4/6 Aberration Minion
+                /// </summary>
+                public const string TimewarpedSoldier_TimewarpedSoldier = "BG37_Giant_521_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast one, discard the others.1<b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast or <b>Pass</b> one, discard the others.<br/>
+                /// Tier-3 3/5 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast two, discard the others.1<b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast or <b>Pass</b> two, discard the others.<br/>
+                /// Tier-3 6/10 Aberration Minion
+                /// </summary>
+                public const string TimewarpedWillbreaker = "BG37_Giant_522";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast two, discard the others.1<b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast or <b>Pass</b> two, discard the others.<br/>
+                /// Tier-3 6/10 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast one, discard the others.1<b>Activate ({0}):</b> Get {1} random Tavern spells. After you cast or <b>Pass</b> one, discard the others.<br/>
+                /// Tier-3 3/5 Aberration Minion
+                /// </summary>
+                public const string TimewarpedWillbreaker_TimewarpedWillbreaker = "BG37_Giant_522_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Has +{0}/+{1} for each card you've discarded this game <i>(wherever this is)</i>.<br/>
+                /// Tier-3 4/4 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Has +{0}/+{1} for each card you've discarded this game <i>(wherever this is)</i>.<br/>
+                /// Tier-3 8/8 Aberration Minion
+                /// </summary>
+                public const string TimewarpedDuke = "BG37_Giant_523";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Has +{0}/+{1} for each card you've discarded this game <i>(wherever this is)</i>.<br/>
+                /// Tier-3 8/8 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Has +{0}/+{1} for each card you've discarded this game <i>(wherever this is)</i>.<br/>
+                /// Tier-3 4/4 Aberration Minion
+                /// </summary>
+                public const string TimewarpedDuke_TimewarpedDuke = "BG37_Giant_523_G";
+
+                /// <summary>
+                /// Increased stats.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedDuke_TheKingOfAllEnchantment = "BG37_Giant_523e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you cast a spell on this, get a Growing Ooze. <i>({1} times per turn.)</i>2After you cast a spell on this, get a Growing Ooze. <i>({0} left!)</i><br/>
+                /// Tier-3 5/6 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you cast a spell on this, get 2 Growing Oozes. <i>({1} times per turn.)</i>2After you cast a spell on this, get 2 Growing Oozes. <i>({0} left!)</i><br/>
+                /// Tier-3 10/12 Aberration Minion
+                /// </summary>
+                public const string TimewarpedRot = "BG37_Giant_524";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you cast a spell on this, get 2 Growing Oozes. <i>({1} times per turn.)</i>2After you cast a spell on this, get 2 Growing Oozes. <i>({0} left!)</i><br/>
+                /// Tier-3 10/12 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you cast a spell on this, get a Growing Ooze. <i>({1} times per turn.)</i>2After you cast a spell on this, get a Growing Ooze. <i>({0} left!)</i><br/>
+                /// Tier-3 5/6 Aberration Minion
+                /// </summary>
+                public const string TimewarpedRot_TimewarpedRot = "BG37_Giant_524_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you discard a minion, gain its <b><b>Bonus Keyword</b>s</b> and stats.<br/>
+                /// Tier-3 2/8 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you discard a minion, gain its <b><b>Bonus Keyword</b>s</b> and double its stats.<br/>
+                /// Tier-3 4/16 Aberration Minion
+                /// </summary>
+                public const string TimewarpedTumor = "BG37_Giant_525";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you discard a minion, gain its <b><b>Bonus Keyword</b>s</b> and double its stats.<br/>
+                /// Tier-3 4/16 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you discard a minion, gain its <b><b>Bonus Keyword</b>s</b> and stats.<br/>
+                /// Tier-3 2/8 Aberration Minion
+                /// </summary>
+                public const string TimewarpedTumor_TimewarpedTumor = "BG37_Giant_525_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedTumor_BonusGrowthEnchantment = "BG37_Giant_525e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate (0):</b> Discard all cards in your hand. Give your minions +{0}/+{1} for each discarded.<br/>
+                /// Tier-5 6/7 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate (0):</b> Discard all cards in your hand. Give your minions +{0}/+{1} for each discarded.<br/>
+                /// Tier-5 12/14 Aberration Minion
+                /// </summary>
+                public const string TimewarpedKthir = "BG37_Giant_526";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate (0):</b> Discard all cards in your hand. Give your minions +{0}/+{1} for each discarded.<br/>
+                /// Tier-5 12/14 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate (0):</b> Discard all cards in your hand. Give your minions +{0}/+{1} for each discarded.<br/>
+                /// Tier-5 6/7 Aberration Minion
+                /// </summary>
+                public const string TimewarpedKThir_TimewarpedKthir = "BG37_Giant_526_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedKThir_KthiredEnchantment = "BG37_Giant_526e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 7/5 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 14/10 Aberration Minion
+                /// </summary>
+                public const string TimewarpedConverter = "BG37_Giant_528";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 14/10 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Give your <b>Deity</b> +{0}/+{1}. <i>(Improved by each card you've discarded this game!)</i><br/>
+                /// Tier-5 7/5 Aberration Minion
+                /// </summary>
+                public const string TimewarpedConverter_TimewarpedConverter = "BG37_Giant_528_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you discard a card, get a copy of it. <i>({1} times per turn.)</i>3After you discard a card, get a copy of it. <i>({0} left!)</i><br/>
+                /// Tier-5 4/8 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you discard a card, get a copy of it. <i>({1} times per turn.)</i>6After you discard a card, get a copy of it. <i>({0} left!)</i><br/>
+                /// Tier-5 8/16 Aberration Minion
+                /// </summary>
+                public const string TimewarpedVoidpriest = "BG37_Giant_529";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you discard a card, get a copy of it. <i>({1} times per turn.)</i>6After you discard a card, get a copy of it. <i>({0} left!)</i><br/>
+                /// Tier-5 8/16 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you discard a card, get a copy of it. <i>({1} times per turn.)</i>3After you discard a card, get a copy of it. <i>({0} left!)</i><br/>
+                /// Tier-5 4/8 Aberration Minion
+                /// </summary>
+                public const string TimewarpedVoidpriest_TimewarpedVoidpriest = "BG37_Giant_529_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Give this minion's maximum stats to your <b>Deity</b>.<br/>
+                /// Tier-5 7/7 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Give double this minion's maximum stats to your <b>Deity</b>.<br/>
+                /// Tier-5 14/14 Aberration Minion
+                /// </summary>
+                public const string TimewarpedSpawnOfNzoth = "BG37_Giant_531";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Give double this minion's maximum stats to your <b>Deity</b>.<br/>
+                /// Tier-5 14/14 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Give this minion's maximum stats to your <b>Deity</b>.<br/>
+                /// Tier-5 7/7 Aberration Minion
+                /// </summary>
+                public const string TimewarpedSpawnofNZoth_TimewarpedSpawnOfNzoth = "BG37_Giant_531_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Magnetic</b> <b>Resilient</b><br/>
+                /// Tier-5 1/20 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Magnetic</b> <b>Resilient</b><br/>
+                /// Tier-5 2/40 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedBronzeGatekeeper = "BG37_Giant_532";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Magnetic</b> <b>Resilient</b><br/>
+                /// Tier-5 2/40 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Magnetic</b> <b>Resilient</b><br/>
+                /// Tier-5 1/20 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedBronzeGatekeeper_TimewarpedBronzeGatekeeper1 = "BG37_Giant_532_G";
+
+                /// <summary>
+                /// <b>Resilient</b><br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedBronzeGatekeeper_TimewarpedBronzeGatekeeper2 = "BG37_Giant_532_Ge";
+
+                /// <summary>
+                /// <b>Resilient</b><br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedBronzeGatekeeper_TimewarpedBronzeGatekeeperEnchantment = "BG37_Giant_532e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> {1} <b>Magnetic</b> Mechs.<br/>
+                /// Tier-5 6/8 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> {1} <b>Magnetic</b> Mechs.<br/>
+                /// Tier-5 12/16 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedClunker = "BG37_Giant_533";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> {1} <b>Magnetic</b> Mechs.<br/>
+                /// Tier-5 12/16 Mechanical Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> {1} <b>Magnetic</b> Mechs.<br/>
+                /// Tier-5 6/8 Mechanical Minion
+                /// </summary>
+                public const string TimewarpedClunker_TimewarpedClunker = "BG37_Giant_533_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Start of Combat:</b> Gain the stats of your <b>Deity</b>.<br/>
+                /// Tier-5 1/1 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Start of Combat:</b> Gain double the stats of your <b>Deity</b>.<br/>
+                /// Tier-5 2/2 Aberration Minion
+                /// </summary>
+                public const string TimewarpedEyeOfGorath = "BG37_Giant_534";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Start of Combat:</b> Gain double the stats of your <b>Deity</b>.<br/>
+                /// Tier-5 2/2 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Start of Combat:</b> Gain the stats of your <b>Deity</b>.<br/>
+                /// Tier-5 1/1 Aberration Minion
+                /// </summary>
+                public const string TimewarpedEyeofGorath_TimewarpedEyeOfGorath = "BG37_Giant_534_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a Corrupted Coin.<br/>
+                /// Tier-5 8/3 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 Corrupted Coins.<br/>
+                /// Tier-5 16/6 Aberration Minion
+                /// </summary>
+                public const string TimewarpedSweetTooth = "BG37_Giant_535";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 Corrupted Coins.<br/>
+                /// Tier-5 16/6 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a Corrupted Coin.<br/>
+                /// Tier-5 8/3 Aberration Minion
+                /// </summary>
+                public const string TimewarpedSweetTooth_TimewarpedSweetTooth = "BG37_Giant_535_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry:</b> Make another Murloc Golden.<br/>
+                /// Tier-5 5/5 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry:</b> Make two other Murlocs Golden.<br/>
+                /// Tier-5 10/10 Murloc Minion
+                /// </summary>
+                public const string TimewarpedSlinger = "BG37_Giant_801";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry:</b> Make two other Murlocs Golden.<br/>
+                /// Tier-5 10/10 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry:</b> Make another Murloc Golden.<br/>
+                /// Tier-5 5/5 Murloc Minion
+                /// </summary>
+                public const string TimewarpedSlinger_TimewarpedSlinger = "BG37_Giant_801_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Tavern spell and get a 1/1 Murloc to teach that spell.<br/>
+                /// Tier-3 5/7 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Tavern spell and get a 1/1 Murloc to teach that spell, twice.<br/>
+                /// Tier-3 10/14 Murloc Minion
+                /// </summary>
+                public const string TimewarpedMycologist = "BG37_Giant_805";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Tavern spell and get a 1/1 Murloc to teach that spell, twice.<br/>
+                /// Tier-3 10/14 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Tavern spell and get a 1/1 Murloc to teach that spell.<br/>
+                /// Tier-3 5/7 Murloc Minion
+                /// </summary>
+                public const string TimewarpedMycologist_TimewarpedMycologist = "BG37_Giant_805_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Rally:</b> Your Tavern spells give an extra +{0}/+{1} this game.<br/>
+                /// Tier-3 3/5 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Rally:</b> Your Tavern spells give an extra +{0}/+{1} this game.<br/>
+                /// Tier-3 6/10 Murloc Minion
+                /// </summary>
+                public const string TimewarpedContortionist = "BG37_Giant_806";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Rally:</b> Your Tavern spells give an extra +{0}/+{1} this game.<br/>
+                /// Tier-3 6/10 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Rally:</b> Your Tavern spells give an extra +{0}/+{1} this game.<br/>
+                /// Tier-3 3/5 Murloc Minion
+                /// </summary>
+                public const string TimewarpedContortionist_TimewarpedContortionist = "BG37_Giant_806_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you spend {2} Gold, this plays a <b>Blood Gem</b> on all your Quilboar. <i>({0} Gold left!)</i><br/>
+                /// Tier-5 9/6 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you spend {2} Gold, this plays two <b>Blood Gems</b> on all your Quilboar. <i>({0} Gold left!)</i><br/>
+                /// Tier-5 18/12 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedFlatTusk = "BG37_Giant_810";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you spend {2} Gold, this plays two <b>Blood Gems</b> on all your Quilboar. <i>({0} Gold left!)</i><br/>
+                /// Tier-5 18/12 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you spend {2} Gold, this plays a <b>Blood Gem</b> on all your Quilboar. <i>({0} Gold left!)</i><br/>
+                /// Tier-5 9/6 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedFlatTusk_TimewarpedFlatTusk = "BG37_Giant_810_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({1} times per turn.)</i>3After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-5 5/9 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({1} times per turn.)</i>6After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-5 10/18 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedEndurer = "BG37_Giant_811";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({1} times per turn.)</i>6After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-5 10/18 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({1} times per turn.)</i>3After you play a <b>Blood Gem</b> on a minion, give it <b>Resilient</b> until next turn. <i>({0} left!)</i><br/>
+                /// Tier-5 5/9 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedEndurer_TimewarpedEndurer = "BG37_Giant_811_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry and Activate ({1}):</b> This plays {0} <b>Blood Gems</b> on all your other minions.<br/>
+                /// Tier-5 6/6 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry and Activate ({1}):</b> This plays {0} <b>Blood Gems</b> on all your other minions.<br/>
+                /// Tier-5 12/12 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedGemSmuggler = "BG37_Giant_812";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry and Activate ({1}):</b> This plays {0} <b>Blood Gems</b> on all your other minions.<br/>
+                /// Tier-5 12/12 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry and Activate ({1}):</b> This plays {0} <b>Blood Gems</b> on all your other minions.<br/>
+                /// Tier-5 6/6 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedGemSmuggler_TimewarpedGemSmuggler = "BG37_Giant_812_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Taunt</b> After you play a Quilboar, get a <b>Blood Gem</b> and play another on this.<br/>
+                /// Tier-3 4/8 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Taunt</b> After you play a Quilboar, get 2 <b>Blood Gems</b> and play 2 more on this.<br/>
+                /// Tier-3 8/16 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedProphetOfTheBoar = "BG37_Giant_815";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Taunt</b> After you play a Quilboar, get 2 <b>Blood Gems</b> and play 2 more on this.<br/>
+                /// Tier-3 8/16 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Taunt</b> After you play a Quilboar, get a <b>Blood Gem</b> and play another on this.<br/>
+                /// Tier-3 4/8 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedProphetoftheBoar_TimewarpedProphetOfTheBoar = "BG37_Giant_815_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a <b>Blood Gem</b> that gives a Quilboar <b>Taunt</b>, <b>Divine Shield</b>, or <b>Reborn</b>.<br/>
+                /// Tier-3 7/3 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 <b>Blood Gems</b> that give a Quilboar <b>Taunt</b>, <b>Divine Shield</b>, or <b>Reborn</b>.<br/>
+                /// Tier-3 14/6 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedScrapsmith = "BG37_Giant_816";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 <b>Blood Gems</b> that give a Quilboar <b>Taunt</b>, <b>Divine Shield</b>, or <b>Reborn</b>.<br/>
+                /// Tier-3 14/6 Quilboar Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a <b>Blood Gem</b> that gives a Quilboar <b>Taunt</b>, <b>Divine Shield</b>, or <b>Reborn</b>.<br/>
+                /// Tier-3 7/3 Quilboar Minion
+                /// </summary>
+                public const string TimewarpedScrapsmith_TimewarpedScrapsmith = "BG37_Giant_816_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Give your other minions +{0} Health. <i>(Improves permanently after this gains Attack!)</i><br/>
+                /// Tier-5 8/5 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Give your other minions +{0} Health. <i>(Improves permanently after this gains Attack!)</i><br/>
+                /// Tier-5 16/10 Undead Minion
+                /// </summary>
+                public const string TimewarpedSergeant = "BG37_Giant_820";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Give your other minions +{0} Health. <i>(Improves permanently after this gains Attack!)</i><br/>
+                /// Tier-5 16/10 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Give your other minions +{0} Health. <i>(Improves permanently after this gains Attack!)</i><br/>
+                /// Tier-5 8/5 Undead Minion
+                /// </summary>
+                public const string TimewarpedSergeant_TimewarpedSergeant = "BG37_Giant_820_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedSergeant_SepulchralEnchantment = "BG37_Giant_820e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Timewarped Nightmare."<br/>
+                /// Tier-5 8/5 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Golden Timewarped Nightmare."<br/>
+                /// Tier-5 16/10 Undead Minion
+                /// </summary>
+                public const string TimewarpedNightmare = "BG37_Giant_822";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Golden Timewarped Nightmare."<br/>
+                /// Tier-5 16/10 Undead Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Give a different friendly Undead "<b>Deathrattle:</b> Summon a Timewarped Nightmare."<br/>
+                /// Tier-5 8/5 Undead Minion
+                /// </summary>
+                public const string TimewarpedNightmare_TimewarpedNightmare = "BG37_Giant_822_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Tavern spells give an extra +{0} Attack this game.<br/>
+                /// Tier-5 10/6 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Tavern spells give an extra +{0} Attack this game.<br/>
+                /// Tier-5 20/12 Beast Minion
+                /// </summary>
+                public const string TimewarpedSabercat = "BG37_Giant_823";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Tavern spells give an extra +{0} Attack this game.<br/>
+                /// Tier-5 20/12 Beast Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever a friendly <b>Deathrattle</b> minion dies, your Tavern spells give an extra +{0} Attack this game.<br/>
+                /// Tier-5 10/6 Beast Minion
+                /// </summary>
+                public const string TimewarpedSabercat_TimewarpedSabercat = "BG37_Giant_823_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly minion to gain "<b>Deathrattle:</b> Summon that minion" until next turn.<br/>
+                /// Tier-3 4/6 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly minion to gain "<b>Deathrattle:</b> Summon 2 copies of that minion" until next turn.<br/>
+                /// Tier-3 8/12 Minion
+                /// </summary>
+                public const string TimewarpedGraverobber = "BG37_Giant_825";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly minion to gain "<b>Deathrattle:</b> Summon 2 copies of that minion" until next turn.<br/>
+                /// Tier-3 8/12 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Destroy another friendly minion to gain "<b>Deathrattle:</b> Summon that minion" until next turn.<br/>
+                /// Tier-3 4/6 Minion
+                /// </summary>
+                public const string TimewarpedGraverobber_TimewarpedGraverobber = "BG37_Giant_825_G";
+
+                /// <summary>
+                /// <b>Deathrattle</b>: Summon 2 copies of {0}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedGraverobber_FadingReflection = "BG37_Giant_825_Ge";
+
+                /// <summary>
+                /// <b>Deathrattle</b>: Summon a copy of {0}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedGraverobber_FadingReflectionEnchantment = "BG37_Giant_825e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Get a plain copy of a random friendly minion <i>(except <b><b>Timewarp</b>ed</b> minions)</i>.<br/>
+                /// Tier-5 9/9 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Get 2 plain copies of a random friendly minion <i>(except <b><b>Timewarp</b>ed</b> minions)</i>.<br/>
+                /// Tier-5 18/18 Minion
+                /// </summary>
+                public const string TimewarpedMirrorMage = "BG37_Giant_826";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Get 2 plain copies of a random friendly minion <i>(except <b><b>Timewarp</b>ed</b> minions)</i>.<br/>
+                /// Tier-5 18/18 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Get a plain copy of a random friendly minion <i>(except <b><b>Timewarp</b>ed</b> minions)</i>.<br/>
+                /// Tier-5 9/9 Minion
+                /// </summary>
+                public const string TimewarpedMirrorMage_TimewarpedMirrorMage = "BG37_Giant_826_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a Command the Elements.<br/>
+                /// Tier-5 5/5 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 copies of Command the Elements.<br/>
+                /// Tier-5 10/10 Elemental Minion
+                /// </summary>
+                public const string TimewarpedThunderKnight = "BG37_Giant_830";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get 2 copies of Command the Elements.<br/>
+                /// Tier-5 10/10 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Battlecry and Deathrattle:</b> Get a Command the Elements.<br/>
+                /// Tier-5 5/5 Elemental Minion
+                /// </summary>
+                public const string TimewarpedThunderKnight_TimewarpedThunderKnight = "BG37_Giant_830_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Double the stats of minions in the Tavern.<br/>
+                /// Tier-5 8/8 Demon/Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Triple the stats of minions in the Tavern.<br/>
+                /// Tier-5 16/16 Demon/Elemental Minion
+                /// </summary>
+                public const string TimewarpedNetherConstruct = "BG37_Giant_831";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Triple the stats of minions in the Tavern.<br/>
+                /// Tier-5 16/16 Demon/Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Double the stats of minions in the Tavern.<br/>
+                /// Tier-5 8/8 Demon/Elemental Minion
+                /// </summary>
+                public const string TimewarpedNetherConstruct_TimewarpedNetherConstruct = "BG37_Giant_831_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedNetherConstruct_FedByTheNetherEnchantment = "BG37_Giant_831e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you play an Elemental, cast a random <b>Elemental Invocation</b> on it.<br/>
+                /// Tier-3 6/6 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you play an Elemental, cast 2 random <b>Elemental Invocations</b> on it.<br/>
+                /// Tier-3 12/12 Elemental Minion
+                /// </summary>
+                public const string TimewarpedOutpourer = "BG37_Giant_835";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you play an Elemental, cast 2 random <b>Elemental Invocations</b> on it.<br/>
+                /// Tier-3 12/12 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you play an Elemental, cast a random <b>Elemental Invocation</b> on it.<br/>
+                /// Tier-3 6/6 Elemental Minion
+                /// </summary>
+                public const string TimewarpedOutpourer_TimewarpedOutpourer = "BG37_Giant_835_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Sell a friendly minion to gain its <b>Bonus Keywords</b> and stats.<br/>
+                /// Tier-3 4/6 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Sell a friendly minion to gain its <b>Bonus Keywords</b> and double its stats.<br/>
+                /// Tier-3 8/12 Elemental Minion
+                /// </summary>
+                public const string TimewarpedAvalancheCaller = "BG37_Giant_836";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Sell a friendly minion to gain its <b>Bonus Keywords</b> and double its stats.<br/>
+                /// Tier-3 8/12 Elemental Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Sell a friendly minion to gain its <b>Bonus Keywords</b> and stats.<br/>
+                /// Tier-3 4/6 Elemental Minion
+                /// </summary>
+                public const string TimewarpedAvalancheCaller_TimewarpedAvalancheCaller = "BG37_Giant_836_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedAvalancheCaller_AvalanchedEnchantment = "BG37_Giant_836e";
+
+                /// <summary>
+                /// Gain {0} Gold. <i>(Improves each turn!)</i><br/>
+                /// Tier-3 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string TimewarpedPiggyBank = "BG37_Giant_880";
+
+                /// <summary>
+                /// <b>Discover</b> a minion of your most common type with a <b>Dark Gift</b>.<br/>
+                /// Tier-3 2-Cost BattlegroundSpell
+                /// </summary>
+                public const string TimewarpedTelescope = "BG37_Giant_882";
+
+                /// <summary>
+                /// <b>Discover</b> two Tier 6 minions with <b>Dark Gifts</b>.<br/>
+                /// Tier-5 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string TimewarpedFuel = "BG37_Giant_885";
+
+                /// <summary>
+                /// Choose a minion to get a plain copy of. Then choose a <b>Dark Gift</b> to give it.<br/>
+                /// Tier-5 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string TimewarpedRiteOfAtrocity = "BG37_Giant_886";
+
+                /// <summary>
+                /// Your <b>Refreshes</b> this turn will occasionally be helpful.<br/>
+                /// Tier-5 2-Cost BattlegroundSpell
+                /// </summary>
+                public const string TimewarpedWisdomball = "BG37_Giant_887";
+
+                /// <summary>
+                /// Give a minion every <b>Bonus Keyword</b>.<br/>
+                /// Tier-5 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string TimewarpedStory = "BG37_Giant_889";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Double the stats of your two lowest-Attack minions.<br/>
+                /// Tier-3 4/4 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Triple the stats of your two lowest-Attack minions.<br/>
+                /// Tier-3 8/8 Minion
+                /// </summary>
+                public const string TimewarpedClanTrainer = "BG37_Giant_891";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Triple the stats of your two lowest-Attack minions.<br/>
+                /// Tier-3 8/8 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Double the stats of your two lowest-Attack minions.<br/>
+                /// Tier-3 4/4 Minion
+                /// </summary>
+                public const string TimewarpedClanTrainer_TimewarpedClanTrainer = "BG37_Giant_891_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedClanTrainer_WellTrainedEnchantment = "BG37_Giant_891e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a minion of your most common type from Tier {1} or above with a <b>Dark Gift</b>.<br/>
+                /// Tier-5 10/10 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> two minions of your most common type from Tier {1} or above with <b>Dark Gifts</b>.<br/>
+                /// Tier-5 20/20 Minion
+                /// </summary>
+                public const string TimewarpedWallow = "BG37_Giant_892";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> two minions of your most common type from Tier {1} or above with <b>Dark Gifts</b>.<br/>
+                /// Tier-5 20/20 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a minion of your most common type from Tier {1} or above with a <b>Dark Gift</b>.<br/>
+                /// Tier-5 10/10 Minion
+                /// </summary>
+                public const string TimewarpedWallow_TimewarpedWallow = "BG37_Giant_892_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> a 2-Cost card from the Major <b><b>Timewarp</b>.</b><br/>
+                /// Tier-5 8/8 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> two 2-Cost cards from the Major <b><b>Timewarp</b>.</b><br/>
+                /// Tier-5 16/16 Dragon Minion
+                /// </summary>
+                public const string TimewarpedMurozond = "BG37_Giant_893";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> two 2-Cost cards from the Major <b><b>Timewarp</b>.</b><br/>
+                /// Tier-5 16/16 Dragon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> a 2-Cost card from the Major <b><b>Timewarp</b>.</b><br/>
+                /// Tier-5 8/8 Dragon Minion
+                /// </summary>
+                public const string TimewarpedMurozond_TimewarpedMurozond = "BG37_Giant_893_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Deathrattle:</b> Give a friendly minion of each type +{0}/+{1} permanently. Improves after you play a minion with no type.<br/>
+                /// Tier-5 5/5 All Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Deathrattle:</b> Give a friendly minion of each type +{0}/+{1} permanently. Improves after you play a minion with no type.<br/>
+                /// Tier-5 10/10 All Minion
+                /// </summary>
+                public const string TimewarpedPhalanx = "BG37_Giant_894";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Deathrattle:</b> Give a friendly minion of each type +{0}/+{1} permanently. Improves after you play a minion with no type.<br/>
+                /// Tier-5 10/10 All Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Deathrattle:</b> Give a friendly minion of each type +{0}/+{1} permanently. Improves after you play a minion with no type.<br/>
+                /// Tier-5 5/5 All Minion
+                /// </summary>
+                public const string TimewarpedPhalanx_TimewarpedPhalanx = "BG37_Giant_894_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedPhalanx_PhalanxFormationEnchantment = "BG37_Giant_894e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// When you sell this, <b>Discover</b> a Tier {0} minion with a <b>Dark Gift</b>. <i>(Improves each turn!)</i><br/>
+                /// Tier-3 7/7 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// When you sell this, <b>Discover</b> two Tier {0} minions with <b>Dark Gifts</b>. <i>(Improves each turn!)</i><br/>
+                /// Tier-3 14/14 Minion
+                /// </summary>
+                public const string TimewarpedSrScout = "BG37_Giant_895";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// When you sell this, <b>Discover</b> two Tier {0} minions with <b>Dark Gifts</b>. <i>(Improves each turn!)</i><br/>
+                /// Tier-3 14/14 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// When you sell this, <b>Discover</b> a Tier {0} minion with a <b>Dark Gift</b>. <i>(Improves each turn!)</i><br/>
+                /// Tier-3 7/7 Minion
+                /// </summary>
+                public const string TimewarpedSrScout_TimewarpedSrScout = "BG37_Giant_895_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// After you cast a Tavern spell on a friendly minion, this casts it on the minion to the left of it.<br/>
+                /// Tier-3 7/7 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// After you cast a Tavern spell on a friendly minion, this casts it on the minion to the left of it twice.<br/>
+                /// Tier-3 14/14 Minion
+                /// </summary>
+                public const string TimewarpedReflector = "BG37_Giant_896";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// After you cast a Tavern spell on a friendly minion, this casts it on the minion to the left of it twice.<br/>
+                /// Tier-3 14/14 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// After you cast a Tavern spell on a friendly minion, this casts it on the minion to the left of it.<br/>
+                /// Tier-3 7/7 Minion
+                /// </summary>
+                public const string TimewarpedReflector_TimewarpedReflector = "BG37_Giant_896_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Tier {1} Darkmoon Prize.<br/>
+                /// Tier-5 6/8 Aberration/Demon Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> two Tier {1} Darkmoon Prizes.<br/>
+                /// Tier-5 12/16 Aberration/Demon Minion
+                /// </summary>
+                public const string TimewarpedTickatus = "BG37_Giant_897";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> two Tier {1} Darkmoon Prizes.<br/>
+                /// Tier-5 12/16 Aberration/Demon Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> <b>Discover</b> a Tier {1} Darkmoon Prize.<br/>
+                /// Tier-5 6/8 Aberration/Demon Minion
+                /// </summary>
+                public const string TimewarpedTickatus_TimewarpedTickatus = "BG37_Giant_897_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> a 2-Cost minion from the Minor <b>Timewarp</b>.<br/>
+                /// Tier-3 3/6 Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> two 2-Cost minions from the Minor <b>Timewarp</b>.<br/>
+                /// Tier-3 6/12 Minion
+                /// </summary>
+                public const string TimewarpedMorchie = "BG37_Giant_899";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> two 2-Cost minions from the Minor <b>Timewarp</b>.<br/>
+                /// Tier-3 6/12 Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b><b>Activate ({0}):</b> Discover</b> a 2-Cost minion from the Minor <b>Timewarp</b>.<br/>
+                /// Tier-3 3/6 Minion
+                /// </summary>
+                public const string TimewarpedMorchie_TimewarpedMorchie = "BG37_Giant_899_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b><b>Divine Shield</b>,</b> <b><b>Taunt</b>,</b> <b>Windfury</b>, <b>Venomous</b> <b>Deathrattle:</b> Summon two 1/1 Plants.<br/>
+                /// Tier-5 8/8 All Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b><b>Divine Shield</b>,</b> <b><b>Taunt</b>,</b> <b>Windfury</b>, <b>Venomous</b> <b>Deathrattle:</b> Summon four 1/1 Plants.<br/>
+                /// Tier-5 16/16 All Minion
+                /// </summary>
+                public const string TimewarpedAmalgadon = "BG37_Giant_900";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b><b>Divine Shield</b>,</b> <b><b>Taunt</b>,</b> <b>Windfury</b>, <b>Venomous</b> <b>Deathrattle:</b> Summon four 1/1 Plants.<br/>
+                /// Tier-5 16/16 All Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b><b>Divine Shield</b>,</b> <b><b>Taunt</b>,</b> <b>Windfury</b>, <b>Venomous</b> <b>Deathrattle:</b> Summon two 1/1 Plants.<br/>
+                /// Tier-5 8/8 All Minion
+                /// </summary>
+                public const string TimewarpedAmalgadon_TimewarpedAmalgadon = "BG37_Giant_900_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Give a different friendly minion this minion's stats.<br/>
+                /// Tier-5 10/10 All Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Give a different friendly minion double this minion's stats.<br/>
+                /// Tier-5 20/20 All Minion
+                /// </summary>
+                public const string TimewarpedBallOfMinions = "BG37_Giant_901";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Give a different friendly minion double this minion's stats.<br/>
+                /// Tier-5 20/20 All Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Give a different friendly minion this minion's stats.<br/>
+                /// Tier-5 10/10 All Minion
+                /// </summary>
+                public const string TimewarpedBallofMinions_TimewarpedBallOfMinions = "BG37_Giant_901_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// Whenever you play a card, give friendly minions of its Tier or higher +{0}/+{1}.<br/>
+                /// Tier-5 6/7 All Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// Whenever you play a card, give friendly minions of its Tier or higher +{0}/+{1}.<br/>
+                /// Tier-5 12/14 All Minion
+                /// </summary>
+                public const string TimewarpedTourGroup = "BG37_Giant_902";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// Whenever you play a card, give friendly minions of its Tier or higher +{0}/+{1}.<br/>
+                /// Tier-5 12/14 All Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// Whenever you play a card, give friendly minions of its Tier or higher +{0}/+{1}.<br/>
+                /// Tier-5 6/7 All Minion
+                /// </summary>
+                public const string TimewarpedTourGroup_TimewarpedTourGroup = "BG37_Giant_902_G";
+
+                /// <summary>
+                /// +{0}/+{1}.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TimewarpedTourGroup_SightseeingEnchantment = "BG37_Giant_902e";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate (0):</b> Guess which minion is in your next opponent's warband to get a copy of it.<br/>
+                /// Tier-3 4/4 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate (0):</b> Guess which minion is in your next opponent's warband to get 2 copies of it.<br/>
+                /// Tier-3 8/8 Murloc Minion
+                /// </summary>
+                public const string TimewarpedHolmes = "BG37_Giant_910";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate (0):</b> Guess which minion is in your next opponent's warband to get 2 copies of it.<br/>
+                /// Tier-3 8/8 Murloc Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate (0):</b> Guess which minion is in your next opponent's warband to get a copy of it.<br/>
+                /// Tier-3 4/4 Murloc Minion
+                /// </summary>
+                public const string TimewarpedHolmes_TimewarpedHolmes = "BG37_Giant_910_G";
+
+                /// <summary>
+                /// <i>(Guess that they had no minions last combat. If correct, get a Coin Pouch)</i><br/>
+                /// 0/1 Minion
+                /// </summary>
+                public const string TimewarpedHolmes_NoMinionsToken = "BG37_Giant_910t";
+
+                /// <summary>
+                /// Gain 3 Gold.<br/>
+                /// 0-Cost Spell
+                /// </summary>
+                public const string TimewarpedHolmes_CoinPouchToken = "BG37_Giant_910t2";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b>Activate ({0}):</b> Choose another friendly minion. <b>Discover</b> a minion of the same type.<br/>
+                /// Tier-3 5/6 All Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b>Activate ({0}):</b> Choose another friendly minion. <b>Discover</b> 2 minions of the same type.<br/>
+                /// Tier-3 10/12 All Minion
+                /// </summary>
+                public const string TimewarpedAmalgamOfTheDeep = "BG37_Giant_911";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b>Activate ({0}):</b> Choose another friendly minion. <b>Discover</b> 2 minions of the same type.<br/>
+                /// Tier-3 10/12 All Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b>Activate ({0}):</b> Choose another friendly minion. <b>Discover</b> a minion of the same type.<br/>
+                /// Tier-3 5/6 All Minion
+                /// </summary>
+                public const string TimewarpedAmalgamoftheDeep_TimewarpedAmalgamOfTheDeep = "BG37_Giant_911_G";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string VanessaTheRingleader = "BG37_HERO_300";
+
+                /// <summary>
+                /// <b>Discover</b> a Tier {0} minion. <i>(Improved by each minion you've bought this turn!)</i><br/>
+                /// 2-Cost HeroPower
+                /// </summary>
+                public const string VanessatheRingleader_StrategicEdge = "BG37_HERO_300p";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string Eternus = "BG37_HERO_301";
+
+                /// <summary>
+                /// Skip your first turn to visit the Major <b>Timewarp</b> instead. Lock cards you buy until you spend 45 Gold. <i>({0} left!)</i>45Skip your first turn to visit the Major <b>Timewarp</b> instead. Lock cards you buy until you spend 45 Gold. <i>(Done!)</i><br/>
+                /// HeroPower
+                /// </summary>
+                public const string Eternus_DawnOfTheInfinite = "BG37_HERO_301p";
+
+                /// <summary>
+                /// <b>Casts When Bought</b> Make 'Lucky Roll' your second Hero Power.<br/>
+                /// Tier-3 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string PowerOfSnakeEyes = "BG37_HeroPowerSpell_000";
+
+                /// <summary>
+                /// <b>Casts When Bought</b> Make 'Double Time' your second Hero Power.<br/>
+                /// Tier-3 1-Cost BattlegroundSpell
+                /// </summary>
+                public const string PowerOfClocksworth = "BG37_HeroPowerSpell_001";
+
+                /// <summary>
+                /// <b>Casts When Bought</b> Make 'Growing Collection' your second Hero Power.<br/>
+                /// Tier-3 2-Cost BattlegroundSpell
+                /// </summary>
+                public const string PowerOfButtons = "BG37_HeroPowerSpell_003";
+
+                /// <summary>
+                /// <b>Casts When Bought</b> Make 'Alternate Timeline' your second Hero Power.<br/>
+                /// Tier-3 2-Cost BattlegroundSpell
+                /// </summary>
+                public const string PowerOfMurozond = "BG37_HeroPowerSpell_004";
+
+                /// <summary>
+                /// <b>Casts When Bought</b> Make 'Cloning Gallery' your second Hero Power.<br/>
+                /// Tier-3 2-Cost BattlegroundSpell
+                /// </summary>
+                public const string PowerOfZerek = "BG37_HeroPowerSpell_005";
 
                 /// <summary>
                 /// Normal (this):<br/>
@@ -66259,6 +69879,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string FlobbidinousFloop_SlimeDragonFloop = "BGDUO_HERO_101_SKIN_A";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string FlobbidinousFloop_FacelessFloop = "BGDUO_HERO_101_SKIN_B";
 
                 /// <summary>
                 /// Choose a friendly minion. <b>Start of Combat:</b> Transform it into your teammate's highest-Tier minion.<br/>
@@ -66986,22 +70612,22 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Deity.</b> After this awakens, give this minion's stats split amongst your other minions.<br/>
+                /// <b><b>Deity</b> ({0}).</b> After this awakens, give this minion's stats split amongst your other minions.<br/>
                 /// Tier-1 1/1 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Deity.</b> After this awakens, give double this minion's stats split amongst your other minions.<br/>
+                /// <b><b>Deity</b> ({0})</b>. After this awakens, give double this minion's stats split amongst your other minions.<br/>
                 /// Tier-1 2/2 Aberration Minion
                 /// </summary>
                 public const string CthunBATTLEGROUNDS = "BGFYM_000";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Deity.</b> After this awakens, give double this minion's stats split amongst your other minions.<br/>
+                /// <b><b>Deity</b> ({0})</b>. After this awakens, give double this minion's stats split amongst your other minions.<br/>
                 /// Tier-1 2/2 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Deity.</b> After this awakens, give this minion's stats split amongst your other minions.<br/>
+                /// <b><b>Deity</b> ({0}).</b> After this awakens, give this minion's stats split amongst your other minions.<br/>
                 /// Tier-1 1/1 Aberration Minion
                 /// </summary>
                 public const string CThun_Cthun = "BGFYM_000_G";
@@ -67014,23 +70640,23 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Taunt</b><br/>
-                /// Tier-1 0/2 Aberration Minion<br/>
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Taunt</b><br/>
-                /// Tier-1 0/4 Aberration Minion
+                /// (No Text)<br/>
+                /// Tier-1 2/2 Aberration Minion
                 /// </summary>
                 public const string AberrantTentacleToken1 = "BGFYM_002t";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Taunt</b><br/>
-                /// Tier-1 0/4 Aberration Minion<br/>
+                /// (No Text)<br/>
+                /// Tier-1 2/2 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Taunt</b><br/>
-                /// Tier-1 0/2 Aberration Minion
+                /// (No Text)<br/>
+                /// Tier-1 1/1 Aberration Minion
                 /// </summary>
                 public const string AberrantTentacleToken2 = "BGFYM_002t_G";
 
@@ -67058,22 +70684,44 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Deity.</b> <b>Deathrattle:</b> Summon your first {0} Aberrations that died this combat with their maximum stats <i>(except <b>Deities</b>)</i>.<br/>
+                /// <b><b>Deity</b> ({0})</b>, <b>Taunt</b>. <b>Deathrattle:</b> Return to sleep. Reawakens after {1} friendly Aberrations die <i>(except <b>Deities</b>)</i>.<br/>
                 /// Tier-1 1/1 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Deity.</b> <b>Deathrattle:</b> Summon your first {0} Aberrations that died this combat with their maximum stats <i>(except <b>Deities</b>)</i>.<br/>
+                /// <b><b>Deity</b> ({0})</b>, <b>Taunt</b>. <b>Deathrattle:</b> Return to sleep. Reawakens after {1} friendly Aberrations die <i>(except <b>Deities</b>)</i>.<br/>
+                /// Tier-1 2/2 Aberration Minion
+                /// </summary>
+                public const string Nzoth = "BGFYM_009";
+
+                /// <summary>
+                /// Triple (this):<br/>
+                /// <b><b>Deity</b> ({0})</b>, <b>Taunt</b>. <b>Deathrattle:</b> Return to sleep. Reawakens after {1} friendly Aberrations die <i>(except <b>Deities</b>)</i>.<br/>
+                /// Tier-1 2/2 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Normal:<br/>
+                /// <b><b>Deity</b> ({0})</b>, <b>Taunt</b>. <b>Deathrattle:</b> Return to sleep. Reawakens after {1} friendly Aberrations die <i>(except <b>Deities</b>)</i>.<br/>
+                /// Tier-1 1/1 Aberration Minion
+                /// </summary>
+                public const string NZoth_Nzoth = "BGFYM_009_G";
+
+                /// <summary>
+                /// Normal (this):<br/>
+                /// <b><b><b>Deity</b> ({0})</b>.</b> <b>Deathrattle:</b> Summon your first {1} Aberrations that died this combat with their max stats <i>(except <b>Deities</b>)</i>.<br/>
+                /// Tier-1 1/1 Aberration Minion<br/>
+                /// --------------------<br/>
+                /// Triple:<br/>
+                /// <b><b><b>Deity</b> ({0})</b>.</b> <b>Deathrattle:</b> Summon your first {1} Aberrations that died this combat with their max stats <i>(except <b>Deities</b>)</i>.<br/>
                 /// Tier-1 2/2 Aberration Minion
                 /// </summary>
                 public const string Yshaarj = "BGFYM_011";
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Deity.</b> <b>Deathrattle:</b> Summon your first {0} Aberrations that died this combat with their maximum stats <i>(except <b>Deities</b>)</i>.<br/>
+                /// <b><b><b>Deity</b> ({0})</b>.</b> <b>Deathrattle:</b> Summon your first {1} Aberrations that died this combat with their max stats <i>(except <b>Deities</b>)</i>.<br/>
                 /// Tier-1 2/2 Aberration Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Deity.</b> <b>Deathrattle:</b> Summon your first {0} Aberrations that died this combat with their maximum stats <i>(except <b>Deities</b>)</i>.<br/>
+                /// <b><b><b>Deity</b> ({0})</b>.</b> <b>Deathrattle:</b> Summon your first {1} Aberrations that died this combat with their max stats <i>(except <b>Deities</b>)</i>.<br/>
                 /// Tier-1 1/1 Aberration Minion
                 /// </summary>
                 public const string YShaarj_Yshaarj = "BGFYM_011_G";
@@ -67228,12 +70876,12 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} until next turn.<br/>
-                /// Tier-5 7/7 Beast Minion<br/>
+                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
+                /// Tier-6 5/5 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} until next turn.<br/>
-                /// Tier-5 14/14 Beast Minion
+                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
+                /// Tier-6 10/10 Beast Minion
                 /// </summary>
                 public const string GoldrinnTheGreatWolf = "BGS_018";
 
@@ -67259,6 +70907,12 @@ namespace HearthDb
                 /// Tier-5 6/4 Murloc Minion
                 /// </summary>
                 public const string PrimalfinLookout = "BGS_020";
+
+                /// <summary>
+                /// If you control another Murloc, <b>Discover</b> a Murloc.<br/>
+                /// Tier-5 0-Cost Murloc BattlegroundSpell
+                /// </summary>
+                public const string PrimalfinLookout_PrimalfinLookout = "BGS_020s";
 
                 /// <summary>
                 /// Normal (this):<br/>
@@ -67380,12 +71034,12 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// At the end of your turn, gain +1/+2 for each other friendly Dragon.<br/>
-                /// Tier-4 1/2 Dragon Minion<br/>
+                /// At the end of your turn, gain +{0}/+{1} for each other friendly Dragon.<br/>
+                /// Tier-4 2/4 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// At the end of your turn, gain +2/+4 for each other friendly Dragon.<br/>
-                /// Tier-4 2/4 Dragon Minion
+                /// At the end of your turn, gain +{0}/+{1} for each other friendly Dragon.<br/>
+                /// Tier-4 4/8 Dragon Minion
                 /// </summary>
                 public const string RazorgoreTheUntamedBATTLEGROUNDS = "BGS_036";
 
@@ -67422,6 +71076,12 @@ namespace HearthDb
                 /// Tier-6 16/8 Minion
                 /// </summary>
                 public const string NadinaTheRed = "BGS_040";
+
+                /// <summary>
+                /// <b>Divine Shield</b><br/>
+                /// Enchantment
+                /// </summary>
+                public const string NadinatheRed_NadinasLightEnchantment = "BGS_040e";
 
                 /// <summary>
                 /// Normal (this):<br/>
@@ -67651,11 +71311,11 @@ namespace HearthDb
                 /// <summary>
                 /// Normal (this):<br/>
                 /// <b>Rally:</b> Trigger your left-most <b>Deathrattle</b> <i>(except this minion's)</i>.<br/>
-                /// Tier-4 5/4 Beast Minion<br/>
+                /// Tier-3 4/3 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
                 /// <b>Rally:</b> Trigger your left-most <b>Deathrattle</b> twice <i>(except this minion's)</i>.<br/>
-                /// Tier-4 10/8 Beast Minion
+                /// Tier-3 8/6 Beast Minion
                 /// </summary>
                 public const string MonstrousMacaw = "BGS_078";
 
@@ -67864,12 +71524,12 @@ namespace HearthDb
 
                 /// <summary>
                 /// Normal (this):<br/>
-                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get a random Elemental.<br/>
-                /// Tier-6 5/6 Elemental Minion<br/>
+                /// <b>Taunt</b> <b>Deathrattle:</b> Get a random Elemental.<br/>
+                /// Tier-5 5/6 Elemental Minion<br/>
                 /// --------------------<br/>
                 /// Triple:<br/>
-                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get 2 random Elementals.<br/>
-                /// Tier-6 10/12 Elemental Minion
+                /// <b>Taunt</b> <b>Deathrattle:</b> Get 2 random Elementals.<br/>
+                /// Tier-5 10/12 Elemental Minion
                 /// </summary>
                 public const string GentleDjinni = "BGS_121";
 
@@ -68095,7 +71755,7 @@ namespace HearthDb
                 public const string ImStillJustARatInACage = "BGS_Treasures_018";
 
                 /// <summary>
-                /// Attack set to {0}.<br/>
+                /// +{0} Attack.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string ImStillJustaRatinaCage_RatInACageEnchantment = "BGS_Treasures_018e";
@@ -68155,7 +71815,7 @@ namespace HearthDb
                 public const string TheBouncerBATTLEGROUNDS2 = "BGS_Treasures_026";
 
                 /// <summary>
-                /// <b>Taunt</b> and Health set to +{1}.<br/>
+                /// <b>Taunt</b> and +{1} Health.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string TheBouncer_BouncyBouncyEnchantment = "BGS_Treasures_026e";
@@ -68892,6 +72552,12 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>
+                public const string RagnarostheFirelord_AncientRagnarosTavernBrawl = "TB_BaconShop_HERO_11_SKIN_G";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
                 public const string RagnarostheFirelord_RagnarosTheFirelordTavernBrawl = "TB_BaconShop_HERO_11_Tutorial";
 
                 /// <summary>
@@ -69215,6 +72881,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string AFKay_RecTimeAFKayTavernBrawl = "TB_BaconShop_HERO_16_SKIN_K";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string AFKay_CultistAFKayTavernBrawl = "TB_BaconShop_HERO_16_SKIN_L";
 
                 /// <summary>
                 /// (No Text)<br/>
@@ -69854,6 +73526,12 @@ namespace HearthDb
 
                 /// <summary>
                 /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string CThun_CozyCthunTavernBrawl = "TB_BaconShop_HERO_29_SKIN_G";
+
+                /// <summary>
+                /// (No Text)<br/>
                 /// Hero
                 /// </summary>
                 public const string NefarianTavernBrawlBATTLEGROUNDS = "TB_BaconShop_HERO_30";
@@ -70144,6 +73822,12 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>
+                public const string YoggSaronHopesEnd_YoggSaronAncientEmperorTavernBrawl = "TB_BaconShop_HERO_35_SKIN_F";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
                 public const string YoggSaronHopesEnd_YoggSaronHopesEndTavernBrawl = "TB_BaconShop_HERO_35_Tutorial";
 
                 /// <summary>
@@ -70227,6 +73911,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string DancinDeryl_DeathwingDerylTavernBrawl = "TB_BaconShop_HERO_36_SKIN_H";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string DancinDeryl_DarkLordDerylTavernBrawl = "TB_BaconShop_HERO_36_SKIN_I";
 
                 /// <summary>
                 /// (No Text)<br/>
@@ -71044,6 +74734,12 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>
+                public const string Deathwing_PrimalNeltharionTavernBrawl = "TB_BaconShop_HERO_52_SKIN_I";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
                 public const string YseraTavernBrawl = "TB_BaconShop_HERO_53";
 
                 /// <summary>
@@ -71231,6 +74927,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string Alexstrasza_ProtoDragonAlexstraszaTavernBrawl = "TB_BaconShop_HERO_56_SKIN_F";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string Alexstrasza_CorruptedAlexstrazsaTavernBrawl = "TB_BaconShop_HERO_56_SKIN_G";
 
                 /// <summary>
                 /// (No Text)<br/>
@@ -72340,6 +76042,12 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>
+                public const string AlAkir_BlackEmpireAlakirTavernBrawl = "TB_BaconShop_HERO_76_SKIN_F";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
                 public const string ChenvaalaTavernBrawl = "TB_BaconShop_HERO_78";
 
                 /// <summary>
@@ -72608,6 +76316,12 @@ namespace HearthDb
                 /// (No Text)<br/>
                 /// 0-Cost Hero
                 /// </summary>
+                public const string YShaarj_StormbringerYshaarjTavernBrawl = "TB_BaconShop_HERO_92_SKIN_E";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
                 public const string NzothTavernBrawl = "TB_BaconShop_HERO_93";
 
                 /// <summary>
@@ -72661,6 +76375,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string NZoth_AerialNzothTavernBrawl = "TB_BaconShop_HERO_93_SKIN_E";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string NZoth_NauticalNzothTavernBrawl = "TB_BaconShop_HERO_93_SKIN_F";
 
                 /// <summary>
                 /// (No Text)<br/>
@@ -73133,7 +76853,7 @@ namespace HearthDb
                 public const string WaxedEnchantmentTokenTavernBrawl2 = "TB_BaconShop_HP_037te2";
 
                 /// <summary>
-                /// At the start of your turn, get 2 Bananas and give everyone else one.<br/>
+                /// At the start of each turn, get 2 Tavern Dish Bananas and give everyone else one.<br/>
                 /// 0-Cost HeroPower
                 /// </summary>
                 public const string BananaramaTavernBrawl1 = "TB_BaconShop_HP_038";
@@ -73175,7 +76895,7 @@ namespace HearthDb
                 public const string BrickByBrickTavernBrawl = "TB_BaconShop_HP_040";
 
                 /// <summary>
-                /// Health set to {1}.<br/>
+                /// +{1} Health.<br/>
                 /// Enchantment
                 /// </summary>
                 public const string BrickbyBrick_BuiltUpEnchantmentTavernBrawl = "TB_BaconShop_HP_040e";
@@ -73632,7 +77352,7 @@ namespace HearthDb
 
                 /// <summary>
                 /// At end of turn, give a friendly minion +1/+1. Repeat times. <i> (Improves each turn!)</i><br/>
-                /// 1-Cost HeroPower
+                /// HeroPower
                 /// </summary>
                 public const string SaturdayCthunsTavernBrawl = "TB_BaconShop_HP_104";
 
@@ -73908,6 +77628,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string VereesaWindrunnerTavernBrawl = "TB_BaconShopBob_SKIN_CA";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string MimironTavernBrawl = "TB_BaconShopBob_SKIN_CB";
 
                 /// <summary>
                 /// (No Text)<br/>
@@ -74445,12 +78171,12 @@ namespace HearthDb
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} until next turn.<br/>
-                /// Tier-5 14/14 Beast Minion<br/>
+                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
+                /// Tier-6 10/10 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} until next turn.<br/>
-                /// Tier-5 7/7 Beast Minion
+                /// <b>Deathrattle:</b> Your Beasts have +{0}/+{1} this game <i>(wherever they are)</i>.<br/>
+                /// Tier-6 5/5 Beast Minion
                 /// </summary>
                 public const string GoldrinnTheGreatWolfTavernBrawl = "TB_BaconUps_085";
 
@@ -74574,11 +78300,11 @@ namespace HearthDb
                 /// <summary>
                 /// Triple (this):<br/>
                 /// <b>Magnetic</b> <b>Divine Shield</b> <b>Taunt</b><br/>
-                /// Tier-3 4/8 Mechanical Minion<br/>
+                /// Tier-2 4/8 Mechanical Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// <b>Magnetic</b> <b>Divine Shield</b> <b>Taunt</b><br/>
-                /// Tier-3 2/4 Mechanical Minion
+                /// Tier-2 2/4 Mechanical Minion
                 /// </summary>
                 public const string AnnoyOModuleTavernBrawl = "TB_BaconUps_099";
 
@@ -74606,12 +78332,12 @@ namespace HearthDb
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// At the end of your turn, gain +2/+4 for each other friendly Dragon.<br/>
-                /// Tier-4 2/4 Dragon Minion<br/>
+                /// At the end of your turn, gain +{0}/+{1} for each other friendly Dragon.<br/>
+                /// Tier-4 4/8 Dragon Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// At the end of your turn, gain +1/+2 for each other friendly Dragon.<br/>
-                /// Tier-4 1/2 Dragon Minion
+                /// At the end of your turn, gain +{0}/+{1} for each other friendly Dragon.<br/>
+                /// Tier-4 2/4 Dragon Minion
                 /// </summary>
                 public const string RazorgoreTheUntamedTavernBrawl = "TB_BaconUps_106";
 
@@ -74773,11 +78499,11 @@ namespace HearthDb
                 /// <summary>
                 /// Triple (this):<br/>
                 /// <b>Rally:</b> Trigger your left-most <b>Deathrattle</b> twice <i>(except this minion's)</i>.<br/>
-                /// Tier-4 10/8 Beast Minion<br/>
+                /// Tier-3 8/6 Beast Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
                 /// <b>Rally:</b> Trigger your left-most <b>Deathrattle</b> <i>(except this minion's)</i>.<br/>
-                /// Tier-4 5/4 Beast Minion
+                /// Tier-3 4/3 Beast Minion
                 /// </summary>
                 public const string MonstrousMacawTavernBrawl = "TB_BaconUps_135";
 
@@ -74989,12 +78715,12 @@ namespace HearthDb
 
                 /// <summary>
                 /// Triple (this):<br/>
-                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get 2 random Elementals.<br/>
-                /// Tier-6 10/12 Elemental Minion<br/>
+                /// <b>Taunt</b> <b>Deathrattle:</b> Get 2 random Elementals.<br/>
+                /// Tier-5 10/12 Elemental Minion<br/>
                 /// --------------------<br/>
                 /// Normal:<br/>
-                /// <b>Taunt</b> <b>Battlecry and Deathrattle:</b> Get a random Elemental.<br/>
-                /// Tier-6 5/6 Elemental Minion
+                /// <b>Taunt</b> <b>Deathrattle:</b> Get a random Elemental.<br/>
+                /// Tier-5 5/6 Elemental Minion
                 /// </summary>
                 public const string GentleDjinniTavernBrawl = "TB_BaconUps_165";
 
@@ -93928,6 +97654,12 @@ namespace HearthDb
                 public const string NozdormutheEternal_NozdormuTimeCoreEnchantment = "CS3_035e";
 
                 /// <summary>
+                /// Turns are 15 seconds long.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string MurlocTidehunter_NozdormuTimeCoreEnchantment = "EX1_506e";
+
+                /// <summary>
                 /// Health Set to 15<br/>
                 /// Enchantment
                 /// </summary>
@@ -102012,7 +105744,7 @@ namespace HearthDb
                 public const string CThunEyeoftheEmpire_AbhorrentToken2 = "BE_013t2e2";
 
                 /// <summary>
-                /// <b>Lifesteal</b> Deal 5 damage to an enemy minion.<b>Lifesteal</b> Deal 20 damage to an enemy minion.<br/>
+                /// <b>Lifesteal</b> Deal 5 damage to an enemy minion.<b>Lifesteal</b>. Deal 20 damage to an enemy minion.<br/>
                 /// Spell
                 /// </summary>
                 public const string CThunEyeoftheEmpire_GlareOfCthunToken1 = "BE_013t3";
@@ -102030,7 +105762,7 @@ namespace HearthDb
                 public const string CThunEyeoftheEmpire_FacelessFanaticToken = "BE_013t5";
 
                 /// <summary>
-                /// <b>Lifesteal</b> Deal 5 damage to an enemy minion.<b>Lifesteal</b> Deal 20 damage to an enemy minion.<br/>
+                /// <b>Lifesteal</b> Deal 5 damage to an enemy minion.<b>Lifesteal</b>. Deal 20 damage to an enemy minion.<br/>
                 /// Spell
                 /// </summary>
                 public const string CThunEyeoftheEmpire_GlareOfCthunToken2 = "BE_013t6";
@@ -102186,6 +105918,12 @@ namespace HearthDb
                 public const string XelnothBehemoth_BehemothFleshEnchantment = "BE_749e";
 
                 /// <summary>
+                /// Reduced Cost.<br/>
+                /// Enchantment
+                /// </summary>
+                public const string TentacleLash_TentacleLashedEnchantment = "BE_771e";
+
+                /// <summary>
                 /// <b>Immune</b> until your next turn.<br/>
                 /// Enchantment
                 /// </summary>
@@ -102252,6 +105990,12 @@ namespace HearthDb
                 public const string TheCoinBE3 = "BE_COIN3";
 
                 /// <summary>
+                /// Gain 1 Mana Crystal this turn only.<br/>
+                /// 0-Cost Spell
+                /// </summary>
+                public const string TheCoinBE4 = "BE_COIN4";
+
+                /// <summary>
                 /// <b>Taunt</b> <b>Battlecry:</b> If you're holding a Nature spell, gain +2 Health.<br/>
                 /// 2-Cost 2/3 Beast Minion
                 /// </summary>
@@ -102267,7 +106011,7 @@ namespace HearthDb
                 /// Gain 1 Mana Crystal this turn only.<br/>
                 /// 0-Cost Spell
                 /// </summary>
-                public const string TheCoinBE4 = "MONK_COIN";
+                public const string TheCoinBE5 = "MONK_COIN";
             }
         }
     }

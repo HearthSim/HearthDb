@@ -242,6 +242,12 @@ namespace HearthDb
                 public const string TheUnknowableOne = "BE_725";
 
                 /// <summary>
+                /// Your <b>Old Gods</b> cost (2) less this game. Draw 2 cards.<br/>
+                /// 4-Cost Spell
+                /// </summary>
+                public const string WhispersOfTheOldGods = "BE_EVENT_108";
+
+                /// <summary>
                 /// Add 2 random <b>Deathrattle</b> cards to your hand.<br/>
                 /// 2-Cost Spell
                 /// </summary>
@@ -1914,6 +1920,12 @@ namespace HearthDb
                 /// 0-Cost Hero
                 /// </summary>
                 public const string ValeeraSanguinar_BountyHunterEdwinHeroHeroSkins = "HERO_03cd";
+
+                /// <summary>
+                /// (No Text)<br/>
+                /// 0-Cost Hero
+                /// </summary>
+                public const string ValeeraSanguinar_LilianVossHeroHeroSkins = "HERO_03ch";
 
                 /// <summary>
                 /// (No Text)<br/>

@@ -728,7 +728,7 @@ namespace HearthDb
                 public const string CrossroadsGossiper = "BAR_890";
 
                 /// <summary>
-                /// After you play a neutral card,&amp; your next spell costs (1) less this turn.<br/>
+                /// After you play a Neutral card,&amp; your next spell costs (1) less this turn.<br/>
                 /// 3-Cost 2/5 Minion
                 /// </summary>
                 public const string MoguWarmaster = "BE_008";
@@ -752,7 +752,7 @@ namespace HearthDb
                 public const string SpawnOfCthun = "BE_014";
 
                 /// <summary>
-                /// <b>Old God</b> Cost (1) less for each <b>Deathrattle</b> minion you've summoned this game.<br/>
+                /// <b>Old God</b> Costs (1) less for each <b>Deathrattle</b> minion you've summoned this game.<br/>
                 /// 15-Cost 5/7 Minion
                 /// </summary>
                 public const string NzothDreamsEnd = "BE_017";

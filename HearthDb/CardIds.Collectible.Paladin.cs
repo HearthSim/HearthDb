@@ -200,7 +200,7 @@ namespace HearthDb
                 public const string MarchToWar = "BE_142";
 
                 /// <summary>
-                /// <b>Taunt</b>. <b>Battlecry:</b> For each Holy spell in your deck, shuffle in a copy with <b>Cast when Drawn</b>.<br/>
+                /// <b>Taunt</b>. <b>Battlecry:</b> For each Holy spell in your deck, shuffle in a copy with <b>Casts When Drawn</b>.<br/>
                 /// 7-Cost 5/8 Minion
                 /// </summary>
                 public const string AmitutKeeperOfAmitus = "BE_143";
@@ -240,6 +240,12 @@ namespace HearthDb
                 /// 2-Cost 3/2 Minion
                 /// </summary>
                 public const string Sandcrafter = "BE_229";
+
+                /// <summary>
+                /// <b>Battlecry</b>: If you've played a higher Cost card while holding this, <b>Discover</b> any <b>Corrupted</b> card from the past.<br/>
+                /// 3-Cost 2/4 Minion
+                /// </summary>
+                public const string TheFirstCorrupted = "BE_EVENT_104";
 
                 /// <summary>
                 /// Set the Attack and Health of all minions to 1.<br/>

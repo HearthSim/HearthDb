@@ -5,10 +5,18 @@ on:
     branches: [master]
   pull_request:
     branches: [master]
+  workflow_dispatch:
+    inputs:
+      carddefs_url:
+        description: "CardDefs.base.xml URL (optional, defaults to api.hearthstonejson.com)"
+        required: false
+        type: string
 
 jobs:
   build:
     runs-on: ubuntu-22.04
+    env:
+      HEARTHDB_CARDDEFS_URL: ${{ inputs.carddefs_url }}
     steps:
       - uses: actions/checkout@v3
 
@@ -40,7 +48,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-22.04
-    if: github.event_name == 'push'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
     permissions:
      id-token: write
      contents: read

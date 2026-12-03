@@ -302,6 +302,7 @@ namespace HearthDb
 			CardIds.NonCollectible.Neutral.GreaseBot_GreaseBot,
 			CardIds.NonCollectible.Neutral.TimewarpedGuard,
 		    CardIds.NonCollectible.Neutral.TimewarpedGuard_TimewarpedGuard,
+			CardIds.NonCollectible.Neutral.TimewarpedHardlight,
 		};
 	}
 }
